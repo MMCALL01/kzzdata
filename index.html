@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A股可转债每日数据</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1a2332;--muted:#6b7686;--line:#e4e8ee;--accent:#0f766e;--up:#d92d20;--down:#079455}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(135deg,#0b3b4a,#0f766e);color:#fff;padding:28px 20px 22px}
+header h1{margin:0;font-size:26px}header p{margin:6px 0 0;opacity:.85;font-size:14px}
+.layout{display:flex;gap:16px;max-width:1180px;margin:0 auto;padding:16px}
+aside{width:210px;flex:none}main{flex:1;min-width:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+aside .panel{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+aside h2{font-size:15px;margin:0 0 10px}
+#search{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;margin-bottom:10px}
+.month{font-size:12px;color:var(--muted);margin:12px 0 4px}
+.day{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:8px;cursor:pointer;font-size:14px}
+.day:hover{background:#eef4f3}.day.active{background:var(--accent);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.card .label{font-size:12px;color:var(--muted)}.card .value{font-size:22px;font-weight:700;margin-top:4px}
+h2.sec{font-size:17px;margin:0 0 12px}
+.bar-row{display:grid;grid-template-columns:110px 1fr 90px;gap:8px;align-items:center;font-size:13px;margin:6px 0}
+.bar-track{background:#eef1f4;border-radius:6px;height:16px;overflow:hidden}
+.bar-fill{height:100%;background:var(--accent);border-radius:6px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+th{color:var(--muted);font-weight:600}
+.up{color:var(--up)}.down{color:var(--down)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:13px}
+.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.note{font-size:12px;color:var(--muted);line-height:1.7}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+@media(max-width:760px){
+ .layout{flex-direction:column;padding:10px}
+ aside{width:auto}aside .panel{position:static;max-height:none}
+ #days{display:flex;flex-wrap:wrap;gap:6px}.month{width:100%}
+ .day{width:auto;border:1px solid var(--line)}
+ .table-wrap{overflow-x:auto}
+ td:first-child,th:first-child{position:sticky;left:0;background:#fff}
+ .bar-row{grid-template-columns:84px 1fr 76px}
+}
+</style>
+</head>
+<body>
+<header><h1>A股可转债每日数据</h1><p>每个交易日收盘后更新 · 成交额、振幅与涨跌幅排行榜</p></header>
+<div class="layout">
+ <aside><div class="panel"><h2>日期目录</h2>
+  <input id="search" type="search" placeholder="搜索日期，如 2026-12">
+  <div id="days">加载中…</div>
+ </div></aside>
+ <main id="main"><div class="panel">加载中…</div></main>
+</div>
+<footer>数据仅供参考，不构成投资建议</footer>
+<script>
+const fmtMoney=v=>{if(v==null)return"—";const a=Math.abs(v);
+ if(a>=1e8)return (v/1e8).toFixed(1)+"亿";if(a>=1e4)return (v/1e4).toFixed(1)+"万";return v.toFixed(0)};
+const fmtPct=v=>v==null?"—":(v>0?"+":"")+Number(v).toFixed(2)+"%";
+const cls=v=>v>0?"up":v<0?"down":"";
+let dates=[],current=null;
+async function loadIndex(){
+ dates=await (await fetch("data/index.json")).json();
+ dates.sort().reverse();renderDays("");
+ const want=new URLSearchParams(location.search).get("date");
+ loadDay(dates.includes(want)?want:dates[0]);
+}
+function renderDays(q){
+ const box=document.getElementById("days");box.innerHTML="";let month="";
+ dates.filter(d=>d.includes(q)).forEach(d=>{
+  const m=d.slice(0,7);
+  if(m!==month){month=m;const h=document.createElement("div");h.className="month";h.textContent=m;box.appendChild(h)}
+  const b=document.createElement("button");b.className="day"+(d===current?" active":"");
+  b.textContent=d;b.onclick=()=>loadDay(d);box.appendChild(b);
+ });
+ if(!box.children.length)box.textContent="没有匹配的日期";
+}
+document.getElementById("search").addEventListener("input",e=>renderDays(e.target.value.trim()));
+async function loadDay(date){
+ current=date;renderDays(document.getElementById("search").value.trim());
+ history.replaceState(null,"","?date="+date);
+ const d=await (await fetch("data/"+date+".json")).json();
+ const m=d.metrics||{};
+ let html=`<div class="cards">
+  ${card("分析日期",d.date)}${card("可交易数量",m.tradable)}${card("停牌/无行情",m.suspended)}
+  ${card("总成交额",fmtMoney(m.total_amount)+" 元")}</div>`;
+ html+=`<div class="panel" style="margin-top:16px"><h2 class="sec">成交额前10</h2>${bars(d.tables?.amount_top10||[],"amount")}</div>`;
+ const names=Object.keys(d.tables||{});
+ html+=`<div class="panel"><h2 class="sec">排行榜</h2><div class="tabs">`+
+  names.map((n,i)=>`<button class="tab${i==0?" active":""}" data-t="${n}">${d.table_titles?.[n]||n}</button>`).join("")+
+  `</div><div id="tbl"></div></div>`;
+ if(d.notes)html+=`<div class="panel note">${d.notes}</div>`;
+ document.getElementById("main").innerHTML=html;
+ const show=n=>{document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.dataset.t===n));
+  document.getElementById("tbl").innerHTML=table(d.tables[n]||[])};
+ document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>show(t.dataset.t));
+ if(names.length)show(names[0]);
+}
+const card=(l,v)=>`<div class="card"><div class="label">${l}</div><div class="value">${v??"—"}</div></div>`;
+function bars(rows,key){
+ const max=Math.max(...rows.map(r=>Math.abs(r[key]||0)),1);
+ return rows.map(r=>`<div class="bar-row"><span>${r.name}</span>
+  <div class="bar-track"><div class="bar-fill" style="width:${Math.abs(r[key]||0)/max*100}%"></div></div>
+  <span>${fmtMoney(r[key])}</span></div>`).join("")||'<p class="note">暂无数据</p>';
+}
+function table(rows){
+ if(!rows.length)return '<p class="note">暂无数据</p>';
+ const cols=[["code","代码"],["name","名称"],["close","收盘"],["amount","成交额"],
+  ["amplitude","振幅%"],["change","涨跌幅%"],["year_change","一年涨跌幅%"]];
+ return `<div class="table-wrap"><table><thead><tr>${cols.map(c=>`<th>${c[1]}</th>`).join("")}</tr></thead>
+ <tbody>${rows.map(r=>`<tr>${cols.map(([k])=>{
+   let v=r[k];
+   if(k==="amount")v=fmtMoney(v);
+   else if(k.includes("change")||k==="amplitude")v=fmtPct(v);
+   else if(typeof v==="number")v=v.toFixed(2);
+   const c=(k.includes("change"))?cls(r[k]):"";
+   return `<td class="${c}">${v??"—"}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+loadIndex().catch(e=>{document.getElementById("main").innerHTML=
+ '<div class="panel">数据加载失败，请确认 data/index.json 存在。</div>'});
+</script>
+</body>
+</html>
