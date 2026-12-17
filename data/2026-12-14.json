@@ -1,9 +1,9 @@
 {
  "date": "2026-12-14",
  "metrics": {
-  "tradable": 305,
-  "suspended": 271,
-  "total_amount": 50271086671.0
+  "tradable": 307,
+  "suspended": 8,
+  "total_amount": 50590626945.2
  },
  "table_titles": {
   "amount_top10": "成交额前10",
