@@ -25,6 +25,7 @@ h2.sec{font-size:17px;margin:0 0 12px}
 .bar-row{display:grid;grid-template-columns:110px 1fr 90px;gap:8px;align-items:center;font-size:13px;margin:6px 0}
 .bar-track{background:#eef1f4;border-radius:6px;height:16px;overflow:hidden}
 .bar-fill{height:100%;background:var(--accent);border-radius:6px}
+.bar-fill.up{background:var(--up)}.bar-fill.down{background:var(--down)}
 table{width:100%;border-collapse:collapse;font-size:13px}
 th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
 th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
@@ -87,15 +88,19 @@ async function loadDay(date){
  let html=`<div class="cards">
   ${card("分析日期",d.date)}${card("可交易数量",m.tradable)}${card("停牌/无行情",m.suspended)}
   ${card("总成交额",fmtMoney(m.total_amount)+" 元")}</div>`;
- html+=`<div class="panel" style="margin-top:16px"><h2 class="sec">成交额前10</h2>${bars(d.tables?.amount_top10||[],"amount")}</div>`;
+ html+=`<div class="panel" style="margin-top:16px"><h2 class="sec" id="chart-title"></h2><div id="chart"></div></div>`;
  const names=Object.keys(d.tables||{});
  html+=`<div class="panel"><h2 class="sec">排行榜</h2><div class="tabs">`+
   names.map((n,i)=>`<button class="tab${i==0?" active":""}" data-t="${n}">${d.table_titles?.[n]||n}</button>`).join("")+
   `</div><div id="tbl"></div></div>`;
  if(d.notes)html+=`<div class="panel note">${d.notes}</div>`;
  document.getElementById("main").innerHTML=html;
+ const metrics={amount_top10:"amount",amplitude_top10:"amplitude",gain_top10:"change",loss_top10:"change",year_loss_top10:"year_change"};
  const show=n=>{document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.dataset.t===n));
-  document.getElementById("tbl").innerHTML=table(d.tables[n]||[])};
+  const title=d.table_titles?.[n]||n, rows=d.tables[n]||[], metric=metrics[n]||"amount";
+  document.getElementById("tbl").innerHTML=table(rows);
+  document.getElementById("chart-title").textContent=title;
+  document.getElementById("chart").innerHTML=bars(rows,metric)};
  document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>show(t.dataset.t));
  if(names.length)show(names[0]);
 }
@@ -103,8 +108,8 @@ const card=(l,v)=>`<div class="card"><div class="label">${l}</div><div class="va
 function bars(rows,key){
  const max=Math.max(...rows.map(r=>Math.abs(r[key]||0)),1);
  return rows.map(r=>`<div class="bar-row"><span>${r.name}</span>
-  <div class="bar-track"><div class="bar-fill" style="width:${Math.abs(r[key]||0)/max*100}%"></div></div>
-  <span>${fmtMoney(r[key])}</span></div>`).join("")||'<p class="note">暂无数据</p>';
+  <div class="bar-track"><div class="bar-fill ${r[key]<0?"down":"up"}" style="width:${Math.abs(r[key]||0)/max*100}%"></div></div>
+  <span>${key==="amount"?fmtMoney(r[key]):fmtPct(r[key])}</span></div>`).join("")||'<p class="note">暂无数据</p>';
 }
 function table(rows){
  if(!rows.length)return '<p class="note">暂无数据</p>';
