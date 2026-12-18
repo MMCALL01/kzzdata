@@ -35,6 +35,7 @@ th{color:var(--muted);font-weight:600}
 .tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:13px}
 .tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
 .note{font-size:12px;color:var(--muted);line-height:1.7}
+.trend-svg{display:block;width:100%;height:auto;min-height:210px}.trend-grid{stroke:#e4e8ee;stroke-width:1}.trend-line{fill:none;stroke:#0f766e;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.trend-point{fill:#0f766e;stroke:#fff;stroke-width:2}.trend-label{font-size:12px;fill:#6b7686}.trend-caption{font-size:12px;color:var(--muted);margin-top:8px}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
 @media(max-width:760px){
  .layout{flex-direction:column;padding:10px}
@@ -88,6 +89,7 @@ async function loadDay(date){
  let html=`<div class="cards">
   ${card("分析日期",d.date)}${card("可交易数量",m.tradable)}${card("停牌/无行情",m.suspended)}
   ${card("总成交额",fmtMoney(m.total_amount)+" 元")}</div>`;
+ html+=`<div class="panel" style="margin-top:16px"><h2 class="sec">成交额趋势（亿元）</h2><div id="turnover-trend"><p class="note">加载趋势数据…</p></div></div>`;
  html+=`<div class="panel" style="margin-top:16px"><h2 class="sec" id="chart-title"></h2><div id="chart"></div></div>`;
  const names=Object.keys(d.tables||{});
  html+=`<div class="panel"><h2 class="sec">排行榜</h2><div class="tabs">`+
@@ -95,6 +97,7 @@ async function loadDay(date){
   `</div><div id="tbl"></div></div>`;
  if(d.notes)html+=`<div class="panel note">${d.notes}</div>`;
  document.getElementById("main").innerHTML=html;
+ renderTurnoverTrend();
  const metrics={amount_top10:"amount",amplitude_top10:"amplitude",gain_top10:"change",loss_top10:"change",year_loss_top10:"year_change"};
  const show=n=>{document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.dataset.t===n));
   const title=d.table_titles?.[n]||n, rows=d.tables[n]||[], metric=metrics[n]||"amount";
@@ -103,6 +106,38 @@ async function loadDay(date){
   document.getElementById("chart").innerHTML=bars(rows,metric)};
  document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>show(t.dataset.t));
  if(names.length)show(names[0]);
+}
+async function renderTurnoverTrend(){
+ const box=document.getElementById("turnover-trend");if(!box)return;
+ const trendDates=dates.filter(d=>d>="2026-12-10").sort();
+ const series=[];
+ for(const date of trendDates){
+  try{const response=await fetch("data/"+date+".json");if(!response.ok)continue;
+   const day=await response.json(),amount=Number(day.metrics?.total_amount);
+   if(Number.isFinite(amount))series.push({date,value:amount/1e8});
+  }catch(_){/* Ignore a missing historical day and show the remaining published sessions. */}
+ }
+ if(!series.length){box.innerHTML='<p class="note">暂无 2026-12-10 之后的成交额数据</p>';return}
+ const width=960,height=260,left=66,right=22,top=16,bottom=42;
+ const plotW=width-left-right,plotH=height-top-bottom;
+ const maxValue=Math.max(...series.map(p=>p.value),1),step=maxValue/4;
+ const x=i=>series.length===1?left+plotW/2:left+i*plotW/(series.length-1);
+ const y=v=>top+plotH-(v/maxValue)*plotH;
+ let svg=`<svg class="trend-svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="2026年12月10日至最新已发布交易日的可转债总成交额趋势图">`;
+ for(let i=0;i<=4;i++){
+  const val=step*i,yy=y(val);
+  svg+=`<line class="trend-grid" x1="${left}" y1="${yy}" x2="${width-right}" y2="${yy}"/><text class="trend-label" x="${left-8}" y="${yy+4}" text-anchor="end">${val.toFixed(0)}</text>`;
+ }
+ const points=series.map((p,i)=>`${x(i)},${y(p.value)}`).join(" ");
+ svg+=`<polyline class="trend-line" points="${points}"/>`;
+ series.forEach((p,i)=>{
+  svg+=`<circle class="trend-point" cx="${x(i)}" cy="${y(p.value)}" r="5"><title>${p.date}：${p.value.toFixed(2)} 亿元</title></circle>`;
+  if(i===0||i===series.length-1||i%Math.ceil(series.length/6)===0){
+   svg+=`<text class="trend-label" x="${x(i)}" y="${height-14}" text-anchor="middle">${p.date.slice(5)}</text>`;
+  }
+ });
+ svg+='</svg>';
+ box.innerHTML=svg+`<div class="trend-caption">${series[0].date} 至 ${series[series.length-1].date} · 共 ${series.length} 个已发布交易日</div>`;
 }
 const card=(l,v)=>`<div class="card"><div class="label">${l}</div><div class="value">${v??"—"}</div></div>`;
 function bars(rows,key){

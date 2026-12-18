@@ -18,10 +18,11 @@ DATA = ROOT / "data"
 COLMAP = {
     "代码": "code", "名称": "name", "状态": "status",
     "开盘": "open", "最高": "high", "最低": "low", "收盘": "close",
+    "昨收": "pre_close",
     "成交量": "volume", "成交额": "amount",
     "振幅%": "amplitude", "涨跌幅%": "change", "一年涨跌幅%": "year_change",
 }
-NUMERIC = {"open", "high", "low", "close", "volume", "amount",
+NUMERIC = {"open", "high", "low", "close", "pre_close", "volume", "amount",
            "amplitude", "change", "year_change"}
 
 
@@ -32,7 +33,7 @@ def num(v):
         return None
 
 
-def main(date: str, csv_path: str) -> None:
+def build_day(date: str, csv_path: str, data_dir: Path = DATA) -> dict:
     with open(csv_path, encoding="utf-8-sig", newline="") as f:
         rows = []
         for raw in csv.DictReader(f):
@@ -43,8 +44,9 @@ def main(date: str, csv_path: str) -> None:
             rows.append(row)
 
     tradable = [r for r in rows if r["status"] == "可交易"]
-    top = lambda key, reverse=True: sorted(
-        tradable, key=lambda r: (r[key] is None, r[key]), reverse=reverse)[:10]
+    def top(key, reverse=True):
+        eligible = [row for row in tradable if row[key] is not None]
+        return sorted(eligible, key=lambda row: row[key], reverse=reverse)[:10]
 
     day = {
         "date": date,
@@ -70,19 +72,20 @@ def main(date: str, csv_path: str) -> None:
         "notes": "口径：仅统计状态为可交易的可转债；一年涨跌幅为相对约一年前首个可用收盘价的涨跌。",
     }
 
-    DATA.mkdir(exist_ok=True)
-    (DATA / f"{date}.json").write_text(
+    data_dir.mkdir(parents=True, exist_ok=True)
+    (data_dir / f"{date}.json").write_text(
         json.dumps(day, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    index_path = DATA / "index.json"
+    index_path = data_dir / "index.json"
     dates = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else []
     if date not in dates:
         dates.append(date)
     index_path.write_text(json.dumps(sorted(dates), ensure_ascii=False), encoding="utf-8")
     print(f"已生成 data/{date}.json，目录共 {len(dates)} 天")
+    return day
 
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:
         sys.exit(__doc__)
-    main(sys.argv[1], sys.argv[2])
+    build_day(sys.argv[1], sys.argv[2])
