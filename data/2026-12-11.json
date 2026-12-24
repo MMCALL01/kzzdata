@@ -24,9 +24,9 @@
     "close": 633.424,
     "volume": 6841900.0,
     "amount": 4333754100.0,
-    "amplitude": 6.888089005235587,
-    "change": 1.2190893183870122,
-    "year_change": 52.341555393081165
+    "amplitude": 6.8881,
+    "change": 1.2191,
+    "year_change": 52.3416
    },
    {
     "code": "SHSE.113703",
@@ -38,9 +38,9 @@
     "close": 143.85,
     "volume": 26362520.0,
     "amount": 3855058661.0,
-    "amplitude": 12.49603809327251,
-    "change": 4.5132884813786855,
-    "year_change": -0.5420578840383272
+    "amplitude": 12.496,
+    "change": 4.5133,
+    "year_change": -0.5421
    },
    {
     "code": "SZSE.127080",
@@ -52,9 +52,9 @@
     "close": 260.512,
     "volume": 12519610.0,
     "amount": 3388935019.01,
-    "amplitude": 17.91896608650536,
-    "change": -12.167228590694545,
-    "year_change": 109.01658416040179
+    "amplitude": 17.919,
+    "change": -12.1672,
+    "year_change": 109.0166
    },
    {
     "code": "SHSE.111024",
@@ -66,9 +66,9 @@
     "close": 167.791,
     "volume": 15349730.0,
     "amount": 2616045493.0,
-    "amplitude": 8.244785276073618,
-    "change": -0.36400560556756334,
-    "year_change": 6.6694214876033
+    "amplitude": 8.2448,
+    "change": -0.364,
+    "year_change": 6.6694
    },
    {
     "code": "SZSE.123270",
@@ -80,9 +80,9 @@
     "close": 147.0,
     "volume": 15474458.0,
     "amount": 2442205056.6,
-    "amplitude": 16.358658453114305,
-    "change": -16.779891304347817,
-    "year_change": -6.547997457088373
+    "amplitude": 16.3587,
+    "change": -16.7799,
+    "year_change": -6.548
    },
    {
     "code": "SHSE.118058",
@@ -94,9 +94,9 @@
     "close": 263.905,
     "volume": 8917190.0,
     "amount": 2357633314.0,
-    "amplitude": 7.364341085271309,
-    "change": -6.735815383527999,
-    "year_change": -14.057895028218049
+    "amplitude": 7.3643,
+    "change": -6.7358,
+    "year_change": -14.0579
    },
    {
     "code": "SHSE.113707",
@@ -108,9 +108,9 @@
     "close": 156.608,
     "volume": 11721960.0,
     "amount": 1877495147.0,
-    "amplitude": 9.83181626378926,
-    "change": 2.6136981634003575,
-    "year_change": -0.4399237126509914
+    "amplitude": 9.8318,
+    "change": 2.6137,
+    "year_change": -0.4399
    },
    {
     "code": "SZSE.123176",
@@ -122,9 +122,9 @@
     "close": 236.4,
     "volume": 7722064.0,
     "amount": 1824095515.05,
-    "amplitude": 5.252237063934628,
-    "change": -4.638967325534493,
-    "year_change": 64.48650153075425
+    "amplitude": 5.2522,
+    "change": -4.639,
+    "year_change": 64.4865
    },
    {
     "code": "SZSE.123273",
@@ -136,9 +136,9 @@
     "close": 302.5,
     "volume": 5484156.0,
     "amount": 1742198393.6,
-    "amplitude": 17.21744966442953,
-    "change": -9.306773959501346,
-    "year_change": 92.30769230769229
+    "amplitude": 17.2174,
+    "change": -9.3068,
+    "year_change": 92.3077
    },
    {
     "code": "SHSE.118065",
@@ -150,9 +150,9 @@
     "close": 135.419,
     "volume": 10638600.0,
     "amount": 1460248594.0,
-    "amplitude": 8.653401203146682,
-    "change": 3.1331632458779124,
-    "year_change": -13.910362364907813
+    "amplitude": 8.6534,
+    "change": 3.1332,
+    "year_change": -13.9104
    }
   ],
   "amplitude_top10": [
@@ -166,9 +166,9 @@
     "close": 260.512,
     "volume": 12519610.0,
     "amount": 3388935019.01,
-    "amplitude": 17.91896608650536,
-    "change": -12.167228590694545,
-    "year_change": 109.01658416040179
+    "amplitude": 17.919,
+    "change": -12.1672,
+    "year_change": 109.0166
    },
    {
     "code": "SZSE.123273",
@@ -180,9 +180,9 @@
     "close": 302.5,
     "volume": 5484156.0,
     "amount": 1742198393.6,
-    "amplitude": 17.21744966442953,
-    "change": -9.306773959501346,
-    "year_change": 92.30769230769229
+    "amplitude": 17.2174,
+    "change": -9.3068,
+    "year_change": 92.3077
    },
    {
     "code": "SZSE.123270",
@@ -194,9 +194,9 @@
     "close": 147.0,
     "volume": 15474458.0,
     "amount": 2442205056.6,
-    "amplitude": 16.358658453114305,
-    "change": -16.779891304347817,
-    "year_change": -6.547997457088373
+    "amplitude": 16.3587,
+    "change": -16.7799,
+    "year_change": -6.548
    },
    {
     "code": "SHSE.113703",
@@ -208,9 +208,9 @@
     "close": 143.85,
     "volume": 26362520.0,
     "amount": 3855058661.0,
-    "amplitude": 12.49603809327251,
-    "change": 4.5132884813786855,
-    "year_change": -0.5420578840383272
+    "amplitude": 12.496,
+    "change": 4.5133,
+    "year_change": -0.5421
    },
    {
     "code": "SHSE.113707",
@@ -222,9 +222,9 @@
     "close": 156.608,
     "volume": 11721960.0,
     "amount": 1877495147.0,
-    "amplitude": 9.83181626378926,
-    "change": 2.6136981634003575,
-    "year_change": -0.4399237126509914
+    "amplitude": 9.8318,
+    "change": 2.6137,
+    "year_change": -0.4399
    },
    {
     "code": "SHSE.118065",
@@ -236,9 +236,9 @@
     "close": 135.419,
     "volume": 10638600.0,
     "amount": 1460248594.0,
-    "amplitude": 8.653401203146682,
-    "change": 3.1331632458779124,
-    "year_change": -13.910362364907813
+    "amplitude": 8.6534,
+    "change": 3.1332,
+    "year_change": -13.9104
    },
    {
     "code": "SZSE.123118",
@@ -250,9 +250,9 @@
     "close": 437.074,
     "volume": 2171726.0,
     "amount": 969597129.15,
-    "amplitude": 8.505111485260874,
-    "change": -1.5599099099099067,
-    "year_change": -64.43661513425549
+    "amplitude": 8.5051,
+    "change": -1.5599,
+    "year_change": -64.4366
    },
    {
     "code": "SHSE.111024",
@@ -264,9 +264,9 @@
     "close": 167.791,
     "volume": 15349730.0,
     "amount": 2616045493.0,
-    "amplitude": 8.244785276073618,
-    "change": -0.36400560556756334,
-    "year_change": 6.6694214876033
+    "amplitude": 8.2448,
+    "change": -0.364,
+    "year_change": 6.6694
    },
    {
     "code": "SHSE.118058",
@@ -278,9 +278,9 @@
     "close": 263.905,
     "volume": 8917190.0,
     "amount": 2357633314.0,
-    "amplitude": 7.364341085271309,
-    "change": -6.735815383527999,
-    "year_change": -14.057895028218049
+    "amplitude": 7.3643,
+    "change": -6.7358,
+    "year_change": -14.0579
    },
    {
     "code": "SHSE.118056",
@@ -292,9 +292,9 @@
     "close": 178.295,
     "volume": 2451430.0,
     "amount": 432870851.0,
-    "amplitude": 7.286046511627919,
-    "change": -5.214668481265694,
-    "year_change": -11.79889782632355
+    "amplitude": 7.286,
+    "change": -5.2147,
+    "year_change": -11.7989
    }
   ],
   "gain_top10": [
@@ -308,9 +308,9 @@
     "close": 143.85,
     "volume": 26362520.0,
     "amount": 3855058661.0,
-    "amplitude": 12.49603809327251,
-    "change": 4.5132884813786855,
-    "year_change": -0.5420578840383272
+    "amplitude": 12.496,
+    "change": 4.5133,
+    "year_change": -0.5421
    },
    {
     "code": "SHSE.118065",
@@ -322,9 +322,9 @@
     "close": 135.419,
     "volume": 10638600.0,
     "amount": 1460248594.0,
-    "amplitude": 8.653401203146682,
-    "change": 3.1331632458779124,
-    "year_change": -13.910362364907813
+    "amplitude": 8.6534,
+    "change": 3.1332,
+    "year_change": -13.9104
    },
    {
     "code": "SZSE.127061",
@@ -336,9 +336,9 @@
     "close": 88.699,
     "volume": 5301234.0,
     "amount": 471780273.43,
-    "amplitude": 2.131444759206791,
-    "change": 3.0233692622189112,
-    "year_change": -25.29729820778871
+    "amplitude": 2.1314,
+    "change": 3.0234,
+    "year_change": -25.2973
    },
    {
     "code": "SHSE.113707",
@@ -350,9 +350,9 @@
     "close": 156.608,
     "volume": 11721960.0,
     "amount": 1877495147.0,
-    "amplitude": 9.83181626378926,
-    "change": 2.6136981634003575,
-    "year_change": -0.4399237126509914
+    "amplitude": 9.8318,
+    "change": 2.6137,
+    "year_change": -0.4399
    },
    {
     "code": "SZSE.127078",
@@ -364,9 +364,9 @@
     "close": 134.8,
     "volume": 194792.0,
     "amount": 25973470.09,
-    "amplitude": 2.5968886047432083,
-    "change": 1.4945601023980792,
-    "year_change": -1.2823047798990683
+    "amplitude": 2.5969,
+    "change": 1.4946,
+    "year_change": -1.2823
    },
    {
     "code": "SHSE.111025",
@@ -378,9 +378,9 @@
     "close": 131.739,
     "volume": 624270.0,
     "amount": 81454783.0,
-    "amplitude": 3.9131455399060933,
-    "change": 1.438350363052554,
-    "year_change": -7.533410073558311
+    "amplitude": 3.9131,
+    "change": 1.4384,
+    "year_change": -7.5334
    },
    {
     "code": "SZSE.123283",
@@ -392,9 +392,9 @@
     "close": 170.8,
     "volume": 8402970.0,
     "amount": 1455607220.83,
-    "amplitude": 5.8362499626073205,
-    "change": 1.4071127471353195,
-    "year_change": 8.582326764144943
+    "amplitude": 5.8362,
+    "change": 1.4071,
+    "year_change": 8.5823
    },
    {
     "code": "SZSE.127069",
@@ -406,9 +406,9 @@
     "close": 129.0,
     "volume": 7424088.0,
     "amount": 965339203.49,
-    "amplitude": 4.8911117237033785,
-    "change": 1.2241054613935987,
-    "year_change": 1.2845073961244902
+    "amplitude": 4.8911,
+    "change": 1.2241,
+    "year_change": 1.2845
    },
    {
     "code": "SHSE.113705",
@@ -420,9 +420,9 @@
     "close": 129.754,
     "volume": 1418890.0,
     "amount": 185076680.0,
-    "amplitude": 6.616312291834392,
-    "change": 1.2232225047976941,
-    "year_change": -1.005554199218761
+    "amplitude": 6.6163,
+    "change": 1.2232,
+    "year_change": -1.0056
    },
    {
     "code": "SHSE.111012",
@@ -434,9 +434,9 @@
     "close": 633.424,
     "volume": 6841900.0,
     "amount": 4333754100.0,
-    "amplitude": 6.888089005235587,
-    "change": 1.2190893183870122,
-    "year_change": 52.341555393081165
+    "amplitude": 6.8881,
+    "change": 1.2191,
+    "year_change": 52.3416
    }
   ],
   "loss_top10": [
@@ -450,9 +450,9 @@
     "close": 147.0,
     "volume": 15474458.0,
     "amount": 2442205056.6,
-    "amplitude": 16.358658453114305,
-    "change": -16.779891304347817,
-    "year_change": -6.547997457088373
+    "amplitude": 16.3587,
+    "change": -16.7799,
+    "year_change": -6.548
    },
    {
     "code": "SZSE.127080",
@@ -464,9 +464,9 @@
     "close": 260.512,
     "volume": 12519610.0,
     "amount": 3388935019.01,
-    "amplitude": 17.91896608650536,
-    "change": -12.167228590694545,
-    "year_change": 109.01658416040179
+    "amplitude": 17.919,
+    "change": -12.1672,
+    "year_change": 109.0166
    },
    {
     "code": "SZSE.123273",
@@ -478,9 +478,9 @@
     "close": 302.5,
     "volume": 5484156.0,
     "amount": 1742198393.6,
-    "amplitude": 17.21744966442953,
-    "change": -9.306773959501346,
-    "year_change": 92.30769230769229
+    "amplitude": 17.2174,
+    "change": -9.3068,
+    "year_change": 92.3077
    },
    {
     "code": "SHSE.118058",
@@ -492,9 +492,9 @@
     "close": 263.905,
     "volume": 8917190.0,
     "amount": 2357633314.0,
-    "amplitude": 7.364341085271309,
-    "change": -6.735815383527999,
-    "year_change": -14.057895028218049
+    "amplitude": 7.3643,
+    "change": -6.7358,
+    "year_change": -14.0579
    },
    {
     "code": "SZSE.123241",
@@ -506,9 +506,9 @@
     "close": 361.999,
     "volume": 2896071.0,
     "amount": 1040976706.79,
-    "amplitude": 6.518354486225242,
-    "change": -6.093802692676853,
-    "year_change": -33.56451234015063
+    "amplitude": 6.5184,
+    "change": -6.0938,
+    "year_change": -33.5645
    },
    {
     "code": "SHSE.118064",
@@ -520,9 +520,9 @@
     "close": 230.615,
     "volume": 4160260.0,
     "amount": 953974513.0,
-    "amplitude": 5.333333333333323,
-    "change": -5.2160653662466245,
-    "year_change": 46.60839160839161
+    "amplitude": 5.3333,
+    "change": -5.2161,
+    "year_change": 46.6084
    },
    {
     "code": "SHSE.118056",
@@ -534,9 +534,9 @@
     "close": 178.295,
     "volume": 2451430.0,
     "amount": 432870851.0,
-    "amplitude": 7.286046511627919,
-    "change": -5.214668481265694,
-    "year_change": -11.79889782632355
+    "amplitude": 7.286,
+    "change": -5.2147,
+    "year_change": -11.7989
    },
    {
     "code": "SZSE.123176",
@@ -548,9 +548,9 @@
     "close": 236.4,
     "volume": 7722064.0,
     "amount": 1824095515.05,
-    "amplitude": 5.252237063934628,
-    "change": -4.638967325534493,
-    "year_change": 64.48650153075425
+    "amplitude": 5.2522,
+    "change": -4.639,
+    "year_change": 64.4865
    },
    {
     "code": "SHSE.118007",
@@ -562,9 +562,9 @@
     "close": 147.36,
     "volume": 9303070.0,
     "amount": 1378290494.0,
-    "amplitude": 6.154910096818811,
-    "change": -4.265064154620757,
-    "year_change": 5.138486565162204
+    "amplitude": 6.1549,
+    "change": -4.2651,
+    "year_change": 5.1385
    },
    {
     "code": "SHSE.118059",
@@ -576,9 +576,9 @@
     "close": 158.017,
     "volume": 1177440.0,
     "amount": 186087554.0,
-    "amplitude": 3.521665605730351,
-    "change": -3.5446576814142094,
-    "year_change": 8.52145128391788
+    "amplitude": 3.5217,
+    "change": -3.5447,
+    "year_change": 8.5215
    }
   ],
   "year_loss_top10": [
@@ -592,9 +592,9 @@
     "close": 437.074,
     "volume": 2171726.0,
     "amount": 969597129.15,
-    "amplitude": 8.505111485260874,
-    "change": -1.5599099099099067,
-    "year_change": -64.43661513425549
+    "amplitude": 8.5051,
+    "change": -1.5599,
+    "year_change": -64.4366
    },
    {
     "code": "SZSE.127070",
@@ -606,9 +606,9 @@
     "close": 169.69,
     "volume": 1261495.0,
     "amount": 212547237.23,
-    "amplitude": 3.0974198215577564,
-    "change": -0.6615150450766882,
-    "year_change": -41.11870640896631
+    "amplitude": 3.0974,
+    "change": -0.6615,
+    "year_change": -41.1187
    },
    {
     "code": "SHSE.118027",
@@ -620,9 +620,9 @@
     "close": 70.096,
     "volume": 2675010.0,
     "amount": 187366346.0,
-    "amplitude": 2.5800865800865713,
-    "change": -0.1652139235458372,
-    "year_change": -38.117098665159965
+    "amplitude": 2.5801,
+    "change": -0.1652,
+    "year_change": -38.1171
    },
    {
     "code": "SHSE.113615",
@@ -634,9 +634,9 @@
     "close": 429.366,
     "volume": 560450.0,
     "amount": 236585480.0,
-    "amplitude": 5.520405628534264,
-    "change": 1.0800936018343643,
-    "year_change": -37.4045467666174
+    "amplitude": 5.5204,
+    "change": 1.0801,
+    "year_change": -37.4045
    },
    {
     "code": "SHSE.110081",
@@ -648,9 +648,9 @@
     "close": 77.832,
     "volume": 1038320.0,
     "amount": 80650027.0,
-    "amplitude": 0.5884630274874292,
-    "change": -0.45913212518066127,
-    "year_change": -33.736314257011024
+    "amplitude": 0.5885,
+    "change": -0.4591,
+    "year_change": -33.7363
    },
    {
     "code": "SZSE.123241",
@@ -662,9 +662,9 @@
     "close": 361.999,
     "volume": 2896071.0,
     "amount": 1040976706.79,
-    "amplitude": 6.518354486225242,
-    "change": -6.093802692676853,
-    "year_change": -33.56451234015063
+    "amplitude": 6.5184,
+    "change": -6.0938,
+    "year_change": -33.5645
    },
    {
     "code": "SZSE.127084",
@@ -676,9 +676,9 @@
     "close": 131.56,
     "volume": 341279.0,
     "amount": 44893408.71,
-    "amplitude": 1.346958801612974,
-    "change": -0.13663276149993298,
-    "year_change": -33.353596757852074
+    "amplitude": 1.347,
+    "change": -0.1366,
+    "year_change": -33.3536
    },
    {
     "code": "SZSE.123222",
@@ -690,9 +690,9 @@
     "close": 130.2,
     "volume": 80897.0,
     "amount": 10485684.71,
-    "amplitude": 1.4708396139920143,
-    "change": -0.30551535616658576,
-    "year_change": -31.29287598944591
+    "amplitude": 1.4708,
+    "change": -0.3055,
+    "year_change": -31.2929
    },
    {
     "code": "SZSE.123131",
@@ -704,9 +704,9 @@
     "close": 165.89,
     "volume": 1237342.0,
     "amount": 205061044.3,
-    "amplitude": 2.659594016832245,
-    "change": -1.9197455317287226,
-    "year_change": -31.28003314001657
+    "amplitude": 2.6596,
+    "change": -1.9197,
+    "year_change": -31.28
    },
    {
     "code": "SZSE.123209",
@@ -718,11 +718,16 @@
     "close": 140.0,
     "volume": 204700.0,
     "amount": 28461757.73,
-    "amplitude": 1.839507336993984,
-    "change": -0.13054364651918782,
-    "year_change": -30.789689641193984
+    "amplitude": 1.8395,
+    "change": -0.1305,
+    "year_change": -30.7897
    }
   ]
  },
- "notes": "口径：仅统计状态为可交易的可转债；一年涨跌幅为相对约一年前首个可用收盘价的涨跌。"
+ "notes": "口径：仅统计状态为可交易的可转债；一年涨跌幅为相对约一年前首个可用收盘价的涨跌。",
+ "meta": {
+  "schema_version": 1,
+  "updated_at": "2026-12-17T22:46:01+08:00",
+  "source": "csv"
+ }
 }

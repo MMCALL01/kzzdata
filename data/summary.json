@@ -1,0 +1,93 @@
+{
+ "schema_version": 1,
+ "days": [
+  {
+   "date": "2026-12-10",
+   "tradable": 307,
+   "suspended": 10,
+   "total_amount": 74095211975.88,
+   "hash": "fdd3791893",
+   "updated_at": "2026-12-17T22:46:01+08:00"
+  },
+  {
+   "date": "2026-12-11",
+   "tradable": 306,
+   "suspended": 8,
+   "total_amount": 59009255215.72,
+   "hash": "3adb45c2aa",
+   "updated_at": "2026-12-17T22:46:01+08:00"
+  },
+  {
+   "date": "2026-12-14",
+   "tradable": 307,
+   "suspended": 8,
+   "total_amount": 50590626945.2,
+   "hash": "9a8737e842",
+   "updated_at": "2026-12-17T22:46:01+08:00"
+  },
+  {
+   "date": "2026-12-15",
+   "tradable": 306,
+   "suspended": 8,
+   "total_amount": 63744027015.24,
+   "hash": "325f28f572",
+   "updated_at": "2026-12-17T22:46:01+08:00"
+  },
+  {
+   "date": "2026-12-16",
+   "tradable": 305,
+   "suspended": 8,
+   "total_amount": 73845920495.17,
+   "hash": "b470badb9d",
+   "updated_at": "2026-12-17T22:46:01+08:00"
+  },
+  {
+   "date": "2026-12-17",
+   "tradable": 305,
+   "suspended": 8,
+   "total_amount": 65478469913.53,
+   "hash": "d59a12099e",
+   "updated_at": "2026-12-17T22:46:01+08:00"
+  },
+  {
+   "date": "2026-12-18",
+   "tradable": 303,
+   "suspended": 10,
+   "total_amount": 59257897293.1,
+   "hash": "7287e10282",
+   "updated_at": "2026-12-18T17:56:14+08:00"
+  },
+  {
+   "date": "2026-12-21",
+   "tradable": 302,
+   "suspended": 10,
+   "total_amount": 65164806740.36,
+   "hash": "d784b49565",
+   "updated_at": "2026-12-21T17:46:34+08:00"
+  },
+  {
+   "date": "2026-12-22",
+   "tradable": 302,
+   "suspended": 9,
+   "total_amount": 58464108739.05,
+   "hash": "4e907a7b0e",
+   "updated_at": "2026-12-22T18:30:13+08:00"
+  },
+  {
+   "date": "2026-12-23",
+   "tradable": 301,
+   "suspended": 10,
+   "total_amount": 52152015398.34,
+   "hash": "39237997e6",
+   "updated_at": "2026-12-23T17:46:47+08:00"
+  },
+  {
+   "date": "2026-12-24",
+   "tradable": 300,
+   "suspended": 9,
+   "total_amount": 67937843398.24,
+   "hash": "a960b28924",
+   "updated_at": "2026-12-24T18:34:50+08:00"
+  }
+ ]
+}

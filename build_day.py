@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把每日可转债 CSV 转成网站用的 JSON，并更新日期目录。
+"""把每日可转债 CSV 转成网站用的 JSON，并重建派生目录与汇总索引。
 
 用法:
     python3 build_day.py 2026-12-11 daily.csv
@@ -7,61 +7,81 @@
 CSV 需包含列（与现有报告一致）:
     代码,名称,状态,开盘,最高,最低,收盘,成交量,成交额,振幅%,涨跌幅%,一年涨跌幅%
 """
+from __future__ import annotations
+
 import csv
-import json
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).parent
-DATA = ROOT / "data"
+from publisher import (
+    COLMAP,
+    DATA,
+    DEFAULT_NOTES,
+    NUMERIC,
+    ROOT,
+    TABLE_TITLES,
+    ValidationError,
+    parse_num as num,
+    publish_day,
+    validate_date,
+)
 
-COLMAP = {
-    "代码": "code", "名称": "name", "状态": "status",
-    "开盘": "open", "最高": "high", "最低": "low", "收盘": "close",
-    "昨收": "pre_close",
-    "成交量": "volume", "成交额": "amount",
-    "振幅%": "amplitude", "涨跌幅%": "change", "一年涨跌幅%": "year_change",
-}
-NUMERIC = {"open", "high", "low", "close", "pre_close", "volume", "amount",
-           "amplitude", "change", "year_change"}
-
-
-def num(v):
-    try:
-        return float(str(v).replace(",", "").replace("%", ""))
-    except (TypeError, ValueError):
-        return None
+REQUIRED_CSV_COLUMNS = ("代码", "名称", "状态", "收盘", "成交额", "振幅%", "涨跌幅%")
 
 
-def build_day(date: str, csv_path: str, data_dir: Path = DATA) -> dict:
-    with open(csv_path, encoding="utf-8-sig", newline="") as f:
+def build_day(date: str, csv_path: str | Path, data_dir: Path = DATA) -> dict:
+    date = validate_date(date)
+    csv_file = Path(csv_path)
+    if not csv_file.is_file():
+        raise FileNotFoundError(f"找不到 CSV 文件：{csv_file}")
+
+    with csv_file.open(encoding="utf-8-sig", newline="") as f:
+        reader = csv.DictReader(f)
+        fieldnames = set(reader.fieldnames or [])
+        missing_cols = [c for c in REQUIRED_CSV_COLUMNS if c not in fieldnames]
+        if missing_cols:
+            raise ValidationError(f"CSV 缺少必要列：{', '.join(missing_cols)}")
+
         rows = []
-        for raw in csv.DictReader(f):
+        seen_codes = set()
+        for raw in reader:
+            code = (raw.get("代码") or "").strip()
+            name = (raw.get("名称") or "").strip()
+            if not code and not name:
+                # 忽略纯空行
+                continue
+            if code in seen_codes:
+                raise ValidationError(f"CSV 存在重复转债代码：{code}")
+            seen_codes.add(code)
+
             row = {}
             for cn, en in COLMAP.items():
+                if cn not in fieldnames:
+                    continue
                 v = raw.get(cn)
                 row[en] = num(v) if en in NUMERIC else (v or "").strip()
             rows.append(row)
 
-    tradable = [r for r in rows if r["status"] == "可交易"]
-    def top(key, reverse=True):
-        eligible = [row for row in tradable if row[key] is not None]
-        return sorted(eligible, key=lambda row: row[key], reverse=reverse)[:10]
+    tradable = [r for r in rows if r.get("status") == "可交易"]
+    if not tradable:
+        raise ValidationError(f"{date} 没有状态为「可交易」的有效记录，拒绝发布")
+
+    def top(key: str, reverse: bool = True) -> list[dict]:
+        eligible = [row for row in tradable if row.get(key) is not None]
+        return sorted(
+            eligible,
+            key=lambda row: (row[key], row.get("code", "")),
+            reverse=reverse,
+        )[:10]
 
     day = {
         "date": date,
         "metrics": {
             "tradable": len(tradable),
             "suspended": len(rows) - len(tradable),
-            "total_amount": sum(r["amount"] or 0 for r in tradable),
+            "total_amount": sum(r.get("amount") or 0 for r in tradable),
         },
-        "table_titles": {
-            "amount_top10": "成交额前10",
-            "amplitude_top10": "日内振幅前10",
-            "gain_top10": "当日涨幅前10",
-            "loss_top10": "当日跌幅前10",
-            "year_loss_top10": "一年跌幅前10",
-        },
+        "table_titles": dict(TABLE_TITLES),
         "tables": {
             "amount_top10": top("amount"),
             "amplitude_top10": top("amplitude"),
@@ -69,23 +89,20 @@ def build_day(date: str, csv_path: str, data_dir: Path = DATA) -> dict:
             "loss_top10": top("change", reverse=False),
             "year_loss_top10": top("year_change", reverse=False),
         },
-        "notes": "口径：仅统计状态为可交易的可转债；一年涨跌幅为相对约一年前首个可用收盘价的涨跌。",
+        "notes": DEFAULT_NOTES,
     }
 
-    data_dir.mkdir(parents=True, exist_ok=True)
-    (data_dir / f"{date}.json").write_text(
-        json.dumps(day, ensure_ascii=False, indent=1), encoding="utf-8")
-
-    index_path = data_dir / "index.json"
-    dates = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else []
-    if date not in dates:
-        dates.append(date)
-    index_path.write_text(json.dumps(sorted(dates), ensure_ascii=False), encoding="utf-8")
-    print(f"已生成 data/{date}.json，目录共 {len(dates)} 天")
-    return day
+    normalized, changed = publish_day(day, data_dir=data_dir, source="csv")
+    status = "已生成/更新" if changed else "内容无变化（幂等跳过）"
+    index_dates = len(list(data_dir.glob("????-??-??.json")))
+    print(f"{status} data/{date}.json，目录共 {index_dates} 天")
+    return normalized
 
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:
         sys.exit(__doc__)
-    build_day(sys.argv[1], sys.argv[2])
+    try:
+        build_day(sys.argv[1], sys.argv[2])
+    except (ValidationError, FileNotFoundError) as exc:
+        sys.exit(f"发布失败：{exc}")
