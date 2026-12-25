@@ -49,6 +49,8 @@ COLMAP = {
     "转股价值": "conv_value",
     "转股溢价率%": "premium",
     "双低值": "double_low",
+    "剩余年限": "remain_years",
+    "转股起始日": "conv_start_date",
 }
 
 ROW_FIELD_ORDER = [
@@ -73,11 +75,16 @@ ROW_FIELD_ORDER = [
     "conv_value",
     "premium",
     "double_low",
+    "remain_years",
+    "conv_start_date",
 ]
 
 ALL_BOND_FIELD_ORDER = [
     "code",
     "name",
+    "open",
+    "high",
+    "low",
     "close",
     "pre_close",
     "change",
@@ -92,6 +99,8 @@ ALL_BOND_FIELD_ORDER = [
     "conv_value",
     "premium",
     "double_low",
+    "remain_years",
+    "conv_start_date",
 ]
 
 NUMERIC = {
@@ -111,6 +120,7 @@ NUMERIC = {
     "conv_value",
     "premium",
     "double_low",
+    "remain_years",
 }
 
 ROUND_DIGITS = {
@@ -130,6 +140,7 @@ ROUND_DIGITS = {
     "conv_value": 4,
     "premium": 4,
     "double_low": 4,
+    "remain_years": 2,
 }
 
 TABLE_KEYS = [
@@ -519,7 +530,7 @@ def iter_day_files(data_dir: Path = DATA) -> list[tuple[str, Path]]:
         return []
     files: list[tuple[str, Path]] = []
     for path in sorted(data_dir.glob("*.json")):
-        if path.name in ("index.json", "summary.json"):
+        if path.name in ("index.json", "summary.json", "taxonomy.json"):
             continue
         if DATE_RE.fullmatch(path.stem):
             files.append((path.stem, path))
@@ -687,10 +698,20 @@ def validate_repository(data_dir: Path = DATA) -> list[str]:
 
     # 检查是否存在命名不规范的 JSON 文件
     for path in sorted(data_dir.glob("*.json")):
-        if path.name in ("index.json", "summary.json"):
+        if path.name in ("index.json", "summary.json", "taxonomy.json"):
             continue
         if not DATE_RE.fullmatch(path.stem):
             errors.append(f"存在非规范命名的 JSON 文件：{path.name}")
+
+    taxonomy_path = data_dir / "taxonomy.json"
+    if taxonomy_path.exists():
+        try:
+            tax_doc = json.loads(taxonomy_path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"data/taxonomy.json 不是合法 JSON：{exc}")
+        else:
+            if not isinstance(tax_doc, dict) or not isinstance(tax_doc.get("stocks"), dict):
+                errors.append("data/taxonomy.json 结构非法（缺少 stocks 字典）")
 
     day_files = iter_day_files(data_dir)
     expected_dates: list[str] = []

@@ -72,7 +72,9 @@
     "conv_price": 11.11,
     "conv_value": 485.6886,
     "premium": 62.4973,
-    "double_low": 851.7283
+    "double_low": 851.7283,
+    "remain_years": 2.04,
+    "conv_start_date": "2023-07-10"
    },
    {
     "code": "SZSE.123215",
@@ -95,7 +97,9 @@
     "conv_price": 12.0,
     "conv_value": 92.0,
     "premium": 30.1228,
-    "double_low": 149.8358
+    "double_low": 149.8358,
+    "remain_years": 2.61,
+    "conv_start_date": "2024-02-19"
    },
    {
     "code": "SHSE.113706",
@@ -118,7 +122,9 @@
     "conv_price": 30.52,
     "conv_value": 104.8493,
     "premium": 45.8503,
-    "double_low": 198.7733
+    "double_low": 198.7733,
+    "remain_years": 5.48,
+    "conv_start_date": "2026-12-22"
    },
    {
     "code": "SZSE.123273",
@@ -141,7 +147,9 @@
     "conv_price": 14.43,
     "conv_value": 72.28,
     "premium": 303.2472,
-    "double_low": 594.7142
+    "double_low": 594.7142,
+    "remain_years": 5.49,
+    "conv_start_date": "2026-12-24"
    },
    {
     "code": "SZSE.123176",
@@ -164,7 +172,9 @@
     "conv_price": 64.51,
     "conv_value": 187.8778,
     "premium": 24.3414,
-    "double_low": 257.9514
+    "double_low": 257.9514,
+    "remain_years": 2.19,
+    "conv_start_date": "2023-09-08"
    },
    {
     "code": "SZSE.123260",
@@ -187,7 +197,9 @@
     "conv_price": 45.0,
     "conv_value": 111.2889,
     "premium": 44.1905,
-    "double_low": 204.6585
+    "double_low": 204.6585,
+    "remain_years": 4.88,
+    "conv_start_date": "2026-05-13"
    },
    {
     "code": "SZSE.127118",
@@ -210,7 +222,9 @@
     "conv_price": 18.48,
     "conv_value": 82.7922,
     "premium": 76.7075,
-    "double_low": 223.0075
+    "double_low": 223.0075,
+    "remain_years": 5.82,
+    "conv_start_date": "2027-04-21"
    },
    {
     "code": "SHSE.118051",
@@ -233,7 +247,9 @@
     "conv_price": 40.13,
     "conv_value": 271.1189,
     "premium": 2.1947,
-    "double_low": 279.2637
+    "double_low": 279.2637,
+    "remain_years": 3.93,
+    "conv_start_date": "2025-06-04"
    },
    {
     "code": "SHSE.118027",
@@ -256,7 +272,9 @@
     "conv_price": 5.26,
     "conv_value": 19.0114,
     "premium": 172.3523,
-    "double_low": 224.1303
+    "double_low": 224.1303,
+    "remain_years": 1.94,
+    "conv_start_date": "2023-06-02"
    },
    {
     "code": "SHSE.118007",
@@ -279,7 +297,9 @@
     "conv_price": 16.5,
     "conv_value": 127.7576,
     "premium": 17.6971,
-    "double_low": 168.0641
+    "double_low": 168.0641,
+    "remain_years": 1.25,
+    "conv_start_date": "2022-09-28"
    }
   ],
   "amplitude_top10": [
@@ -304,7 +324,9 @@
     "conv_price": 30.52,
     "conv_value": 104.8493,
     "premium": 45.8503,
-    "double_low": 198.7733
+    "double_low": 198.7733,
+    "remain_years": 5.48,
+    "conv_start_date": "2026-12-22"
    },
    {
     "code": "SHSE.118027",
@@ -327,7 +349,9 @@
     "conv_price": 5.26,
     "conv_value": 19.0114,
     "premium": 172.3523,
-    "double_low": 224.1303
+    "double_low": 224.1303,
+    "remain_years": 1.94,
+    "conv_start_date": "2023-06-02"
    },
    {
     "code": "SZSE.123215",
@@ -350,7 +374,9 @@
     "conv_price": 12.0,
     "conv_value": 92.0,
     "premium": 30.1228,
-    "double_low": 149.8358
+    "double_low": 149.8358,
+    "remain_years": 2.61,
+    "conv_start_date": "2024-02-19"
    },
    {
     "code": "SHSE.118058",
@@ -373,7 +399,9 @@
     "conv_price": 33.29,
     "conv_value": 164.0132,
     "premium": 33.1893,
-    "double_low": 251.6373
+    "double_low": 251.6373,
+    "remain_years": 4.62,
+    "conv_start_date": "2026-02-12"
    },
    {
     "code": "SHSE.118064",
@@ -396,7 +424,9 @@
     "conv_price": 48.5,
     "conv_value": 148.5361,
     "premium": 34.9638,
-    "double_low": 235.4338
+    "double_low": 235.4338,
+    "remain_years": 5.05,
+    "conv_start_date": "2026-07-14"
    },
    {
     "code": "SZSE.123260",
@@ -419,7 +449,9 @@
     "conv_price": 45.0,
     "conv_value": 111.2889,
     "premium": 44.1905,
-    "double_low": 204.6585
+    "double_low": 204.6585,
+    "remain_years": 4.88,
+    "conv_start_date": "2026-05-13"
    },
    {
     "code": "SHSE.111012",
@@ -442,7 +474,9 @@
     "conv_price": 11.11,
     "conv_value": 485.6886,
     "premium": 62.4973,
-    "double_low": 851.7283
+    "double_low": 851.7283,
+    "remain_years": 2.04,
+    "conv_start_date": "2023-07-10"
    },
    {
     "code": "SZSE.123176",
@@ -465,7 +499,9 @@
     "conv_price": 64.51,
     "conv_value": 187.8778,
     "premium": 24.3414,
-    "double_low": 257.9514
+    "double_low": 257.9514,
+    "remain_years": 2.19,
+    "conv_start_date": "2023-09-08"
    },
    {
     "code": "SZSE.127118",
@@ -488,7 +524,9 @@
     "conv_price": 18.48,
     "conv_value": 82.7922,
     "premium": 76.7075,
-    "double_low": 223.0075
+    "double_low": 223.0075,
+    "remain_years": 5.82,
+    "conv_start_date": "2027-04-21"
    },
    {
     "code": "SZSE.123247",
@@ -511,7 +549,9 @@
     "conv_price": 11.15,
     "conv_value": 144.3049,
     "premium": 12.0759,
-    "double_low": 173.8069
+    "double_low": 173.8069,
+    "remain_years": 3.65,
+    "conv_start_date": "2025-02-24"
    }
   ],
   "gain_top10": [
@@ -536,7 +576,9 @@
     "conv_price": 11.15,
     "conv_value": 144.3049,
     "premium": 12.0759,
-    "double_low": 173.8069
+    "double_low": 173.8069,
+    "remain_years": 3.65,
+    "conv_start_date": "2025-02-24"
    },
    {
     "code": "SHSE.113706",
@@ -559,7 +601,9 @@
     "conv_price": 30.52,
     "conv_value": 104.8493,
     "premium": 45.8503,
-    "double_low": 198.7733
+    "double_low": 198.7733,
+    "remain_years": 5.48,
+    "conv_start_date": "2026-12-22"
    },
    {
     "code": "SZSE.123215",
@@ -582,7 +626,9 @@
     "conv_price": 12.0,
     "conv_value": 92.0,
     "premium": 30.1228,
-    "double_low": 149.8358
+    "double_low": 149.8358,
+    "remain_years": 2.61,
+    "conv_start_date": "2024-02-19"
    },
    {
     "code": "SZSE.127118",
@@ -605,7 +651,9 @@
     "conv_price": 18.48,
     "conv_value": 82.7922,
     "premium": 76.7075,
-    "double_low": 223.0075
+    "double_low": 223.0075,
+    "remain_years": 5.82,
+    "conv_start_date": "2027-04-21"
    },
    {
     "code": "SHSE.118027",
@@ -628,7 +676,9 @@
     "conv_price": 5.26,
     "conv_value": 19.0114,
     "premium": 172.3523,
-    "double_low": 224.1303
+    "double_low": 224.1303,
+    "remain_years": 1.94,
+    "conv_start_date": "2023-06-02"
    },
    {
     "code": "SZSE.127110",
@@ -651,7 +701,9 @@
     "conv_price": 3.58,
     "conv_value": 129.0503,
     "premium": -0.2714,
-    "double_low": 128.4286
+    "double_low": 128.4286,
+    "remain_years": 0.02,
+    "conv_start_date": "2026-01-15"
    },
    {
     "code": "SZSE.127070",
@@ -674,7 +726,9 @@
     "conv_price": 10.56,
     "conv_value": 158.5227,
     "premium": 13.2141,
-    "double_low": 192.6841
+    "double_low": 192.6841,
+    "remain_years": 1.65,
+    "conv_start_date": "2023-02-23"
    },
    {
     "code": "SZSE.123263",
@@ -697,7 +751,9 @@
     "conv_price": 43.42,
     "conv_value": 87.4942,
     "premium": 60.3511,
-    "double_low": 200.6491
+    "double_low": 200.6491,
+    "remain_years": 4.98,
+    "conv_start_date": "2026-06-22"
    },
    {
     "code": "SZSE.127053",
@@ -720,7 +776,9 @@
     "conv_price": 17.23,
     "conv_value": 180.5572,
     "premium": 10.4913,
-    "double_low": 209.9913
+    "double_low": 209.9913,
+    "remain_years": 1.09,
+    "conv_start_date": "2022-07-28"
    },
    {
     "code": "SZSE.123194",
@@ -743,7 +801,9 @@
     "conv_price": 24.79,
     "conv_value": 101.3715,
     "premium": 27.8495,
-    "double_low": 157.4525
+    "double_low": 157.4525,
+    "remain_years": 2.31,
+    "conv_start_date": "2023-10-20"
    }
   ],
   "loss_top10": [
@@ -768,7 +828,9 @@
     "conv_price": 48.5,
     "conv_value": 148.5361,
     "premium": 34.9638,
-    "double_low": 235.4338
+    "double_low": 235.4338,
+    "remain_years": 5.05,
+    "conv_start_date": "2026-07-14"
    },
    {
     "code": "SHSE.118058",
@@ -791,7 +853,9 @@
     "conv_price": 33.29,
     "conv_value": 164.0132,
     "premium": 33.1893,
-    "double_low": 251.6373
+    "double_low": 251.6373,
+    "remain_years": 4.62,
+    "conv_start_date": "2026-02-12"
    },
    {
     "code": "SZSE.127096",
@@ -814,7 +878,9 @@
     "conv_price": 13.17,
     "conv_value": 192.5588,
     "premium": 17.7069,
-    "double_low": 244.3619
+    "double_low": 244.3619,
+    "remain_years": 2.84,
+    "conv_start_date": "2024-05-06"
    },
    {
     "code": "SHSE.118007",
@@ -837,7 +903,9 @@
     "conv_price": 16.5,
     "conv_value": 127.7576,
     "premium": 17.6971,
-    "double_low": 168.0641
+    "double_low": 168.0641,
+    "remain_years": 1.25,
+    "conv_start_date": "2022-09-28"
    },
    {
     "code": "SZSE.123255",
@@ -860,7 +928,9 @@
     "conv_price": 28.38,
     "conv_value": 207.012,
     "premium": 33.7758,
-    "double_low": 310.7078
+    "double_low": 310.7078,
+    "remain_years": 4.28,
+    "conv_start_date": "2025-10-09"
    },
    {
     "code": "SZSE.123118",
@@ -883,7 +953,9 @@
     "conv_price": 10.33,
     "conv_value": 216.1665,
     "premium": 76.8997,
-    "double_low": 459.2977
+    "double_low": 459.2977,
+    "remain_years": 0.54,
+    "conv_start_date": "2022-01-13"
    },
    {
     "code": "SHSE.113677",
@@ -906,7 +978,9 @@
     "conv_price": 33.66,
     "conv_value": 121.331,
     "premium": 29.2737,
-    "double_low": 186.1227
+    "double_low": 186.1227,
+    "remain_years": 2.73,
+    "conv_start_date": "2024-03-20"
    },
    {
     "code": "SZSE.123176",
@@ -929,7 +1003,9 @@
     "conv_price": 64.51,
     "conv_value": 187.8778,
     "premium": 24.3414,
-    "double_low": 257.9514
+    "double_low": 257.9514,
+    "remain_years": 2.19,
+    "conv_start_date": "2023-09-08"
    },
    {
     "code": "SZSE.123243",
@@ -952,7 +1028,9 @@
     "conv_price": 7.22,
     "conv_value": 171.6066,
     "premium": 0.2292,
-    "double_low": 172.2292
+    "double_low": 172.2292,
+    "remain_years": 3.55,
+    "conv_start_date": "2025-01-16"
    },
    {
     "code": "SZSE.123241",
@@ -975,7 +1053,9 @@
     "conv_price": 30.8,
     "conv_value": 267.3052,
     "premium": 35.0292,
-    "double_low": 395.9692
+    "double_low": 395.9692,
+    "remain_years": 3.53,
+    "conv_start_date": "2025-01-13"
    }
   ],
   "year_loss_top10": [
@@ -1000,7 +1080,9 @@
     "conv_price": 10.33,
     "conv_value": 216.1665,
     "premium": 76.8997,
-    "double_low": 459.2977
+    "double_low": 459.2977,
+    "remain_years": 0.54,
+    "conv_start_date": "2022-01-13"
    },
    {
     "code": "SHSE.118027",
@@ -1023,7 +1105,9 @@
     "conv_price": 5.26,
     "conv_value": 19.0114,
     "premium": 172.3523,
-    "double_low": 224.1303
+    "double_low": 224.1303,
+    "remain_years": 1.94,
+    "conv_start_date": "2023-06-02"
    },
    {
     "code": "SZSE.127070",
@@ -1046,7 +1130,9 @@
     "conv_price": 10.56,
     "conv_value": 158.5227,
     "premium": 13.2141,
-    "double_low": 192.6841
+    "double_low": 192.6841,
+    "remain_years": 1.65,
+    "conv_start_date": "2023-02-23"
    },
    {
     "code": "SHSE.118058",
@@ -1069,7 +1155,9 @@
     "conv_price": 33.29,
     "conv_value": 164.0132,
     "premium": 33.1893,
-    "double_low": 251.6373
+    "double_low": 251.6373,
+    "remain_years": 4.62,
+    "conv_start_date": "2026-02-12"
    },
    {
     "code": "SHSE.110081",
@@ -1092,7 +1180,9 @@
     "conv_price": 18.0,
     "conv_value": 50.6111,
     "premium": 43.1761,
-    "double_low": 115.6391
+    "double_low": 115.6391,
+    "remain_years": 0.6,
+    "conv_start_date": "2022-02-07"
    },
    {
     "code": "SZSE.123222",
@@ -1115,7 +1205,9 @@
     "conv_price": 16.46,
     "conv_value": 93.1349,
     "premium": 39.8166,
-    "double_low": 170.0346
+    "double_low": 170.0346,
+    "remain_years": 2.71,
+    "conv_start_date": "2024-03-14"
    },
    {
     "code": "SHSE.118050",
@@ -1138,7 +1230,9 @@
     "conv_price": 24.81,
     "conv_value": 153.9702,
     "premium": 16.5089,
-    "double_low": 195.8979
+    "double_low": 195.8979,
+    "remain_years": 3.66,
+    "conv_start_date": "2025-02-27"
    },
    {
     "code": "SZSE.123131",
@@ -1161,7 +1255,9 @@
     "conv_price": 10.03,
     "conv_value": 145.3639,
     "premium": 5.1705,
-    "double_low": 158.0505
+    "double_low": 158.0505,
+    "remain_years": 0.95,
+    "conv_start_date": "2022-06-09"
    },
    {
     "code": "SZSE.123241",
@@ -1184,7 +1280,9 @@
     "conv_price": 30.8,
     "conv_value": 267.3052,
     "premium": 35.0292,
-    "double_low": 395.9692
+    "double_low": 395.9692,
+    "remain_years": 3.53,
+    "conv_start_date": "2025-01-13"
    },
    {
     "code": "SZSE.127084",
@@ -1207,7 +1305,9 @@
     "conv_price": 6.93,
     "conv_value": 112.2655,
     "premium": 13.6226,
-    "double_low": 141.1816
+    "double_low": 141.1816,
+    "remain_years": 2.26,
+    "conv_start_date": "2023-10-09"
    }
   ],
   "double_low_top10": [
@@ -1232,7 +1332,9 @@
     "conv_price": 3.47,
     "conv_value": 78.3862,
     "premium": 11.5503,
-    "double_low": 98.9903
+    "double_low": 98.9903,
+    "remain_years": 1.33,
+    "conv_start_date": "2022-10-26"
    },
    {
     "code": "SZSE.123107",
@@ -1255,7 +1357,9 @@
     "conv_price": 16.09,
     "conv_value": 105.9664,
     "premium": 2.8231,
-    "double_low": 111.7811
+    "double_low": 111.7811,
+    "remain_years": 0.27,
+    "conv_start_date": "2021-10-08"
    },
    {
     "code": "SHSE.118034",
@@ -1278,7 +1382,9 @@
     "conv_price": 4.34,
     "conv_value": 87.5576,
     "premium": 14.2117,
-    "double_low": 114.2127
+    "double_low": 114.2127,
+    "remain_years": 2.33,
+    "conv_start_date": "2023-10-26"
    },
    {
     "code": "SHSE.110081",
@@ -1301,7 +1407,9 @@
     "conv_price": 18.0,
     "conv_value": 50.6111,
     "premium": 43.1761,
-    "double_low": 115.6391
+    "double_low": 115.6391,
+    "remain_years": 0.6,
+    "conv_start_date": "2022-02-07"
    },
    {
     "code": "SZSE.127040",
@@ -1324,7 +1432,9 @@
     "conv_price": 7.15,
     "conv_value": 106.7133,
     "premium": 4.673,
-    "double_low": 116.373
+    "double_low": 116.373,
+    "remain_years": 0.54,
+    "conv_start_date": "2022-01-13"
    },
    {
     "code": "SHSE.110092",
@@ -1347,7 +1457,9 @@
     "conv_price": 2.7,
     "conv_value": 66.6667,
     "premium": 30.365,
-    "double_low": 117.275
+    "double_low": 117.275,
+    "remain_years": 2.04,
+    "conv_start_date": "2023-07-12"
    },
    {
     "code": "SHSE.113691",
@@ -1370,7 +1482,9 @@
     "conv_price": 2.0,
     "conv_value": 91.5,
     "premium": 13.8153,
-    "double_low": 117.9563
+    "double_low": 117.9563,
+    "remain_years": 3.85,
+    "conv_start_date": "2025-05-06"
    },
    {
     "code": "SHSE.113042",
@@ -1393,7 +1507,9 @@
     "conv_price": 8.05,
     "conv_value": 106.2112,
     "premium": 5.8344,
-    "double_low": 118.2424
+    "double_low": 118.2424,
+    "remain_years": 0.09,
+    "conv_start_date": "2021-07-29"
    },
    {
     "code": "SHSE.113643",
@@ -1416,7 +1532,9 @@
     "conv_price": 11.8,
     "conv_value": 118.5593,
     "premium": 0.0554,
-    "double_low": 118.6804
+    "double_low": 118.6804,
+    "remain_years": 0.07,
+    "conv_start_date": "2022-10-10"
    },
    {
     "code": "SZSE.127045",
@@ -1439,7 +1557,9 @@
     "conv_price": 43.32,
     "conv_value": 98.0148,
     "premium": 10.6976,
-    "double_low": 119.1976
+    "double_low": 119.1976,
+    "remain_years": 0.65,
+    "conv_start_date": "2022-02-21"
    }
   ],
   "low_premium_top10": [
@@ -1464,7 +1584,9 @@
     "conv_price": 3.58,
     "conv_value": 129.0503,
     "premium": -0.2714,
-    "double_low": 128.4286
+    "double_low": 128.4286,
+    "remain_years": 0.02,
+    "conv_start_date": "2026-01-15"
    },
    {
     "code": "SHSE.113062",
@@ -1487,7 +1609,9 @@
     "conv_price": 5.12,
     "conv_value": 122.0703,
     "premium": 0.0292,
-    "double_low": 122.1352
+    "double_low": 122.1352,
+    "remain_years": 1.73,
+    "conv_start_date": "2023-03-21"
    },
    {
     "code": "SHSE.113643",
@@ -1510,7 +1634,9 @@
     "conv_price": 11.8,
     "conv_value": 118.5593,
     "premium": 0.0554,
-    "double_low": 118.6804
+    "double_low": 118.6804,
+    "remain_years": 0.07,
+    "conv_start_date": "2022-10-10"
    },
    {
     "code": "SZSE.123243",
@@ -1533,7 +1659,9 @@
     "conv_price": 7.22,
     "conv_value": 171.6066,
     "premium": 0.2292,
-    "double_low": 172.2292
+    "double_low": 172.2292,
+    "remain_years": 3.55,
+    "conv_start_date": "2025-01-16"
    },
    {
     "code": "SHSE.118051",
@@ -1556,7 +1684,9 @@
     "conv_price": 40.13,
     "conv_value": 271.1189,
     "premium": 2.1947,
-    "double_low": 279.2637
+    "double_low": 279.2637,
+    "remain_years": 3.93,
+    "conv_start_date": "2025-06-04"
    },
    {
     "code": "SHSE.113631",
@@ -1579,7 +1709,9 @@
     "conv_price": 6.46,
     "conv_value": 120.1238,
     "premium": 2.2062,
-    "double_low": 124.9802
+    "double_low": 124.9802,
+    "remain_years": 0.88,
+    "conv_start_date": "2022-05-12"
    },
    {
     "code": "SZSE.123107",
@@ -1602,7 +1734,9 @@
     "conv_price": 16.09,
     "conv_value": 105.9664,
     "premium": 2.8231,
-    "double_low": 111.7811
+    "double_low": 111.7811,
+    "remain_years": 0.27,
+    "conv_start_date": "2021-10-08"
    },
    {
     "code": "SHSE.113695",
@@ -1625,7 +1759,9 @@
     "conv_price": 16.69,
     "conv_value": 126.7226,
     "premium": 3.1773,
-    "double_low": 133.9263
+    "double_low": 133.9263,
+    "remain_years": 4.49,
+    "conv_start_date": "2025-12-26"
    },
    {
     "code": "SHSE.111000",
@@ -1648,7 +1784,9 @@
     "conv_price": 17.29,
     "conv_value": 117.9294,
     "premium": 3.4754,
-    "double_low": 125.5034
+    "double_low": 125.5034,
+    "remain_years": 0.42,
+    "conv_start_date": "2021-11-29"
    },
    {
     "code": "SHSE.113056",
@@ -1671,7 +1809,9 @@
     "conv_price": 9.22,
     "conv_value": 112.039,
     "premium": 3.7513,
-    "double_low": 119.9933
+    "double_low": 119.9933,
+    "remain_years": 1.25,
+    "conv_start_date": "2022-09-30"
    }
   ],
   "low_price_top10": [
@@ -1696,7 +1836,9 @@
     "conv_price": 5.26,
     "conv_value": 19.0114,
     "premium": 172.3523,
-    "double_low": 224.1303
+    "double_low": 224.1303,
+    "remain_years": 1.94,
+    "conv_start_date": "2023-06-02"
    },
    {
     "code": "SHSE.110081",
@@ -1719,7 +1861,9 @@
     "conv_price": 18.0,
     "conv_value": 50.6111,
     "premium": 43.1761,
-    "double_low": 115.6391
+    "double_low": 115.6391,
+    "remain_years": 0.6,
+    "conv_start_date": "2022-02-07"
    },
    {
     "code": "SZSE.127089",
@@ -1742,7 +1886,9 @@
     "conv_price": 8.9,
     "conv_value": 57.191,
     "premium": 47.2119,
-    "double_low": 131.4039
+    "double_low": 131.4039,
+    "remain_years": 2.57,
+    "conv_start_date": "2024-01-24"
    },
    {
     "code": "SHSE.110092",
@@ -1765,7 +1911,9 @@
     "conv_price": 2.7,
     "conv_value": 66.6667,
     "premium": 30.365,
-    "double_low": 117.275
+    "double_low": 117.275,
+    "remain_years": 2.04,
+    "conv_start_date": "2023-07-12"
    },
    {
     "code": "SZSE.127061",
@@ -1788,7 +1936,9 @@
     "conv_price": 3.47,
     "conv_value": 78.3862,
     "premium": 11.5503,
-    "double_low": 98.9903
+    "double_low": 98.9903,
+    "remain_years": 1.33,
+    "conv_start_date": "2022-10-26"
    },
    {
     "code": "SHSE.118020",
@@ -1811,7 +1961,9 @@
     "conv_price": 5.6,
     "conv_value": 71.6071,
     "premium": 27.9565,
-    "double_low": 119.5825
+    "double_low": 119.5825,
+    "remain_years": 1.75,
+    "conv_start_date": "2023-03-29"
    },
    {
     "code": "SHSE.118031",
@@ -1834,7 +1986,9 @@
     "conv_price": 16.0,
     "conv_value": 50.6875,
     "premium": 84.6215,
-    "double_low": 178.2015
+    "double_low": 178.2015,
+    "remain_years": 2.15,
+    "conv_start_date": "2023-08-17"
    },
    {
     "code": "SHSE.110095",
@@ -1857,7 +2011,9 @@
     "conv_price": 4.02,
     "conv_value": 77.3632,
     "premium": 23.6583,
-    "double_low": 119.3243
+    "double_low": 119.3243,
+    "remain_years": 2.63,
+    "conv_start_date": "2024-02-19"
    },
    {
     "code": "SHSE.110085",
@@ -1880,7 +2036,9 @@
     "conv_price": 34.6,
     "conv_value": 34.5954,
     "premium": 180.8526,
-    "double_low": 278.0146
+    "double_low": 278.0146,
+    "remain_years": 1.17,
+    "conv_start_date": "2022-09-02"
    },
    {
     "code": "SZSE.123175",
@@ -1903,20 +2061,25 @@
     "conv_price": 13.0,
     "conv_value": 58.3846,
     "premium": 66.5387,
-    "double_low": 163.7717
+    "double_low": 163.7717,
+    "remain_years": 2.17,
+    "conv_start_date": "2023-08-28"
    }
   ]
  },
  "notes": "口径：仅统计状态为可交易的可转债；振幅按标准公式(最高-最低)/昨收计算，除息日采用交易所除息昨收；转股价值=正股收盘/转股价×100，转股溢价率=(转债收盘/转股价值-1)×100%，双低值=转债收盘+转股溢价率(%)；一年涨跌幅为相对约一年前首个可用收盘价的涨跌。",
  "meta": {
   "schema_version": 1,
-  "updated_at": "2026-12-25T19:40:52+08:00",
+  "updated_at": "2026-12-25T20:05:33+08:00",
   "source": "csv"
  },
  "all_bonds": [
   {
    "code": "SHSE.111012",
    "name": "福新转债",
+   "open": 825.245,
+   "high": 839.99,
+   "low": 760.833,
    "close": 789.231,
    "pre_close": 808.504,
    "change": -2.3838,
@@ -1929,11 +2092,16 @@
    "conv_price": 11.11,
    "conv_value": 485.6886,
    "premium": 62.4973,
-   "double_low": 851.7283
+   "double_low": 851.7283,
+   "remain_years": 2.04,
+   "conv_start_date": "2023-07-10"
   },
   {
    "code": "SZSE.123215",
    "name": "铭利转债",
+   "open": 115.511,
+   "high": 128.236,
+   "low": 115.511,
    "close": 119.713,
    "pre_close": 116.111,
    "change": 3.1022,
@@ -1946,11 +2114,16 @@
    "conv_price": 12.0,
    "conv_value": 92.0,
    "premium": 30.1228,
-   "double_low": 149.8358
+   "double_low": 149.8358,
+   "remain_years": 2.61,
+   "conv_start_date": "2024-02-19"
   },
   {
    "code": "SHSE.113706",
    "name": "金帝转债",
+   "open": 147.201,
+   "high": 166.666,
+   "low": 147.0,
    "close": 152.923,
    "pre_close": 146.957,
    "change": 4.0597,
@@ -1963,11 +2136,16 @@
    "conv_price": 30.52,
    "conv_value": 104.8493,
    "premium": 45.8503,
-   "double_low": 198.7733
+   "double_low": 198.7733,
+   "remain_years": 5.48,
+   "conv_start_date": "2026-12-22"
   },
   {
    "code": "SZSE.123273",
    "name": "三江转债",
+   "open": 305.0,
+   "high": 317.998,
+   "low": 290.394,
    "close": 291.467,
    "pre_close": 304.8,
    "change": -4.3743,
@@ -1980,11 +2158,16 @@
    "conv_price": 14.43,
    "conv_value": 72.28,
    "premium": 303.2472,
-   "double_low": 594.7142
+   "double_low": 594.7142,
+   "remain_years": 5.49,
+   "conv_start_date": "2026-12-24"
   },
   {
    "code": "SZSE.123176",
    "name": "精测转2",
+   "open": 245.6,
+   "high": 255.666,
+   "low": 232.509,
    "close": 233.61,
    "pre_close": 245.6,
    "change": -4.8819,
@@ -1997,11 +2180,16 @@
    "conv_price": 64.51,
    "conv_value": 187.8778,
    "premium": 24.3414,
-   "double_low": 257.9514
+   "double_low": 257.9514,
+   "remain_years": 2.19,
+   "conv_start_date": "2023-09-08"
   },
   {
    "code": "SZSE.123260",
    "name": "卓镁转债",
+   "open": 165.04,
+   "high": 175.864,
+   "low": 159.455,
    "close": 160.468,
    "pre_close": 162.301,
    "change": -1.1294,
@@ -2014,11 +2202,16 @@
    "conv_price": 45.0,
    "conv_value": 111.2889,
    "premium": 44.1905,
-   "double_low": 204.6585
+   "double_low": 204.6585,
+   "remain_years": 4.88,
+   "conv_start_date": "2026-05-13"
   },
   {
    "code": "SZSE.127118",
    "name": "华纬转债",
+   "open": 142.0,
+   "high": 154.646,
+   "low": 141.533,
    "close": 146.3,
    "pre_close": 141.931,
    "change": 3.0783,
@@ -2031,11 +2224,16 @@
    "conv_price": 18.48,
    "conv_value": 82.7922,
    "premium": 76.7075,
-   "double_low": 223.0075
+   "double_low": 223.0075,
+   "remain_years": 5.82,
+   "conv_start_date": "2027-04-21"
   },
   {
    "code": "SHSE.118051",
    "name": "皓元转债",
+   "open": 280.0,
+   "high": 293.999,
+   "low": 273.5,
    "close": 277.069,
    "pre_close": 282.115,
    "change": -1.7886,
@@ -2048,11 +2246,16 @@
    "conv_price": 40.13,
    "conv_value": 271.1189,
    "premium": 2.1947,
-   "double_low": 279.2637
+   "double_low": 279.2637,
+   "remain_years": 3.93,
+   "conv_start_date": "2025-06-04"
   },
   {
    "code": "SHSE.118027",
    "name": "宏图转债",
+   "open": 51.0,
+   "high": 55.942,
+   "low": 49.7,
    "close": 51.778,
    "pre_close": 50.624,
    "change": 2.2796,
@@ -2065,11 +2268,16 @@
    "conv_price": 5.26,
    "conv_value": 19.0114,
    "premium": 172.3523,
-   "double_low": 224.1303
+   "double_low": 224.1303,
+   "remain_years": 1.94,
+   "conv_start_date": "2023-06-02"
   },
   {
    "code": "SHSE.118007",
    "name": "山石转债",
+   "open": 157.0,
+   "high": 158.539,
+   "low": 147.203,
    "close": 150.367,
    "pre_close": 159.803,
    "change": -5.9048,
@@ -2082,11 +2290,16 @@
    "conv_price": 16.5,
    "conv_value": 127.7576,
    "premium": 17.6971,
-   "double_low": 168.0641
+   "double_low": 168.0641,
+   "remain_years": 1.25,
+   "conv_start_date": "2022-09-28"
   },
   {
    "code": "SZSE.123283",
    "name": "丰茂转债",
+   "open": 182.9,
+   "high": 189.3,
+   "low": 176.3,
    "close": 179.3,
    "pre_close": 182.33,
    "change": -1.6618,
@@ -2099,11 +2312,16 @@
    "conv_price": 35.59,
    "conv_value": 95.1391,
    "premium": 88.4609,
-   "double_low": 267.7609
+   "double_low": 267.7609,
+   "remain_years": 5.66,
+   "conv_start_date": "2027-02-24"
   },
   {
    "code": "SHSE.118061",
    "name": "茂莱转债",
+   "open": 171.004,
+   "high": 172.77,
+   "low": 164.0,
    "close": 166.574,
    "pre_close": 166.489,
    "change": 0.0511,
@@ -2116,11 +2334,16 @@
    "conv_price": 364.15,
    "conv_value": 126.047,
    "premium": 32.1523,
-   "double_low": 198.7263
+   "double_low": 198.7263,
+   "remain_years": 4.91,
+   "conv_start_date": "2026-05-27"
   },
   {
    "code": "SHSE.118058",
    "name": "微导转债",
+   "open": 237.0,
+   "high": 242.827,
+   "low": 217.1,
    "close": 218.448,
    "pre_close": 237.415,
    "change": -7.989,
@@ -2133,11 +2356,16 @@
    "conv_price": 33.29,
    "conv_value": 164.0132,
    "premium": 33.1893,
-   "double_low": 251.6373
+   "double_low": 251.6373,
+   "remain_years": 4.62,
+   "conv_start_date": "2026-02-12"
   },
   {
    "code": "SHSE.113712",
    "name": "圣晖转债",
+   "open": 185.6,
+   "high": 186.5,
+   "low": 174.0,
    "close": 177.911,
    "pre_close": 183.122,
    "change": -2.8456,
@@ -2150,11 +2378,16 @@
    "conv_price": 66.46,
    "conv_value": 90.4002,
    "premium": 96.8037,
-   "double_low": 274.7147
+   "double_low": 274.7147,
+   "remain_years": 5.92,
+   "conv_start_date": "2027-05-27"
   },
   {
    "code": "SZSE.123245",
    "name": "集智转债",
+   "open": 250.389,
+   "high": 264.129,
+   "low": 241.471,
    "close": 249.2,
    "pre_close": 251.9,
    "change": -1.0719,
@@ -2167,11 +2400,16 @@
    "conv_price": 18.06,
    "conv_value": 198.7265,
    "premium": 25.3985,
-   "double_low": 274.5985
+   "double_low": 274.5985,
+   "remain_years": 3.64,
+   "conv_start_date": "2025-02-20"
   },
   {
    "code": "SZSE.123247",
    "name": "万凯转债",
+   "open": 154.6,
+   "high": 167.69,
+   "low": 153.622,
    "close": 161.731,
    "pre_close": 154.567,
    "change": 4.6349,
@@ -2184,11 +2422,16 @@
    "conv_price": 11.15,
    "conv_value": 144.3049,
    "premium": 12.0759,
-   "double_low": 173.8069
+   "double_low": 173.8069,
+   "remain_years": 3.65,
+   "conv_start_date": "2025-02-24"
   },
   {
    "code": "SHSE.113052",
    "name": "兴业转债",
+   "open": 110.86,
+   "high": 110.892,
+   "low": 110.618,
    "close": 110.674,
    "pre_close": 110.833,
    "change": -0.1435,
@@ -2201,11 +2444,16 @@
    "conv_price": 20.13,
    "conv_value": 97.8639,
    "premium": 13.0897,
-   "double_low": 123.7637
+   "double_low": 123.7637,
+   "remain_years": 1.01,
+   "conv_start_date": "2022-06-30"
   },
   {
    "code": "SZSE.127070",
    "name": "大中转债",
+   "open": 177.5,
+   "high": 184.91,
+   "low": 175.203,
    "close": 179.47,
    "pre_close": 176.227,
    "change": 1.8402,
@@ -2218,11 +2466,16 @@
    "conv_price": 10.56,
    "conv_value": 158.5227,
    "premium": 13.2141,
-   "double_low": 192.6841
+   "double_low": 192.6841,
+   "remain_years": 1.65,
+   "conv_start_date": "2023-02-23"
   },
   {
    "code": "SZSE.127080",
    "name": "声迅转债",
+   "open": 242.235,
+   "high": 245.899,
+   "low": 233.8,
    "close": 238.5,
    "pre_close": 248.4,
    "change": -3.9855,
@@ -2235,11 +2488,16 @@
    "conv_price": 28.94,
    "conv_value": 139.9793,
    "premium": 70.3824,
-   "double_low": 308.8824
+   "double_low": 308.8824,
+   "remain_years": 2.02,
+   "conv_start_date": "2023-07-07"
   },
   {
    "code": "SZSE.123269",
    "name": "金杨转债",
+   "open": 137.121,
+   "high": 141.9,
+   "low": 137.121,
    "close": 137.5,
    "pre_close": 137.05,
    "change": 0.3283,
@@ -2252,11 +2510,16 @@
    "conv_price": 28.09,
    "conv_value": 112.3532,
    "premium": 22.382,
-   "double_low": 159.882
+   "double_low": 159.882,
+   "remain_years": 5.33,
+   "conv_start_date": "2026-10-26"
   },
   {
    "code": "SZSE.123241",
    "name": "欧通转债",
+   "open": 376.6,
+   "high": 378.99,
+   "low": 358.8,
    "close": 360.94,
    "pre_close": 378.4,
    "change": -4.6142,
@@ -2269,11 +2532,16 @@
    "conv_price": 30.8,
    "conv_value": 267.3052,
    "premium": 35.0292,
-   "double_low": 395.9692
+   "double_low": 395.9692,
+   "remain_years": 3.53,
+   "conv_start_date": "2025-01-13"
   },
   {
    "code": "SHSE.111024",
    "name": "澳弘转债",
+   "open": 161.5,
+   "high": 162.1,
+   "low": 154.736,
    "close": 155.011,
    "pre_close": 162.291,
    "change": -4.4858,
@@ -2286,11 +2554,16 @@
    "conv_price": 33.35,
    "conv_value": 116.2819,
    "premium": 33.3063,
-   "double_low": 188.3173
+   "double_low": 188.3173,
+   "remain_years": 4.97,
+   "conv_start_date": "2026-06-17"
   },
   {
    "code": "SHSE.118064",
    "name": "联瑞转债",
+   "open": 219.866,
+   "high": 222.667,
+   "low": 199.613,
    "close": 200.47,
    "pre_close": 220.528,
    "change": -9.0954,
@@ -2303,11 +2576,16 @@
    "conv_price": 48.5,
    "conv_value": 148.5361,
    "premium": 34.9638,
-   "double_low": 235.4338
+   "double_low": 235.4338,
+   "remain_years": 5.05,
+   "conv_start_date": "2026-07-14"
   },
   {
    "code": "SZSE.127053",
    "name": "豪美转债",
+   "open": 196.646,
+   "high": 206.0,
+   "low": 195.201,
    "close": 199.5,
    "pre_close": 197.238,
    "change": 1.1468,
@@ -2320,11 +2598,16 @@
    "conv_price": 17.23,
    "conv_value": 180.5572,
    "premium": 10.4913,
-   "double_low": 209.9913
+   "double_low": 209.9913,
+   "remain_years": 1.09,
+   "conv_start_date": "2022-07-28"
   },
   {
    "code": "SZSE.123270",
    "name": "盛德转债",
+   "open": 131.021,
+   "high": 132.205,
+   "low": 126.765,
    "close": 127.007,
    "pre_close": 132.7,
    "change": -4.2901,
@@ -2337,11 +2620,16 @@
    "conv_price": 53.43,
    "conv_value": 44.4507,
    "premium": 185.7256,
-   "double_low": 312.7326
+   "double_low": 312.7326,
+   "remain_years": 5.44,
+   "conv_start_date": "2026-12-07"
   },
   {
    "code": "SZSE.123255",
    "name": "鼎龙转债",
+   "open": 293.99,
+   "high": 296.3,
+   "low": 273.609,
    "close": 276.932,
    "pre_close": 292.103,
    "change": -5.1937,
@@ -2354,11 +2642,16 @@
    "conv_price": 28.38,
    "conv_value": 207.012,
    "premium": 33.7758,
-   "double_low": 310.7078
+   "double_low": 310.7078,
+   "remain_years": 4.28,
+   "conv_start_date": "2025-10-09"
   },
   {
    "code": "SHSE.113707",
    "name": "科博转债",
+   "open": 143.858,
+   "high": 150.74,
+   "low": 142.582,
    "close": 144.252,
    "pre_close": 144.248,
    "change": 0.0028,
@@ -2371,11 +2664,16 @@
    "conv_price": 45.56,
    "conv_value": 88.345,
    "premium": 63.2825,
-   "double_low": 207.5345
+   "double_low": 207.5345,
+   "remain_years": 5.53,
+   "conv_start_date": "2027-01-11"
   },
   {
    "code": "SHSE.110090",
    "name": "爱迪转债",
+   "open": 131.594,
+   "high": 135.0,
+   "low": 130.001,
    "close": 130.509,
    "pre_close": 130.039,
    "change": 0.3614,
@@ -2388,11 +2686,16 @@
    "conv_price": 17.15,
    "conv_value": 107.8717,
    "premium": 20.9854,
-   "double_low": 151.4944
+   "double_low": 151.4944,
+   "remain_years": 1.75,
+   "conv_start_date": "2023-03-29"
   },
   {
    "code": "SZSE.123282",
    "name": "震裕转02",
+   "open": 160.03,
+   "high": 162.999,
+   "low": 156.059,
    "close": 157.4,
    "pre_close": 158.312,
    "change": -0.5761,
@@ -2405,11 +2708,16 @@
    "conv_price": 94.63,
    "conv_value": 115.2489,
    "premium": 36.574,
-   "double_low": 193.974
+   "double_low": 193.974,
+   "remain_years": 5.65,
+   "conv_start_date": "2027-02-22"
   },
   {
    "code": "SZSE.127037",
    "name": "银轮转债",
+   "open": 308.501,
+   "high": 315.501,
+   "low": 297.01,
    "close": 298.0,
    "pre_close": 305.595,
    "change": -2.4853,
@@ -2422,11 +2730,16 @@
    "conv_price": 10.27,
    "conv_value": 251.5093,
    "premium": 18.4847,
-   "double_low": 316.4847
+   "double_low": 316.4847,
+   "remain_years": 0.46,
+   "conv_start_date": "2021-12-13"
   },
   {
    "code": "SZSE.123275",
    "name": "肇民转债",
+   "open": 151.833,
+   "high": 154.599,
+   "low": 149.2,
    "close": 150.406,
    "pre_close": 151.5,
    "change": -0.7221,
@@ -2439,11 +2752,16 @@
    "conv_price": 33.76,
    "conv_value": 94.2239,
    "premium": 59.6261,
-   "double_low": 210.0321
+   "double_low": 210.0321,
+   "remain_years": 5.55,
+   "conv_start_date": "2027-01-15"
   },
   {
    "code": "SZSE.127096",
    "name": "泰坦转债",
+   "open": 244.0,
+   "high": 244.798,
+   "low": 225.671,
    "close": 226.655,
    "pre_close": 243.0,
    "change": -6.7263,
@@ -2456,11 +2774,16 @@
    "conv_price": 13.17,
    "conv_value": 192.5588,
    "premium": 17.7069,
-   "double_low": 244.3619
+   "double_low": 244.3619,
+   "remain_years": 2.84,
+   "conv_start_date": "2024-05-06"
   },
   {
    "code": "SHSE.113708",
    "name": "曙26转债",
+   "open": 132.99,
+   "high": 134.15,
+   "low": 131.933,
    "close": 132.437,
    "pre_close": 132.283,
    "change": 0.1164,
@@ -2473,11 +2796,16 @@
    "conv_price": 80.99,
    "conv_value": 96.6416,
    "premium": 37.0394,
-   "double_low": 169.4764
+   "double_low": 169.4764,
+   "remain_years": 5.56,
+   "conv_start_date": "2027-01-21"
   },
   {
    "code": "SZSE.123268",
    "name": "本川转债",
+   "open": 151.688,
+   "high": 158.966,
+   "low": 150.203,
    "close": 150.5,
    "pre_close": 152.12,
    "change": -1.0649,
@@ -2490,11 +2818,16 @@
    "conv_price": 54.13,
    "conv_value": 107.3342,
    "premium": 40.2163,
-   "double_low": 190.7163
+   "double_low": 190.7163,
+   "remain_years": 5.32,
+   "conv_start_date": "2026-10-23"
   },
   {
    "code": "SZSE.123118",
    "name": "惠城转债",
+   "open": 406.8,
+   "high": 406.9,
+   "low": 380.0,
    "close": 382.398,
    "pre_close": 403.014,
    "change": -5.1155,
@@ -2507,11 +2840,16 @@
    "conv_price": 10.33,
    "conv_value": 216.1665,
    "premium": 76.8997,
-   "double_low": 459.2977
+   "double_low": 459.2977,
+   "remain_years": 0.54,
+   "conv_start_date": "2022-01-13"
   },
   {
    "code": "SHSE.113677",
    "name": "华懋转债",
+   "open": 164.5,
+   "high": 165.99,
+   "low": 155.888,
    "close": 156.849,
    "pre_close": 164.984,
    "change": -4.9308,
@@ -2524,11 +2862,16 @@
    "conv_price": 33.66,
    "conv_value": 121.331,
    "premium": 29.2737,
-   "double_low": 186.1227
+   "double_low": 186.1227,
+   "remain_years": 2.73,
+   "conv_start_date": "2024-03-20"
   },
   {
    "code": "SHSE.113643",
    "name": "风语转债",
+   "open": 122.0,
+   "high": 123.976,
+   "low": 118.425,
    "close": 118.625,
    "pre_close": 122.535,
    "change": -3.1909,
@@ -2541,11 +2884,16 @@
    "conv_price": 11.8,
    "conv_value": 118.5593,
    "premium": 0.0554,
-   "double_low": 118.6804
+   "double_low": 118.6804,
+   "remain_years": 0.07,
+   "conv_start_date": "2022-10-10"
   },
   {
    "code": "SHSE.113042",
    "name": "上银转债",
+   "open": 112.57,
+   "high": 112.701,
+   "low": 112.32,
    "close": 112.408,
    "pre_close": 112.586,
    "change": -0.1581,
@@ -2558,11 +2906,16 @@
    "conv_price": 8.05,
    "conv_value": 106.2112,
    "premium": 5.8344,
-   "double_low": 118.2424
+   "double_low": 118.2424,
+   "remain_years": 0.09,
+   "conv_start_date": "2021-07-29"
   },
   {
    "code": "SHSE.110092",
    "name": "三房转债",
+   "open": 88.733,
+   "high": 90.189,
+   "low": 86.258,
    "close": 86.91,
    "pre_close": 88.89,
    "change": -2.2275,
@@ -2575,11 +2928,16 @@
    "conv_price": 2.7,
    "conv_value": 66.6667,
    "premium": 30.365,
-   "double_low": 117.275
+   "double_low": 117.275,
+   "remain_years": 2.04,
+   "conv_start_date": "2023-07-12"
   },
   {
    "code": "SHSE.118056",
    "name": "路维转债",
+   "open": 179.562,
+   "high": 183.618,
+   "low": 173.0,
    "close": 173.749,
    "pre_close": 179.562,
    "change": -3.2373,
@@ -2592,11 +2950,16 @@
    "conv_price": 35.29,
    "conv_value": 133.7489,
    "premium": 29.9068,
-   "double_low": 203.6558
+   "double_low": 203.6558,
+   "remain_years": 4.47,
+   "conv_start_date": "2025-12-17"
   },
   {
    "code": "SHSE.118030",
    "name": "睿创转债",
+   "open": 383.39,
+   "high": 386.313,
+   "low": 370.0,
    "close": 370.573,
    "pre_close": 383.023,
    "change": -3.2505,
@@ -2609,11 +2972,16 @@
    "conv_price": 38.16,
    "conv_value": 316.6929,
    "premium": 17.0134,
-   "double_low": 387.5864
+   "double_low": 387.5864,
+   "remain_years": 2.02,
+   "conv_start_date": "2023-07-06"
   },
   {
    "code": "SHSE.118075",
    "name": "奥普转债",
+   "open": 162.802,
+   "high": 165.37,
+   "low": 158.79,
    "close": 159.158,
    "pre_close": 162.765,
    "change": -2.2161,
@@ -2626,11 +2994,16 @@
    "conv_price": 149.83,
    "conv_value": 97.4438,
    "premium": 63.3332,
-   "double_low": 222.4912
+   "double_low": 222.4912,
+   "remain_years": 5.6,
+   "conv_start_date": "2027-02-04"
   },
   {
    "code": "SHSE.113705",
    "name": "豪26转债",
+   "open": 131.944,
+   "high": 136.0,
+   "low": 131.83,
    "close": 132.627,
    "pre_close": 131.944,
    "change": 0.5176,
@@ -2643,11 +3016,16 @@
    "conv_price": 10.74,
    "conv_value": 94.7858,
    "premium": 39.9228,
-   "double_low": 172.5498
+   "double_low": 172.5498,
+   "remain_years": 5.48,
+   "conv_start_date": "2026-12-22"
   },
   {
    "code": "SHSE.118066",
    "name": "统联转债",
+   "open": 118.653,
+   "high": 120.658,
+   "low": 117.2,
    "close": 117.58,
    "pre_close": 118.011,
    "change": -0.3652,
@@ -2660,11 +3038,16 @@
    "conv_price": 55.96,
    "conv_value": 51.5547,
    "premium": 128.0685,
-   "double_low": 245.6485
+   "double_low": 245.6485,
+   "remain_years": 5.19,
+   "conv_start_date": "2026-09-07"
   },
   {
    "code": "SHSE.118050",
    "name": "航宇转债",
+   "open": 180.5,
+   "high": 184.375,
+   "low": 178.618,
    "close": 179.389,
    "pre_close": 180.457,
    "change": -0.5918,
@@ -2677,11 +3060,16 @@
    "conv_price": 24.81,
    "conv_value": 153.9702,
    "premium": 16.5089,
-   "double_low": 195.8979
+   "double_low": 195.8979,
+   "remain_years": 3.66,
+   "conv_start_date": "2025-02-27"
   },
   {
    "code": "SZSE.123276",
    "name": "久吾转02",
+   "open": 138.8,
+   "high": 141.68,
+   "low": 138.3,
    "close": 139.5,
    "pre_close": 138.64,
    "change": 0.6203,
@@ -2694,11 +3082,16 @@
    "conv_price": 23.78,
    "conv_value": 81.7494,
    "premium": 70.6435,
-   "double_low": 210.1435
+   "double_low": 210.1435,
+   "remain_years": 5.58,
+   "conv_start_date": "2027-01-25"
   },
   {
    "code": "SHSE.113673",
    "name": "岱美转债",
+   "open": 176.496,
+   "high": 179.435,
+   "low": 173.699,
    "close": 174.413,
    "pre_close": 175.36,
    "change": -0.54,
@@ -2711,11 +3104,16 @@
    "conv_price": 7.12,
    "conv_value": 145.7865,
    "premium": 19.6359,
-   "double_low": 194.0489
+   "double_low": 194.0489,
+   "remain_years": 2.57,
+   "conv_start_date": "2024-01-24"
   },
   {
    "code": "SHSE.113056",
    "name": "重银转债",
+   "open": 116.895,
+   "high": 116.897,
+   "low": 116.1,
    "close": 116.242,
    "pre_close": 116.806,
    "change": -0.4829,
@@ -2728,11 +3126,16 @@
    "conv_price": 9.22,
    "conv_value": 112.039,
    "premium": 3.7513,
-   "double_low": 119.9933
+   "double_low": 119.9933,
+   "remain_years": 1.25,
+   "conv_start_date": "2022-09-30"
   },
   {
    "code": "SZSE.127110",
    "name": "广核转债",
+   "open": 125.501,
+   "high": 128.9,
+   "low": 124.196,
    "close": 128.7,
    "pre_close": 125.912,
    "change": 2.2142,
@@ -2745,11 +3148,16 @@
    "conv_price": 3.58,
    "conv_value": 129.0503,
    "premium": -0.2714,
-   "double_low": 128.4286
+   "double_low": 128.4286,
+   "remain_years": 0.02,
+   "conv_start_date": "2026-01-15"
   },
   {
    "code": "SZSE.123243",
    "name": "严牌转债",
+   "open": 181.41,
+   "high": 181.501,
+   "low": 171.603,
    "close": 172.0,
    "pre_close": 180.515,
    "change": -4.7171,
@@ -2762,11 +3170,16 @@
    "conv_price": 7.22,
    "conv_value": 171.6066,
    "premium": 0.2292,
-   "double_low": 172.2292
+   "double_low": 172.2292,
+   "remain_years": 3.55,
+   "conv_start_date": "2025-01-16"
   },
   {
    "code": "SHSE.113703",
    "name": "翔26转债",
+   "open": 137.69,
+   "high": 139.815,
+   "low": 135.146,
    "close": 135.518,
    "pre_close": 137.641,
    "change": -1.5424,
@@ -2779,11 +3192,16 @@
    "conv_price": 21.75,
    "conv_value": 110.6207,
    "premium": 22.5069,
-   "double_low": 158.0249
+   "double_low": 158.0249,
+   "remain_years": 5.46,
+   "conv_start_date": "2026-12-14"
   },
   {
    "code": "SZSE.127117",
    "name": "奥士转债",
+   "open": 150.4,
+   "high": 150.431,
+   "low": 145.6,
    "close": 146.3,
    "pre_close": 150.431,
    "change": -2.7461,
@@ -2796,11 +3214,16 @@
    "conv_price": 83.96,
    "conv_value": 75.3454,
    "premium": 94.1724,
-   "double_low": 240.4724
+   "double_low": 240.4724,
+   "remain_years": 5.75,
+   "conv_start_date": "2027-03-30"
   },
   {
    "code": "SHSE.113616",
    "name": "韦尔转债",
+   "open": 109.82,
+   "high": 109.839,
+   "low": 109.807,
    "close": 109.832,
    "pre_close": 109.82,
    "change": 0.0109,
@@ -2813,11 +3236,16 @@
    "conv_price": 159.02,
    "conv_value": 51.6979,
    "premium": 112.4496,
-   "double_low": 222.2816
+   "double_low": 222.2816,
+   "remain_years": 0.02,
+   "conv_start_date": "2021-07-05"
   },
   {
    "code": "SHSE.110085",
    "name": "通22转债",
+   "open": 97.7,
+   "high": 98.15,
+   "low": 96.9,
    "close": 97.162,
    "pre_close": 97.74,
    "change": -0.5914,
@@ -2830,11 +3258,16 @@
    "conv_price": 34.6,
    "conv_value": 34.5954,
    "premium": 180.8526,
-   "double_low": 278.0146
+   "double_low": 278.0146,
+   "remain_years": 1.17,
+   "conv_start_date": "2022-09-02"
   },
   {
    "code": "SHSE.113704",
    "name": "春风转债",
+   "open": 155.0,
+   "high": 156.35,
+   "low": 153.0,
    "close": 153.218,
    "pre_close": 155.648,
    "change": -1.5612,
@@ -2847,11 +3280,16 @@
    "conv_price": 241.4,
    "conv_value": 140.522,
    "premium": 9.0349,
-   "double_low": 162.2529
+   "double_low": 162.2529,
+   "remain_years": 5.47,
+   "conv_start_date": "2026-12-16"
   },
   {
    "code": "SZSE.127045",
    "name": "牧原转债",
+   "open": 108.8,
+   "high": 109.2,
+   "low": 108.35,
    "close": 108.5,
    "pre_close": 108.72,
    "change": -0.2024,
@@ -2864,11 +3302,16 @@
    "conv_price": 43.32,
    "conv_value": 98.0148,
    "premium": 10.6976,
-   "double_low": 119.1976
+   "double_low": 119.1976,
+   "remain_years": 0.65,
+   "conv_start_date": "2022-02-21"
   },
   {
    "code": "SZSE.123263",
    "name": "鼎捷转债",
+   "open": 138.444,
+   "high": 141.49,
+   "low": 137.718,
    "close": 140.298,
    "pre_close": 138.652,
    "change": 1.1871,
@@ -2881,11 +3324,16 @@
    "conv_price": 43.42,
    "conv_value": 87.4942,
    "premium": 60.3511,
-   "double_low": 200.6491
+   "double_low": 200.6491,
+   "remain_years": 4.98,
+   "conv_start_date": "2026-06-22"
   },
   {
    "code": "SHSE.110081",
    "name": "闻泰转债",
+   "open": 75.872,
+   "high": 75.872,
+   "low": 72.436,
    "close": 72.463,
    "pre_close": 75.849,
    "change": -4.4641,
@@ -2898,11 +3346,16 @@
    "conv_price": 18.0,
    "conv_value": 50.6111,
    "premium": 43.1761,
-   "double_low": 115.6391
+   "double_low": 115.6391,
+   "remain_years": 0.6,
+   "conv_start_date": "2022-02-07"
   },
   {
    "code": "SHSE.118071",
    "name": "华峰转债",
+   "open": 144.199,
+   "high": 146.046,
+   "low": 139.674,
    "close": 140.02,
    "pre_close": 144.633,
    "change": -3.1895,
@@ -2915,11 +3368,16 @@
    "conv_price": 335.33,
    "conv_value": 69.3257,
    "premium": 101.974,
-   "double_low": 241.994
+   "double_low": 241.994,
+   "remain_years": 5.5,
+   "conv_start_date": "2026-12-29"
   },
   {
    "code": "SHSE.118059",
    "name": "颀中转债",
+   "open": 149.603,
+   "high": 151.778,
+   "low": 146.5,
    "close": 147.192,
    "pre_close": 150.053,
    "change": -1.9067,
@@ -2932,11 +3390,16 @@
    "conv_price": 13.7,
    "conv_value": 101.7518,
    "premium": 44.6578,
-   "double_low": 191.8498
+   "double_low": 191.8498,
+   "remain_years": 4.87,
+   "conv_start_date": "2026-05-07"
   },
   {
    "code": "SZSE.123287",
    "name": "满坤转债",
+   "open": 151.999,
+   "high": 152.451,
+   "low": 146.146,
    "close": 146.765,
    "pre_close": 151.89,
    "change": -3.3742,
@@ -2949,11 +3412,16 @@
    "conv_price": 66.97,
    "conv_value": 70.0314,
    "premium": 109.5704,
-   "double_low": 256.3354
+   "double_low": 256.3354,
+   "remain_years": 5.77,
+   "conv_start_date": "2027-04-09"
   },
   {
    "code": "SZSE.123213",
    "name": "天源转债",
+   "open": 171.56,
+   "high": 176.088,
+   "low": 167.111,
    "close": 167.5,
    "pre_close": 172.0,
    "change": -2.6163,
@@ -2966,11 +3434,16 @@
    "conv_price": 7.1,
    "conv_value": 145.9155,
    "premium": 14.7925,
-   "double_low": 182.2925
+   "double_low": 182.2925,
+   "remain_years": 2.6,
+   "conv_start_date": "2024-02-05"
   },
   {
    "code": "SZSE.123157",
    "name": "科蓝转债",
+   "open": 114.15,
+   "high": 117.324,
+   "low": 113.558,
    "close": 114.353,
    "pre_close": 114.126,
    "change": 0.1989,
@@ -2983,11 +3456,16 @@
    "conv_price": 8.8,
    "conv_value": 41.9318,
    "premium": 172.7118,
-   "double_low": 287.0648
+   "double_low": 287.0648,
+   "remain_years": 1.69,
+   "conv_start_date": "2023-03-06"
   },
   {
    "code": "SZSE.123131",
    "name": "奥飞转债",
+   "open": 156.698,
+   "high": 156.8,
+   "low": 152.46,
    "close": 152.88,
    "pre_close": 156.696,
    "change": -2.4353,
@@ -3000,11 +3478,16 @@
    "conv_price": 10.03,
    "conv_value": 145.3639,
    "premium": 5.1705,
-   "double_low": 158.0505
+   "double_low": 158.0505,
+   "remain_years": 0.95,
+   "conv_start_date": "2022-06-09"
   },
   {
    "code": "SHSE.113062",
    "name": "常银转债",
+   "open": 121.562,
+   "high": 122.5,
+   "low": 121.351,
    "close": 122.106,
    "pre_close": 121.559,
    "change": 0.45,
@@ -3017,11 +3500,16 @@
    "conv_price": 5.12,
    "conv_value": 122.0703,
    "premium": 0.0292,
-   "double_low": 122.1352
+   "double_low": 122.1352,
+   "remain_years": 1.73,
+   "conv_start_date": "2023-03-21"
   },
   {
    "code": "SHSE.118034",
    "name": "晶能转债",
+   "open": 100.704,
+   "high": 101.25,
+   "low": 99.688,
    "close": 100.001,
    "pre_close": 100.905,
    "change": -0.8959,
@@ -3034,11 +3522,16 @@
    "conv_price": 4.34,
    "conv_value": 87.5576,
    "premium": 14.2117,
-   "double_low": 114.2127
+   "double_low": 114.2127,
+   "remain_years": 2.33,
+   "conv_start_date": "2023-10-26"
   },
   {
    "code": "SZSE.127089",
    "name": "晶澳转债",
+   "open": 86.001,
+   "high": 86.265,
+   "low": 83.8,
    "close": 84.192,
    "pre_close": 86.0,
    "change": -2.1023,
@@ -3051,11 +3544,16 @@
    "conv_price": 8.9,
    "conv_value": 57.191,
    "premium": 47.2119,
-   "double_low": 131.4039
+   "double_low": 131.4039,
+   "remain_years": 2.57,
+   "conv_start_date": "2024-01-24"
   },
   {
    "code": "SHSE.113691",
    "name": "和邦转债",
+   "open": 105.0,
+   "high": 105.3,
+   "low": 104.05,
    "close": 104.141,
    "pre_close": 105.264,
    "change": -1.0668,
@@ -3068,11 +3566,16 @@
    "conv_price": 2.0,
    "conv_value": 91.5,
    "premium": 13.8153,
-   "double_low": 117.9563
+   "double_low": 117.9563,
+   "remain_years": 3.85,
+   "conv_start_date": "2025-05-06"
   },
   {
    "code": "SHSE.118062",
    "name": "天准转债",
+   "open": 142.965,
+   "high": 145.25,
+   "low": 140.9,
    "close": 142.141,
    "pre_close": 142.965,
    "change": -0.5764,
@@ -3085,11 +3588,16 @@
    "conv_price": 55.13,
    "conv_value": 102.9022,
    "premium": 38.1321,
-   "double_low": 180.2731
+   "double_low": 180.2731,
+   "remain_years": 4.97,
+   "conv_start_date": "2026-06-18"
   },
   {
    "code": "SZSE.127056",
    "name": "中特转债",
+   "open": 110.627,
+   "high": 111.199,
+   "low": 110.26,
    "close": 111.199,
    "pre_close": 110.626,
    "change": 0.518,
@@ -3102,11 +3610,16 @@
    "conv_price": 13.69,
    "conv_value": 94.2294,
    "premium": 18.0089,
-   "double_low": 129.2079
+   "double_low": 129.2079,
+   "remain_years": 1.18,
+   "conv_start_date": "2022-09-05"
   },
   {
    "code": "SZSE.127044",
    "name": "蒙娜转债",
+   "open": 110.372,
+   "high": 111.77,
+   "low": 110.19,
    "close": 110.946,
    "pre_close": 110.359,
    "change": 0.5319,
@@ -3119,11 +3632,16 @@
    "conv_price": 19.76,
    "conv_value": 46.1538,
    "premium": 140.383,
-   "double_low": 251.329
+   "double_low": 251.329,
+   "remain_years": 0.65,
+   "conv_start_date": "2022-02-21"
   },
   {
    "code": "SZSE.123107",
    "name": "温氏转债",
+   "open": 108.61,
+   "high": 109.318,
+   "low": 108.258,
    "close": 108.958,
    "pre_close": 108.514,
    "change": 0.4092,
@@ -3136,11 +3654,16 @@
    "conv_price": 16.09,
    "conv_value": 105.9664,
    "premium": 2.8231,
-   "double_low": 111.7811
+   "double_low": 111.7811,
+   "remain_years": 0.27,
+   "conv_start_date": "2021-10-08"
   },
   {
    "code": "SZSE.123257",
    "name": "安克转债",
+   "open": 138.4,
+   "high": 140.277,
+   "low": 137.9,
    "close": 138.335,
    "pre_close": 138.76,
    "change": -0.3063,
@@ -3153,11 +3676,16 @@
    "conv_price": 105.96,
    "conv_value": 120.5172,
    "premium": 14.7845,
-   "double_low": 153.1195
+   "double_low": 153.1195,
+   "remain_years": 4.48,
+   "conv_start_date": "2025-12-22"
   },
   {
    "code": "SHSE.118069",
    "name": "爱科转债",
+   "open": 145.5,
+   "high": 146.0,
+   "low": 141.18,
    "close": 141.927,
    "pre_close": 145.068,
    "change": -2.1652,
@@ -3170,11 +3698,16 @@
    "conv_price": 28.61,
    "conv_value": 72.4921,
    "premium": 95.7826,
-   "double_low": 237.7096
+   "double_low": 237.7096,
+   "remain_years": 5.47,
+   "conv_start_date": "2026-12-17"
   },
   {
    "code": "SHSE.113696",
    "name": "伯25转债",
+   "open": 127.3,
+   "high": 128.4,
+   "low": 126.595,
    "close": 127.687,
    "pre_close": 127.358,
    "change": 0.2583,
@@ -3187,11 +3720,16 @@
    "conv_price": 24.76,
    "conv_value": 87.3586,
    "premium": 46.1641,
-   "double_low": 173.8511
+   "double_low": 173.8511,
+   "remain_years": 4.52,
+   "conv_start_date": "2026-01-07"
   },
   {
    "code": "SHSE.118076",
    "name": "先锋转债",
+   "open": 143.0,
+   "high": 145.99,
+   "low": 139.674,
    "close": 139.73,
    "pre_close": 143.65,
    "change": -2.7289,
@@ -3204,11 +3742,16 @@
    "conv_price": 86.4,
    "conv_value": 73.9005,
    "premium": 89.0787,
-   "double_low": 228.8087
+   "double_low": 228.8087,
+   "remain_years": 5.62,
+   "conv_start_date": "2027-02-12"
   },
   {
    "code": "SHSE.118077",
    "name": "莱特转债",
+   "open": 141.202,
+   "high": 145.286,
+   "low": 138.396,
    "close": 138.922,
    "pre_close": 141.537,
    "change": -1.8476,
@@ -3221,11 +3764,16 @@
    "conv_price": 44.62,
    "conv_value": 55.7597,
    "premium": 149.1439,
-   "double_low": 288.0659
+   "double_low": 288.0659,
+   "remain_years": 5.77,
+   "conv_start_date": "2027-04-12"
   },
   {
    "code": "SZSE.127069",
    "name": "小熊转债",
+   "open": 123.804,
+   "high": 125.116,
+   "low": 122.55,
    "close": 123.087,
    "pre_close": 123.6,
    "change": -0.415,
@@ -3238,11 +3786,16 @@
    "conv_price": 43.71,
    "conv_value": 85.9757,
    "premium": 43.1648,
-   "double_low": 166.2518
+   "double_low": 166.2518,
+   "remain_years": 1.64,
+   "conv_start_date": "2023-02-20"
   },
   {
    "code": "SZSE.123158",
    "name": "宙邦转债",
+   "open": 157.654,
+   "high": 160.344,
+   "low": 156.0,
    "close": 156.349,
    "pre_close": 158.128,
    "change": -1.125,
@@ -3255,11 +3808,16 @@
    "conv_price": 40.19,
    "conv_value": 125.7527,
    "premium": 24.3306,
-   "double_low": 180.6796
+   "double_low": 180.6796,
+   "remain_years": 1.76,
+   "conv_start_date": "2023-03-30"
   },
   {
    "code": "SZSE.123290",
    "name": "申菱转债",
+   "open": 136.9,
+   "high": 137.552,
+   "low": 130.746,
    "close": 130.934,
    "pre_close": 136.88,
    "change": -4.344,
@@ -3272,11 +3830,16 @@
    "conv_price": 95.45,
    "conv_value": 63.6459,
    "premium": 105.7226,
-   "double_low": 236.6566
+   "double_low": 236.6566,
+   "remain_years": 5.83,
+   "conv_start_date": "2027-04-26"
   },
   {
    "code": "SZSE.123279",
    "name": "天脉转债",
+   "open": 146.74,
+   "high": 148.457,
+   "low": 142.14,
    "close": 142.526,
    "pre_close": 146.96,
    "change": -3.0171,
@@ -3289,11 +3852,16 @@
    "conv_price": 267.33,
    "conv_value": 79.5122,
    "premium": 79.2504,
-   "double_low": 221.7764
+   "double_low": 221.7764,
+   "remain_years": 5.62,
+   "conv_start_date": "2027-02-15"
   },
   {
    "code": "SHSE.118065",
    "name": "艾为转债",
+   "open": 130.1,
+   "high": 131.5,
+   "low": 127.8,
    "close": 128.005,
    "pre_close": 130.305,
    "change": -1.7651,
@@ -3306,11 +3874,16 @@
    "conv_price": 79.4,
    "conv_value": 74.4081,
    "premium": 72.0311,
-   "double_low": 200.0361
+   "double_low": 200.0361,
+   "remain_years": 5.08,
+   "conv_start_date": "2026-07-28"
   },
   {
    "code": "SZSE.127083",
    "name": "山路转债",
+   "open": 115.389,
+   "high": 116.592,
+   "low": 115.022,
    "close": 115.62,
    "pre_close": 115.736,
    "change": -0.1002,
@@ -3323,11 +3896,16 @@
    "conv_price": 7.39,
    "conv_value": 81.3261,
    "premium": 42.1684,
-   "double_low": 157.7884
+   "double_low": 157.7884,
+   "remain_years": 2.25,
+   "conv_start_date": "2023-10-09"
   },
   {
    "code": "SZSE.127103",
    "name": "东南转债",
+   "open": 100.4,
+   "high": 100.618,
+   "low": 97.725,
    "close": 98.598,
    "pre_close": 100.85,
    "change": -2.233,
@@ -3340,11 +3918,16 @@
    "conv_price": 5.59,
    "conv_value": 68.1574,
    "premium": 44.6622,
-   "double_low": 143.2602
+   "double_low": 143.2602,
+   "remain_years": 3.03,
+   "conv_start_date": "2024-07-09"
   },
   {
    "code": "SZSE.123235",
    "name": "亿田转债",
+   "open": 135.5,
+   "high": 136.0,
+   "low": 132.612,
    "close": 133.058,
    "pre_close": 135.458,
    "change": -1.7718,
@@ -3357,11 +3940,16 @@
    "conv_price": 21.31,
    "conv_value": 82.5434,
    "premium": 61.1976,
-   "double_low": 194.2556
+   "double_low": 194.2556,
+   "remain_years": 3.0,
+   "conv_start_date": "2024-06-27"
   },
   {
    "code": "SHSE.113695",
    "name": "华辰转债",
+   "open": 131.539,
+   "high": 131.766,
+   "low": 130.501,
    "close": 130.749,
    "pre_close": 131.579,
    "change": -0.6308,
@@ -3374,11 +3962,16 @@
    "conv_price": 16.69,
    "conv_value": 126.7226,
    "premium": 3.1773,
-   "double_low": 133.9263
+   "double_low": 133.9263,
+   "remain_years": 4.49,
+   "conv_start_date": "2025-12-26"
   },
   {
    "code": "SHSE.113678",
    "name": "中贝转债",
+   "open": 127.0,
+   "high": 127.737,
+   "low": 125.93,
    "close": 126.269,
    "pre_close": 126.838,
    "change": -0.4486,
@@ -3391,11 +3984,16 @@
    "conv_price": 20.47,
    "conv_value": 73.1803,
    "premium": 72.5452,
-   "double_low": 198.8142
+   "double_low": 198.8142,
+   "remain_years": 2.83,
+   "conv_start_date": "2024-04-25"
   },
   {
    "code": "SHSE.118031",
    "name": "天23转债",
+   "open": 94.5,
+   "high": 94.699,
+   "low": 93.488,
    "close": 93.58,
    "pre_close": 94.56,
    "change": -1.0364,
@@ -3408,11 +4006,16 @@
    "conv_price": 16.0,
    "conv_value": 50.6875,
    "premium": 84.6215,
-   "double_low": 178.2015
+   "double_low": 178.2015,
+   "remain_years": 2.15,
+   "conv_start_date": "2023-08-17"
   },
   {
    "code": "SZSE.123274",
    "name": "维科转债",
+   "open": 135.9,
+   "high": 137.943,
+   "low": 132.704,
    "close": 133.265,
    "pre_close": 136.026,
    "change": -2.0298,
@@ -3425,11 +4028,16 @@
    "conv_price": 35.57,
    "conv_value": 66.6292,
    "premium": 100.01,
-   "double_low": 233.275
+   "double_low": 233.275,
+   "remain_years": 5.51,
+   "conv_start_date": "2027-01-04"
   },
   {
    "code": "SHSE.113699",
    "name": "金25转债",
+   "open": 130.0,
+   "high": 130.41,
+   "low": 128.12,
    "close": 128.732,
    "pre_close": 130.262,
    "change": -1.1746,
@@ -3442,11 +4050,16 @@
    "conv_price": 62.8,
    "conv_value": 74.2516,
    "premium": 73.3727,
-   "double_low": 202.1047
+   "double_low": 202.1047,
+   "remain_years": 4.76,
+   "conv_start_date": "2026-04-10"
   },
   {
    "code": "SHSE.118078",
    "name": "航亚转债",
+   "open": 139.7,
+   "high": 139.7,
+   "low": 135.574,
    "close": 135.985,
    "pre_close": 138.042,
    "change": -1.4901,
@@ -3459,11 +4072,16 @@
    "conv_price": 23.93,
    "conv_value": 78.3117,
    "premium": 73.6457,
-   "double_low": 209.6307
+   "double_low": 209.6307,
+   "remain_years": 5.83,
+   "conv_start_date": "2027-04-27"
   },
   {
    "code": "SHSE.113053",
    "name": "隆22转债",
+   "open": 112.6,
+   "high": 112.99,
+   "low": 112.021,
    "close": 112.42,
    "pre_close": 112.526,
    "change": -0.0942,
@@ -3476,11 +4094,16 @@
    "conv_price": 11.0,
    "conv_value": 96.3636,
    "premium": 16.6623,
-   "double_low": 129.0823
+   "double_low": 129.0823,
+   "remain_years": 1.04,
+   "conv_start_date": "2022-07-11"
   },
   {
    "code": "SHSE.113659",
    "name": "莱克转债",
+   "open": 130.475,
+   "high": 132.0,
+   "low": 129.03,
    "close": 129.681,
    "pre_close": 130.831,
    "change": -0.879,
@@ -3493,11 +4116,16 @@
    "conv_price": 31.72,
    "conv_value": 119.483,
    "premium": 8.5351,
-   "double_low": 138.2161
+   "double_low": 138.2161,
+   "remain_years": 1.81,
+   "conv_start_date": "2023-04-20"
   },
   {
    "code": "SHSE.118024",
    "name": "冠宇转债",
+   "open": 117.485,
+   "high": 118.682,
+   "low": 116.592,
    "close": 116.988,
    "pre_close": 117.839,
    "change": -0.7222,
@@ -3510,11 +4138,16 @@
    "conv_price": 22.51,
    "conv_value": 72.1013,
    "premium": 62.2551,
-   "double_low": 179.2431
+   "double_low": 179.2431,
+   "remain_years": 1.84,
+   "conv_start_date": "2023-04-28"
   },
   {
    "code": "SZSE.123194",
    "name": "百洋转债",
+   "open": 128.283,
+   "high": 130.595,
+   "low": 127.62,
    "close": 129.603,
    "pre_close": 128.411,
    "change": 0.9283,
@@ -3527,11 +4160,16 @@
    "conv_price": 24.79,
    "conv_value": 101.3715,
    "premium": 27.8495,
-   "double_low": 157.4525
+   "double_low": 157.4525,
+   "remain_years": 2.31,
+   "conv_start_date": "2023-10-20"
   },
   {
    "code": "SZSE.127119",
    "name": "中鼎转03",
+   "open": 136.31,
+   "high": 137.7,
+   "low": 134.53,
    "close": 135.21,
    "pre_close": 136.31,
    "change": -0.807,
@@ -3544,11 +4182,16 @@
    "conv_price": 18.15,
    "conv_value": 88.0441,
    "premium": 53.5708,
-   "double_low": 188.7808
+   "double_low": 188.7808,
+   "remain_years": 5.83,
+   "conv_start_date": "2027-04-28"
   },
   {
    "code": "SHSE.113698",
    "name": "凯众转债",
+   "open": 134.78,
+   "high": 136.9,
+   "low": 134.347,
    "close": 134.885,
    "pre_close": 135.16,
    "change": -0.2035,
@@ -3561,11 +4204,16 @@
    "conv_price": 12.55,
    "conv_value": 90.8367,
    "premium": 48.4918,
-   "double_low": 183.3768
+   "double_low": 183.3768,
+   "remain_years": 4.65,
+   "conv_start_date": "2026-02-24"
   },
   {
    "code": "SZSE.127030",
    "name": "盛虹转债",
+   "open": 107.666,
+   "high": 107.699,
+   "low": 107.508,
    "close": 107.576,
    "pre_close": 107.611,
    "change": -0.0325,
@@ -3578,11 +4226,16 @@
    "conv_price": 10.08,
    "conv_value": 91.6667,
    "premium": 17.3556,
-   "double_low": 124.9316
+   "double_low": 124.9316,
+   "remain_years": 0.25,
+   "conv_start_date": "2021-09-27"
   },
   {
    "code": "SHSE.113051",
    "name": "节能转债",
+   "open": 109.713,
+   "high": 109.731,
+   "low": 109.543,
    "close": 109.576,
    "pre_close": 109.702,
    "change": -0.1149,
@@ -3595,11 +4248,16 @@
    "conv_price": 3.32,
    "conv_value": 83.4337,
    "premium": 31.333,
-   "double_low": 140.909
+   "double_low": 140.909,
+   "remain_years": 0.5,
+   "conv_start_date": "2021-12-27"
   },
   {
    "code": "SHSE.118005",
    "name": "天奈转债",
+   "open": 115.001,
+   "high": 116.99,
+   "low": 115.001,
    "close": 115.986,
    "pre_close": 115.272,
    "change": 0.6194,
@@ -3612,11 +4270,16 @@
    "conv_price": 36.0,
    "conv_value": 79.1667,
    "premium": 46.5086,
-   "double_low": 162.4946
+   "double_low": 162.4946,
+   "remain_years": 1.1,
+   "conv_start_date": "2022-08-09"
   },
   {
    "code": "SHSE.113655",
    "name": "欧22转债",
+   "open": 111.78,
+   "high": 111.95,
+   "low": 111.301,
    "close": 111.63,
    "pre_close": 111.715,
    "change": -0.0761,
@@ -3629,11 +4292,16 @@
    "conv_price": 51.29,
    "conv_value": 56.8727,
    "premium": 96.2805,
-   "double_low": 207.9105
+   "double_low": 207.9105,
+   "remain_years": 1.62,
+   "conv_start_date": "2023-02-13"
   },
   {
    "code": "SHSE.113054",
    "name": "绿动转债",
+   "open": 115.301,
+   "high": 115.717,
+   "low": 113.933,
    "close": 114.448,
    "pre_close": 115.648,
    "change": -1.0376,
@@ -3646,11 +4314,16 @@
    "conv_price": 8.56,
    "conv_value": 96.4953,
    "premium": 18.6047,
-   "double_low": 133.0527
+   "double_low": 133.0527,
+   "remain_years": 1.18,
+   "conv_start_date": "2022-09-05"
   },
   {
    "code": "SHSE.110087",
    "name": "天业转债",
+   "open": 105.62,
+   "high": 105.82,
+   "low": 105.339,
    "close": 105.366,
    "pre_close": 105.617,
    "change": -0.2377,
@@ -3663,11 +4336,16 @@
    "conv_price": 5.6,
    "conv_value": 61.9643,
    "premium": 70.0431,
-   "double_low": 175.4091
+   "double_low": 175.4091,
+   "remain_years": 1.5,
+   "conv_start_date": "2022-12-29"
   },
   {
    "code": "SHSE.110099",
    "name": "福能转债",
+   "open": 139.935,
+   "high": 140.2,
+   "low": 138.924,
    "close": 140.187,
    "pre_close": 139.935,
    "change": 0.1801,
@@ -3680,11 +4358,16 @@
    "conv_price": 9.42,
    "conv_value": 122.3992,
    "premium": 14.5327,
-   "double_low": 154.7197
+   "double_low": 154.7197,
+   "remain_years": 4.81,
+   "conv_start_date": "2026-04-17"
   },
   {
    "code": "SZSE.123114",
    "name": "三角转债",
+   "open": 118.35,
+   "high": 118.49,
+   "low": 117.078,
    "close": 117.743,
    "pre_close": 118.329,
    "change": -0.4952,
@@ -3697,11 +4380,16 @@
    "conv_price": 17.67,
    "conv_value": 93.2088,
    "premium": 26.3217,
-   "double_low": 144.0647
+   "double_low": 144.0647,
+   "remain_years": 0.42,
+   "conv_start_date": "2021-11-30"
   },
   {
    "code": "SHSE.118022",
    "name": "锂科转债",
+   "open": 108.682,
+   "high": 108.788,
+   "low": 108.2,
    "close": 108.303,
    "pre_close": 108.558,
    "change": -0.2349,
@@ -3714,11 +4402,16 @@
    "conv_price": 15.49,
    "conv_value": 41.3815,
    "premium": 161.7182,
-   "double_low": 270.0212
+   "double_low": 270.0212,
+   "remain_years": 1.8,
+   "conv_start_date": "2023-04-17"
   },
   {
    "code": "SZSE.127084",
    "name": "柳工转2",
+   "open": 127.9,
+   "high": 128.608,
+   "low": 127.0,
    "close": 127.559,
    "pre_close": 128.12,
    "change": -0.4379,
@@ -3731,11 +4424,16 @@
    "conv_price": 6.93,
    "conv_value": 112.2655,
    "premium": 13.6226,
-   "double_low": 141.1816
+   "double_low": 141.1816,
+   "remain_years": 2.26,
+   "conv_start_date": "2023-10-09"
   },
   {
    "code": "SZSE.127092",
    "name": "运机转债",
+   "open": 216.458,
+   "high": 220.0,
+   "low": 213.82,
    "close": 214.0,
    "pre_close": 217.109,
    "change": -1.432,
@@ -3748,11 +4446,16 @@
    "conv_price": 11.91,
    "conv_value": 177.0781,
    "premium": 20.8506,
-   "double_low": 234.8506
+   "double_low": 234.8506,
+   "remain_years": 2.75,
+   "conv_start_date": "2024-03-27"
   },
   {
    "code": "SHSE.118013",
    "name": "道通转债",
+   "open": 130.852,
+   "high": 131.714,
+   "low": 129.176,
    "close": 129.67,
    "pre_close": 131.246,
    "change": -1.2008,
@@ -3765,11 +4468,16 @@
    "conv_price": 20.99,
    "conv_value": 93.4254,
    "premium": 38.7952,
-   "double_low": 168.4652
+   "double_low": 168.4652,
+   "remain_years": 1.54,
+   "conv_start_date": "2023-01-16"
   },
   {
    "code": "SHSE.111027",
    "name": "百龙转债",
+   "open": 136.95,
+   "high": 137.36,
+   "low": 135.0,
    "close": 135.361,
    "pre_close": 136.985,
    "change": -1.1855,
@@ -3782,11 +4490,16 @@
    "conv_price": 19.42,
    "conv_value": 90.4737,
    "premium": 49.6136,
-   "double_low": 184.9746
+   "double_low": 184.9746,
+   "remain_years": 5.9,
+   "conv_start_date": "2027-05-20"
   },
   {
    "code": "SHSE.110084",
    "name": "贵燃转债",
+   "open": 119.523,
+   "high": 119.984,
+   "low": 117.371,
    "close": 117.534,
    "pre_close": 119.722,
    "change": -1.8276,
@@ -3799,11 +4512,16 @@
    "conv_price": 6.41,
    "conv_value": 92.8237,
    "premium": 26.6207,
-   "double_low": 144.1547
+   "double_low": 144.1547,
+   "remain_years": 1.01,
+   "conv_start_date": "2022-07-01"
   },
   {
    "code": "SHSE.111000",
    "name": "起帆转债",
+   "open": 123.7,
+   "high": 124.2,
+   "low": 121.795,
    "close": 122.028,
    "pre_close": 123.506,
    "change": -1.1967,
@@ -3816,11 +4534,16 @@
    "conv_price": 17.29,
    "conv_value": 117.9294,
    "premium": 3.4754,
-   "double_low": 125.5034
+   "double_low": 125.5034,
+   "remain_years": 0.42,
+   "conv_start_date": "2021-11-29"
   },
   {
    "code": "SHSE.113067",
    "name": "燃23转债",
+   "open": 120.5,
+   "high": 120.998,
+   "low": 119.095,
    "close": 119.817,
    "pre_close": 119.563,
    "change": 0.2124,
@@ -3833,11 +4556,16 @@
    "conv_price": 7.24,
    "conv_value": 90.6077,
    "premium": 32.2371,
-   "double_low": 152.0541
+   "double_low": 152.0541,
+   "remain_years": 2.6,
+   "conv_start_date": "2024-02-02"
   },
   {
    "code": "SZSE.123286",
    "name": "国科转债",
+   "open": 144.6,
+   "high": 145.518,
+   "low": 142.921,
    "close": 143.2,
    "pre_close": 144.848,
    "change": -1.1377,
@@ -3850,11 +4578,16 @@
    "conv_price": 74.5,
    "conv_value": 95.302,
    "premium": 50.2592,
-   "double_low": 193.4592
+   "double_low": 193.4592,
+   "remain_years": 5.75,
+   "conv_start_date": "2027-03-30"
   },
   {
    "code": "SHSE.118035",
    "name": "国力转债",
+   "open": 143.672,
+   "high": 145.333,
+   "low": 140.91,
    "close": 141.846,
    "pre_close": 143.357,
    "change": -1.054,
@@ -3867,11 +4600,16 @@
    "conv_price": 62.31,
    "conv_value": 117.9586,
    "premium": 20.2507,
-   "double_low": 162.0967
+   "double_low": 162.0967,
+   "remain_years": 2.47,
+   "conv_start_date": "2023-12-18"
   },
   {
    "code": "SZSE.127116",
    "name": "瑞鹄转02",
+   "open": 129.606,
+   "high": 132.1,
+   "low": 129.5,
    "close": 130.6,
    "pre_close": 129.996,
    "change": 0.4646,
@@ -3884,11 +4622,16 @@
    "conv_price": 29.18,
    "conv_value": 85.8122,
    "premium": 52.1928,
-   "double_low": 182.7928
+   "double_low": 182.7928,
+   "remain_years": 5.74,
+   "conv_start_date": "2027-03-23"
   },
   {
    "code": "SZSE.127112",
    "name": "尚太转债",
+   "open": 121.602,
+   "high": 122.55,
+   "low": 119.9,
    "close": 120.0,
    "pre_close": 121.39,
    "change": -1.1451,
@@ -3901,11 +4644,16 @@
    "conv_price": 60.02,
    "conv_value": 70.3599,
    "premium": 70.5517,
-   "double_low": 190.5517
+   "double_low": 190.5517,
+   "remain_years": 5.07,
+   "conv_start_date": "2026-07-22"
   },
   {
    "code": "SHSE.113661",
    "name": "福22转债",
+   "open": 122.926,
+   "high": 124.326,
+   "low": 122.597,
    "close": 123.084,
    "pre_close": 123.296,
    "change": -0.1719,
@@ -3918,11 +4666,16 @@
    "conv_price": 11.22,
    "conv_value": 101.1586,
    "premium": 21.6742,
-   "double_low": 144.7582
+   "double_low": 144.7582,
+   "remain_years": 1.92,
+   "conv_start_date": "2023-05-29"
   },
   {
    "code": "SHSE.118060",
    "name": "瑞可转债",
+   "open": 126.022,
+   "high": 126.943,
+   "low": 122.962,
    "close": 123.342,
    "pre_close": 126.392,
    "change": -2.4131,
@@ -3935,11 +4688,16 @@
    "conv_price": 52.53,
    "conv_value": 59.3946,
    "premium": 107.6652,
-   "double_low": 231.0072
+   "double_low": 231.0072,
+   "remain_years": 4.9,
+   "conv_start_date": "2026-05-20"
   },
   {
    "code": "SHSE.111026",
    "name": "派克转债",
+   "open": 136.025,
+   "high": 136.676,
+   "low": 134.161,
    "close": 135.027,
    "pre_close": 136.434,
    "change": -1.0313,
@@ -3952,11 +4710,16 @@
    "conv_price": 81.3,
    "conv_value": 81.0578,
    "premium": 66.5811,
-   "double_low": 201.6081
+   "double_low": 201.6081,
+   "remain_years": 5.62,
+   "conv_start_date": "2027-02-12"
   },
   {
    "code": "SZSE.123160",
    "name": "泰福转债",
+   "open": 145.86,
+   "high": 146.888,
+   "low": 144.2,
    "close": 145.65,
    "pre_close": 146.0,
    "change": -0.2397,
@@ -3969,11 +4732,16 @@
    "conv_price": 19.7,
    "conv_value": 128.6802,
    "premium": 13.1876,
-   "double_low": 158.8376
+   "double_low": 158.8376,
+   "remain_years": 1.77,
+   "conv_start_date": "2023-04-11"
   },
   {
    "code": "SHSE.113059",
    "name": "福莱转债",
+   "open": 105.554,
+   "high": 106.162,
+   "low": 105.417,
    "close": 105.971,
    "pre_close": 105.844,
    "change": 0.12,
@@ -3986,11 +4754,16 @@
    "conv_price": 41.56,
    "conv_value": 19.6824,
    "premium": 438.4052,
-   "double_low": 544.3762
+   "double_low": 544.3762,
+   "remain_years": 1.41,
+   "conv_start_date": "2022-11-28"
   },
   {
    "code": "SZSE.123193",
    "name": "海能转债",
+   "open": 130.5,
+   "high": 131.299,
+   "low": 128.03,
    "close": 129.0,
    "pre_close": 130.39,
    "change": -1.066,
@@ -4003,11 +4776,16 @@
    "conv_price": 14.5,
    "conv_value": 105.6552,
    "premium": 22.0953,
-   "double_low": 151.0953
+   "double_low": 151.0953,
+   "remain_years": 2.31,
+   "conv_start_date": "2023-10-19"
   },
   {
    "code": "SHSE.118070",
    "name": "南芯转债",
+   "open": 126.2,
+   "high": 127.97,
+   "low": 124.601,
    "close": 125.24,
    "pre_close": 126.7,
    "change": -1.1523,
@@ -4020,11 +4798,16 @@
    "conv_price": 43.71,
    "conv_value": 64.7449,
    "premium": 93.4361,
-   "double_low": 218.6761
+   "double_low": 218.6761,
+   "remain_years": 5.49,
+   "conv_start_date": "2026-12-25"
   },
   {
    "code": "SZSE.123104",
    "name": "卫宁转债",
+   "open": 119.343,
+   "high": 119.46,
+   "low": 119.03,
    "close": 119.303,
    "pre_close": 119.37,
    "change": -0.0561,
@@ -4037,11 +4820,16 @@
    "conv_price": 7.02,
    "conv_value": 88.1766,
    "premium": 35.3,
-   "double_low": 154.603
+   "double_low": 154.603,
+   "remain_years": 0.23,
+   "conv_start_date": "2021-09-22"
   },
   {
    "code": "SZSE.123122",
    "name": "富瀚转债",
+   "open": 121.599,
+   "high": 122.358,
+   "low": 119.726,
    "close": 120.75,
    "pre_close": 121.85,
    "change": -0.9027,
@@ -4054,11 +4842,16 @@
    "conv_price": 91.5,
    "conv_value": 83.8033,
    "premium": 44.0874,
-   "double_low": 164.8374
+   "double_low": 164.8374,
+   "remain_years": 0.62,
+   "conv_start_date": "2022-02-14"
   },
   {
    "code": "SHSE.118044",
    "name": "赛特转债",
+   "open": 134.491,
+   "high": 134.828,
+   "low": 132.007,
    "close": 132.693,
    "pre_close": 134.896,
    "change": -1.6331,
@@ -4071,11 +4864,16 @@
    "conv_price": 18.85,
    "conv_value": 104.7745,
    "premium": 26.6462,
-   "double_low": 159.3392
+   "double_low": 159.3392,
+   "remain_years": 2.72,
+   "conv_start_date": "2024-03-15"
   },
   {
    "code": "SZSE.123109",
    "name": "昌红转债",
+   "open": 120.76,
+   "high": 122.461,
+   "low": 119.5,
    "close": 119.9,
    "pre_close": 121.0,
    "change": -0.9091,
@@ -4088,11 +4886,16 @@
    "conv_price": 15.35,
    "conv_value": 108.9251,
    "premium": 10.0757,
-   "double_low": 129.9757
+   "double_low": 129.9757,
+   "remain_years": 0.27,
+   "conv_start_date": "2021-10-08"
   },
   {
    "code": "SZSE.127115",
    "name": "炬申转债",
+   "open": 153.3,
+   "high": 154.5,
+   "low": 149.588,
    "close": 150.7,
    "pre_close": 154.225,
    "change": -2.2856,
@@ -4105,11 +4908,16 @@
    "conv_price": 13.56,
    "conv_value": 87.8319,
    "premium": 71.5778,
-   "double_low": 222.2778
+   "double_low": 222.2778,
+   "remain_years": 5.59,
+   "conv_start_date": "2027-02-01"
   },
   {
    "code": "SZSE.123284",
    "name": "强达转债",
+   "open": 147.6,
+   "high": 148.607,
+   "low": 143.752,
    "close": 144.138,
    "pre_close": 148.0,
    "change": -2.6095,
@@ -4122,11 +4930,16 @@
    "conv_price": 84.04,
    "conv_value": 87.732,
    "premium": 64.2935,
-   "double_low": 208.4315
+   "double_low": 208.4315,
+   "remain_years": 5.66,
+   "conv_start_date": "2027-02-25"
   },
   {
    "code": "SHSE.113702",
    "name": "斯达转债",
+   "open": 124.462,
+   "high": 125.739,
+   "low": 123.0,
    "close": 123.164,
    "pre_close": 124.791,
    "change": -1.3038,
@@ -4139,11 +4952,16 @@
    "conv_price": 104.79,
    "conv_value": 61.7044,
    "premium": 99.6034,
-   "double_low": 222.7674
+   "double_low": 222.7674,
+   "remain_years": 5.32,
+   "conv_start_date": "2026-10-22"
   },
   {
    "code": "SZSE.123196",
    "name": "正元转02",
+   "open": 121.5,
+   "high": 121.5,
+   "low": 118.12,
    "close": 118.795,
    "pre_close": 121.601,
    "change": -2.3075,
@@ -4156,11 +4974,16 @@
    "conv_price": 21.91,
    "conv_value": 55.6823,
    "premium": 113.3441,
-   "double_low": 232.1391
+   "double_low": 232.1391,
+   "remain_years": 2.32,
+   "conv_start_date": "2023-10-24"
   },
   {
    "code": "SHSE.113048",
    "name": "晶科转债",
+   "open": 109.565,
+   "high": 109.754,
+   "low": 109.176,
    "close": 109.525,
    "pre_close": 109.522,
    "change": 0.0027,
@@ -4173,11 +4996,16 @@
    "conv_price": 4.47,
    "conv_value": 62.8635,
    "premium": 74.2266,
-   "double_low": 183.7516
+   "double_low": 183.7516,
+   "remain_years": 0.33,
+   "conv_start_date": "2021-10-29"
   },
   {
    "code": "SZSE.127049",
    "name": "希望转2",
+   "open": 101.398,
+   "high": 101.54,
+   "low": 101.25,
    "close": 101.366,
    "pre_close": 101.4,
    "change": -0.0335,
@@ -4190,11 +5018,16 @@
    "conv_price": 10.13,
    "conv_value": 66.2389,
    "premium": 53.0309,
-   "double_low": 154.3969
+   "double_low": 154.3969,
+   "remain_years": 0.86,
+   "conv_start_date": "2022-05-09"
   },
   {
    "code": "SHSE.113058",
    "name": "友发转债",
+   "open": 112.99,
+   "high": 113.454,
+   "low": 112.541,
    "close": 112.794,
    "pre_close": 112.969,
    "change": -0.1549,
@@ -4207,11 +5040,16 @@
    "conv_price": 4.48,
    "conv_value": 95.7589,
    "premium": 17.7895,
-   "double_low": 130.5835
+   "double_low": 130.5835,
+   "remain_years": 1.27,
+   "conv_start_date": "2022-10-10"
   },
   {
    "code": "SZSE.127114",
    "name": "宜化转债",
+   "open": 113.803,
+   "high": 114.603,
+   "low": 113.423,
    "close": 114.0,
    "pre_close": 113.803,
    "change": 0.1731,
@@ -4224,11 +5062,16 @@
    "conv_price": 14.04,
    "conv_value": 62.5356,
    "premium": 82.2961,
-   "double_low": 196.2961
+   "double_low": 196.2961,
+   "remain_years": 5.51,
+   "conv_start_date": "2027-01-04"
   },
   {
    "code": "SHSE.111004",
    "name": "明新转债",
+   "open": 127.7,
+   "high": 128.789,
+   "low": 126.008,
    "close": 126.317,
    "pre_close": 128.05,
    "change": -1.3534,
@@ -4241,11 +5084,16 @@
    "conv_price": 16.96,
    "conv_value": 104.9528,
    "premium": 20.356,
-   "double_low": 146.673
+   "double_low": 146.673,
+   "remain_years": 1.27,
+   "conv_start_date": "2022-10-10"
   },
   {
    "code": "SZSE.127040",
    "name": "国泰转债",
+   "open": 111.503,
+   "high": 112.2,
+   "low": 111.107,
    "close": 111.7,
    "pre_close": 111.57,
    "change": 0.1165,
@@ -4258,11 +5106,16 @@
    "conv_price": 7.15,
    "conv_value": 106.7133,
    "premium": 4.673,
-   "double_low": 116.373
+   "double_low": 116.373,
+   "remain_years": 0.54,
+   "conv_start_date": "2022-01-13"
   },
   {
    "code": "SHSE.118016",
    "name": "京源转债",
+   "open": 133.501,
+   "high": 133.99,
+   "low": 130.822,
    "close": 131.895,
    "pre_close": 133.868,
    "change": -1.4738,
@@ -4275,11 +5128,16 @@
    "conv_price": 6.91,
    "conv_value": 87.1201,
    "premium": 51.3944,
-   "double_low": 183.2894
+   "double_low": 183.2894,
+   "remain_years": 1.62,
+   "conv_start_date": "2023-02-13"
   },
   {
    "code": "SHSE.113682",
    "name": "益丰转债",
+   "open": 123.254,
+   "high": 124.281,
+   "low": 123.0,
    "close": 123.807,
    "pre_close": 123.714,
    "change": 0.0752,
@@ -4292,11 +5150,16 @@
    "conv_price": 31.14,
    "conv_value": 92.8067,
    "premium": 33.4031,
-   "double_low": 157.2101
+   "double_low": 157.2101,
+   "remain_years": 3.2,
+   "conv_start_date": "2024-09-09"
   },
   {
    "code": "SHSE.111025",
    "name": "圣泉转债",
+   "open": 125.93,
+   "high": 127.007,
+   "low": 124.085,
    "close": 124.839,
    "pre_close": 126.309,
    "change": -1.1638,
@@ -4309,11 +5172,16 @@
    "conv_price": 42.38,
    "conv_value": 61.5857,
    "premium": 102.7079,
-   "double_low": 227.5469
+   "double_low": 227.5469,
+   "remain_years": 5.51,
+   "conv_start_date": "2027-01-04"
   },
   {
    "code": "SZSE.127113",
    "name": "长高转债",
+   "open": 140.798,
+   "high": 142.2,
+   "low": 138.713,
    "close": 138.8,
    "pre_close": 140.939,
    "change": -1.5177,
@@ -4326,11 +5194,16 @@
    "conv_price": 10.92,
    "conv_value": 106.044,
    "premium": 30.8891,
-   "double_low": 169.6891
+   "double_low": 169.6891,
+   "remain_years": 5.21,
+   "conv_start_date": "2026-09-14"
   },
   {
    "code": "SZSE.123291",
    "name": "佐力转债",
+   "open": 130.398,
+   "high": 130.96,
+   "low": 129.25,
    "close": 129.5,
    "pre_close": 130.412,
    "change": -0.6993,
@@ -4343,11 +5216,16 @@
    "conv_price": 13.13,
    "conv_value": 96.6489,
    "premium": 33.9901,
-   "double_low": 163.4901
+   "double_low": 163.4901,
+   "remain_years": 5.85,
+   "conv_start_date": "2027-05-06"
   },
   {
    "code": "SHSE.110086",
    "name": "精工转债",
+   "open": 107.439,
+   "high": 107.998,
+   "low": 106.925,
    "close": 107.15,
    "pre_close": 107.762,
    "change": -0.5679,
@@ -4360,11 +5238,16 @@
    "conv_price": 4.57,
    "conv_value": 65.2079,
    "premium": 64.3206,
-   "double_low": 171.4706
+   "double_low": 171.4706,
+   "remain_years": 1.33,
+   "conv_start_date": "2022-10-28"
   },
   {
    "code": "SZSE.127109",
    "name": "电化转债",
+   "open": 135.9,
+   "high": 138.135,
+   "low": 135.66,
    "close": 136.38,
    "pre_close": 136.26,
    "change": 0.0881,
@@ -4377,11 +5260,16 @@
    "conv_price": 9.99,
    "conv_value": 102.6026,
    "premium": 32.9206,
-   "double_low": 169.3006
+   "double_low": 169.3006,
+   "remain_years": 4.48,
+   "conv_start_date": "2025-12-22"
   },
   {
    "code": "SHSE.113686",
    "name": "泰瑞转债",
+   "open": 142.0,
+   "high": 142.554,
+   "low": 140.153,
    "close": 140.67,
    "pre_close": 142.385,
    "change": -1.2045,
@@ -4394,11 +5282,16 @@
    "conv_price": 8.0,
    "conv_value": 121.375,
    "premium": 15.897,
-   "double_low": 156.567
+   "double_low": 156.567,
+   "remain_years": 3.53,
+   "conv_start_date": "2025-01-08"
   },
   {
    "code": "SHSE.110095",
    "name": "双良转债",
+   "open": 97.2,
+   "high": 97.25,
+   "low": 95.512,
    "close": 95.666,
    "pre_close": 97.249,
    "change": -1.6278,
@@ -4411,11 +5304,16 @@
    "conv_price": 4.02,
    "conv_value": 77.3632,
    "premium": 23.6583,
-   "double_low": 119.3243
+   "double_low": 119.3243,
+   "remain_years": 2.63,
+   "conv_start_date": "2024-02-19"
   },
   {
    "code": "SZSE.127111",
    "name": "金威转债",
+   "open": 126.87,
+   "high": 127.756,
+   "low": 126.016,
    "close": 126.857,
    "pre_close": 127.124,
    "change": -0.21,
@@ -4428,11 +5326,16 @@
    "conv_price": 19.19,
    "conv_value": 87.9104,
    "premium": 44.3027,
-   "double_low": 171.1597
+   "double_low": 171.1597,
+   "remain_years": 4.66,
+   "conv_start_date": "2026-02-26"
   },
   {
    "code": "SZSE.123209",
    "name": "聚隆转债",
+   "open": 137.95,
+   "high": 141.23,
+   "low": 137.849,
    "close": 138.385,
    "pre_close": 137.95,
    "change": 0.3153,
@@ -4445,11 +5348,16 @@
    "conv_price": 17.51,
    "conv_value": 99.2576,
    "premium": 39.4201,
-   "double_low": 177.8051
+   "double_low": 177.8051,
+   "remain_years": 2.59,
+   "conv_start_date": "2024-02-01"
   },
   {
    "code": "SHSE.110100",
    "name": "龙建转债",
+   "open": 107.8,
+   "high": 108.385,
+   "low": 106.8,
    "close": 107.12,
    "pre_close": 107.71,
    "change": -0.5478,
@@ -4462,11 +5370,16 @@
    "conv_price": 4.59,
    "conv_value": 61.4379,
    "premium": 74.3549,
-   "double_low": 181.4749
+   "double_low": 181.4749,
+   "remain_years": 5.08,
+   "conv_start_date": "2026-07-28"
   },
   {
    "code": "SHSE.113640",
    "name": "苏利转债",
+   "open": 114.352,
+   "high": 114.648,
+   "low": 113.805,
    "close": 113.956,
    "pre_close": 114.239,
    "change": -0.2477,
@@ -4479,11 +5392,16 @@
    "conv_price": 10.84,
    "conv_value": 78.2288,
    "premium": 45.6702,
-   "double_low": 159.6262
+   "double_low": 159.6262,
+   "remain_years": 1.15,
+   "conv_start_date": "2022-08-22"
   },
   {
    "code": "SHSE.110097",
    "name": "天润转债",
+   "open": 138.13,
+   "high": 139.557,
+   "low": 137.518,
    "close": 138.294,
    "pre_close": 138.544,
    "change": -0.1804,
@@ -4496,11 +5414,16 @@
    "conv_price": 8.19,
    "conv_value": 118.0708,
    "premium": 17.128,
-   "double_low": 155.422
+   "double_low": 155.422,
+   "remain_years": 3.84,
+   "conv_start_date": "2025-04-30"
   },
   {
    "code": "SZSE.123214",
    "name": "东宝转债",
+   "open": 117.45,
+   "high": 117.835,
+   "low": 116.763,
    "close": 117.102,
    "pre_close": 117.496,
    "change": -0.3353,
@@ -4513,11 +5436,16 @@
    "conv_price": 6.62,
    "conv_value": 75.6798,
    "premium": 54.7336,
-   "double_low": 171.8356
+   "double_low": 171.8356,
+   "remain_years": 2.61,
+   "conv_start_date": "2024-02-05"
   },
   {
    "code": "SZSE.123216",
    "name": "科顺转债",
+   "open": 105.15,
+   "high": 105.522,
+   "low": 103.853,
    "close": 104.198,
    "pre_close": 105.466,
    "change": -1.2023,
@@ -4530,11 +5458,16 @@
    "conv_price": 6.61,
    "conv_value": 56.1271,
    "premium": 85.6466,
-   "double_low": 189.8446
+   "double_low": 189.8446,
+   "remain_years": 2.62,
+   "conv_start_date": "2024-02-19"
   },
   {
    "code": "SZSE.123277",
    "name": "玉禾转债",
+   "open": 136.598,
+   "high": 137.489,
+   "low": 135.0,
    "close": 135.342,
    "pre_close": 137.009,
    "change": -1.2167,
@@ -4547,11 +5480,16 @@
    "conv_price": 16.15,
    "conv_value": 102.6625,
    "premium": 31.8319,
-   "double_low": 167.1739
+   "double_low": 167.1739,
+   "remain_years": 5.6,
+   "conv_start_date": "2027-02-04"
   },
   {
    "code": "SZSE.127095",
    "name": "广泰转债",
+   "open": 126.16,
+   "high": 128.239,
+   "low": 126.001,
    "close": 126.628,
    "pre_close": 126.35,
    "change": 0.22,
@@ -4564,11 +5502,16 @@
    "conv_price": 8.68,
    "conv_value": 96.3134,
    "premium": 31.475,
-   "double_low": 158.103
+   "double_low": 158.103,
+   "remain_years": 2.82,
+   "conv_start_date": "2024-04-24"
   },
   {
    "code": "SHSE.110101",
    "name": "宝钛转债",
+   "open": 126.216,
+   "high": 126.984,
+   "low": 125.399,
    "close": 125.558,
    "pre_close": 126.596,
    "change": -0.8199,
@@ -4581,11 +5524,16 @@
    "conv_price": 30.98,
    "conv_value": 76.0491,
    "premium": 65.1013,
-   "double_low": 190.6593
+   "double_low": 190.6593,
+   "remain_years": 5.51,
+   "conv_start_date": "2026-12-30"
   },
   {
    "code": "SZSE.123211",
    "name": "阳谷转债",
+   "open": 140.3,
+   "high": 141.51,
+   "low": 139.128,
    "close": 139.405,
    "pre_close": 140.681,
    "change": -0.907,
@@ -4598,11 +5546,16 @@
    "conv_price": 9.16,
    "conv_value": 108.6245,
    "premium": 28.3367,
-   "double_low": 167.7417
+   "double_low": 167.7417,
+   "remain_years": 2.6,
+   "conv_start_date": "2024-02-02"
   },
   {
    "code": "SHSE.118042",
    "name": "奥维转债",
+   "open": 114.025,
+   "high": 114.313,
+   "low": 113.1,
    "close": 113.596,
    "pre_close": 113.932,
    "change": -0.2949,
@@ -4615,11 +5568,16 @@
    "conv_price": 83.39,
    "conv_value": 41.5517,
    "premium": 173.3844,
-   "double_low": 286.9804
+   "double_low": 286.9804,
+   "remain_years": 2.63,
+   "conv_start_date": "2024-02-19"
   },
   {
    "code": "SHSE.113709",
    "name": "振26转债",
+   "open": 134.101,
+   "high": 134.708,
+   "low": 130.0,
    "close": 130.515,
    "pre_close": 134.505,
    "change": -2.9664,
@@ -4632,11 +5590,16 @@
    "conv_price": 40.33,
    "conv_value": 48.3263,
    "premium": 170.0703,
-   "double_low": 300.5853
+   "double_low": 300.5853,
+   "remain_years": 5.6,
+   "conv_start_date": "2027-02-05"
   },
   {
    "code": "SZSE.123207",
    "name": "冠中转债",
+   "open": 148.0,
+   "high": 148.214,
+   "low": 144.0,
    "close": 144.035,
    "pre_close": 148.086,
    "change": -2.7356,
@@ -4649,11 +5612,16 @@
    "conv_price": 10.44,
    "conv_value": 115.9004,
    "premium": 24.2748,
-   "double_low": 168.3098
+   "double_low": 168.3098,
+   "remain_years": 2.58,
+   "conv_start_date": "2024-01-29"
   },
   {
    "code": "SZSE.123133",
    "name": "佩蒂转债",
+   "open": 114.4,
+   "high": 114.744,
+   "low": 113.392,
    "close": 113.748,
    "pre_close": 114.051,
    "change": -0.2657,
@@ -4666,11 +5634,16 @@
    "conv_price": 15.0,
    "conv_value": 69.9333,
    "premium": 62.652,
-   "double_low": 176.4
+   "double_low": 176.4,
+   "remain_years": 1.0,
+   "conv_start_date": "2022-06-28"
   },
   {
    "code": "SHSE.113049",
    "name": "长汽转债",
+   "open": 106.485,
+   "high": 106.508,
+   "low": 106.388,
    "close": 106.458,
    "pre_close": 106.456,
    "change": 0.0019,
@@ -4683,11 +5656,16 @@
    "conv_price": 38.74,
    "conv_value": 31.6211,
    "premium": 236.668,
-   "double_low": 343.126
+   "double_low": 343.126,
+   "remain_years": 0.47,
+   "conv_start_date": "2021-12-17"
   },
   {
    "code": "SHSE.118072",
    "name": "鼎通转债",
+   "open": 124.243,
+   "high": 125.184,
+   "low": 122.45,
    "close": 122.893,
    "pre_close": 124.498,
    "change": -1.2892,
@@ -4700,11 +5678,16 @@
    "conv_price": 245.12,
    "conv_value": 34.4729,
    "premium": 256.4915,
-   "double_low": 379.3845
+   "double_low": 379.3845,
+   "remain_years": 5.51,
+   "conv_start_date": "2026-12-30"
   },
   {
    "code": "SZSE.127108",
    "name": "太能转债",
+   "open": 114.199,
+   "high": 114.539,
+   "low": 113.653,
    "close": 114.3,
    "pre_close": 114.43,
    "change": -0.1136,
@@ -4717,11 +5700,16 @@
    "conv_price": 5.54,
    "conv_value": 72.9242,
    "premium": 56.7381,
-   "double_low": 171.0381
+   "double_low": 171.0381,
+   "remain_years": 4.26,
+   "conv_start_date": "2025-10-09"
   },
   {
    "code": "SHSE.118036",
    "name": "力合转债",
+   "open": 129.154,
+   "high": 130.072,
+   "low": 128.176,
    "close": 128.788,
    "pre_close": 129.543,
    "change": -0.5828,
@@ -4734,11 +5722,16 @@
    "conv_price": 18.5,
    "conv_value": 87.6216,
    "premium": 46.982,
-   "double_low": 175.77
+   "double_low": 175.77,
+   "remain_years": 2.52,
+   "conv_start_date": "2024-01-04"
   },
   {
    "code": "SZSE.123178",
    "name": "花园转债",
+   "open": 121.236,
+   "high": 121.899,
+   "low": 121.0,
    "close": 121.294,
    "pre_close": 121.6,
    "change": -0.2516,
@@ -4751,11 +5744,16 @@
    "conv_price": 13.34,
    "conv_value": 83.0585,
    "premium": 46.0345,
-   "double_low": 167.3285
+   "double_low": 167.3285,
+   "remain_years": 2.2,
+   "conv_start_date": "2023-09-11"
   },
   {
    "code": "SZSE.123195",
    "name": "蓝晓转02",
+   "open": 141.076,
+   "high": 141.976,
+   "low": 140.31,
    "close": 140.833,
    "pre_close": 141.5,
    "change": -0.4714,
@@ -4768,11 +5766,16 @@
    "conv_price": 59.09,
    "conv_value": 108.5971,
    "premium": 29.684,
-   "double_low": 170.517
+   "double_low": 170.517,
+   "remain_years": 2.32,
+   "conv_start_date": "2023-10-23"
   },
   {
    "code": "SHSE.118063",
    "name": "金05转债",
+   "open": 124.2,
+   "high": 124.2,
+   "low": 121.5,
    "close": 121.749,
    "pre_close": 124.2,
    "change": -1.9734,
@@ -4785,11 +5788,16 @@
    "conv_price": 88.38,
    "conv_value": 56.4381,
    "premium": 115.7213,
-   "double_low": 237.4703
+   "double_low": 237.4703,
+   "remain_years": 5.01,
+   "conv_start_date": "2026-07-01"
   },
   {
    "code": "SZSE.127055",
    "name": "精装转债",
+   "open": 137.0,
+   "high": 138.688,
+   "low": 134.812,
    "close": 135.126,
    "pre_close": 136.87,
    "change": -1.2742,
@@ -4802,11 +5810,16 @@
    "conv_price": 18.5,
    "conv_value": 94.1622,
    "premium": 43.5035,
-   "double_low": 178.6295
+   "double_low": 178.6295,
+   "remain_years": 1.17,
+   "conv_start_date": "2022-08-29"
   },
   {
    "code": "SZSE.127061",
    "name": "美锦转债",
+   "open": 88.553,
+   "high": 88.553,
+   "low": 87.35,
    "close": 87.44,
    "pre_close": 88.553,
    "change": -1.2569,
@@ -4819,11 +5832,16 @@
    "conv_price": 3.47,
    "conv_value": 78.3862,
    "premium": 11.5503,
-   "double_low": 98.9903
+   "double_low": 98.9903,
+   "remain_years": 1.33,
+   "conv_start_date": "2022-10-26"
   },
   {
    "code": "SHSE.113652",
    "name": "伟22转债",
+   "open": 115.736,
+   "high": 117.193,
+   "low": 115.736,
    "close": 116.362,
    "pre_close": 116.07,
    "change": 0.2516,
@@ -4836,11 +5854,16 @@
    "conv_price": 16.0,
    "conv_value": 82.6875,
    "premium": 40.725,
-   "double_low": 157.087
+   "double_low": 157.087,
+   "remain_years": 1.58,
+   "conv_start_date": "2023-01-30"
   },
   {
    "code": "SZSE.127046",
    "name": "百润转债",
+   "open": 114.41,
+   "high": 115.148,
+   "low": 114.14,
    "close": 114.755,
    "pre_close": 114.754,
    "change": 0.0009,
@@ -4853,11 +5876,16 @@
    "conv_price": 20.33,
    "conv_value": 99.0654,
    "premium": 15.8376,
-   "double_low": 130.5926
+   "double_low": 130.5926,
+   "remain_years": 0.77,
+   "conv_start_date": "2022-04-12"
   },
   {
    "code": "SZSE.123285",
    "name": "润禾转02",
+   "open": 128.901,
+   "high": 130.798,
+   "low": 128.758,
    "close": 129.33,
    "pre_close": 129.5,
    "change": -0.1313,
@@ -4870,11 +5898,16 @@
    "conv_price": 30.98,
    "conv_value": 65.8167,
    "premium": 96.5004,
-   "double_low": 225.8304
+   "double_low": 225.8304,
+   "remain_years": 5.72,
+   "conv_start_date": "2027-03-16"
   },
   {
    "code": "SHSE.110103",
    "name": "申能转债",
+   "open": 138.5,
+   "high": 140.201,
+   "low": 137.2,
    "close": 137.556,
    "pre_close": 138.525,
    "change": -0.6995,
@@ -4887,11 +5920,16 @@
    "conv_price": 8.74,
    "conv_value": 113.2723,
    "premium": 21.4383,
-   "double_low": 158.9943
+   "double_low": 158.9943,
+   "remain_years": 5.59,
+   "conv_start_date": "2027-02-01"
   },
   {
    "code": "SHSE.113070",
    "name": "渝水转债",
+   "open": 115.693,
+   "high": 115.984,
+   "low": 115.306,
    "close": 115.36,
    "pre_close": 115.568,
    "change": -0.18,
@@ -4904,11 +5942,16 @@
    "conv_price": 4.72,
    "conv_value": 87.5,
    "premium": 31.84,
-   "double_low": 147.2
+   "double_low": 147.2,
+   "remain_years": 4.05,
+   "conv_start_date": "2025-07-15"
   },
   {
    "code": "SZSE.127050",
    "name": "麒麟转债",
+   "open": 125.2,
+   "high": 125.715,
+   "low": 123.804,
    "close": 124.5,
    "pre_close": 125.731,
    "change": -0.9791,
@@ -4921,11 +5964,16 @@
    "conv_price": 13.32,
    "conv_value": 113.2132,
    "premium": 9.9695,
-   "double_low": 134.4695
+   "double_low": 134.4695,
+   "remain_years": 0.89,
+   "conv_start_date": "2022-05-17"
   },
   {
    "code": "SZSE.123124",
    "name": "晶瑞转2",
+   "open": 113.299,
+   "high": 113.899,
+   "low": 111.55,
    "close": 111.774,
    "pre_close": 113.457,
    "change": -1.4834,
@@ -4938,11 +5986,16 @@
    "conv_price": 12.0,
    "conv_value": 85.5833,
    "premium": 30.6025,
-   "double_low": 142.3765
+   "double_low": 142.3765,
+   "remain_years": 0.65,
+   "conv_start_date": "2022-02-21"
   },
   {
    "code": "SZSE.127088",
    "name": "赫达转债",
+   "open": 127.7,
+   "high": 129.23,
+   "low": 127.35,
    "close": 127.456,
    "pre_close": 127.818,
    "change": -0.2832,
@@ -4955,11 +6008,16 @@
    "conv_price": 16.41,
    "conv_value": 98.3547,
    "premium": 29.5882,
-   "double_low": 157.0442
+   "double_low": 157.0442,
+   "remain_years": 2.53,
+   "conv_start_date": "2024-01-08"
   },
   {
    "code": "SHSE.113647",
    "name": "禾丰转债",
+   "open": 104.401,
+   "high": 104.732,
+   "low": 103.834,
    "close": 104.148,
    "pre_close": 104.512,
    "change": -0.3483,
@@ -4972,11 +6030,16 @@
    "conv_price": 10.09,
    "conv_value": 61.2488,
    "premium": 70.041,
-   "double_low": 174.189
+   "double_low": 174.189,
+   "remain_years": 1.33,
+   "conv_start_date": "2022-10-28"
   },
   {
    "code": "SZSE.123172",
    "name": "漱玉转债",
+   "open": 119.7,
+   "high": 120.33,
+   "low": 118.64,
    "close": 119.0,
    "pre_close": 119.9,
    "change": -0.7506,
@@ -4989,11 +6052,16 @@
    "conv_price": 14.91,
    "conv_value": 82.0926,
    "premium": 44.9583,
-   "double_low": 163.9583
+   "double_low": 163.9583,
+   "remain_years": 1.98,
+   "conv_start_date": "2023-06-21"
   },
   {
    "code": "SHSE.113701",
    "name": "祥和转债",
+   "open": 134.58,
+   "high": 135.139,
+   "low": 132.103,
    "close": 132.427,
    "pre_close": 134.915,
    "change": -1.8441,
@@ -5006,11 +6074,16 @@
    "conv_price": 13.37,
    "conv_value": 83.4705,
    "premium": 58.6513,
-   "double_low": 191.0783
+   "double_low": 191.0783,
+   "remain_years": 5.2,
+   "conv_start_date": "2026-09-09"
   },
   {
    "code": "SHSE.110093",
    "name": "神马转债",
+   "open": 108.347,
+   "high": 108.494,
+   "low": 107.592,
    "close": 107.813,
    "pre_close": 108.287,
    "change": -0.4377,
@@ -5023,11 +6096,16 @@
    "conv_price": 8.08,
    "conv_value": 65.4703,
    "premium": 64.6747,
-   "double_low": 172.4877
+   "double_low": 172.4877,
+   "remain_years": 2.23,
+   "conv_start_date": "2023-09-22"
   },
   {
    "code": "SZSE.127038",
    "name": "国微转债",
+   "open": 110.185,
+   "high": 110.366,
+   "low": 109.833,
    "close": 110.22,
    "pre_close": 110.036,
    "change": 0.1672,
@@ -5040,11 +6118,16 @@
    "conv_price": 97.01,
    "conv_value": 54.0666,
    "premium": 103.8597,
-   "double_low": 214.0797
+   "double_low": 214.0797,
+   "remain_years": 0.47,
+   "conv_start_date": "2021-12-17"
   },
   {
    "code": "SZSE.123150",
    "name": "九强转债",
+   "open": 126.0,
+   "high": 126.9,
+   "low": 125.363,
    "close": 126.003,
    "pre_close": 126.0,
    "change": 0.0024,
@@ -5057,11 +6140,16 @@
    "conv_price": 11.45,
    "conv_value": 115.1092,
    "premium": 9.4639,
-   "double_low": 135.4669
+   "double_low": 135.4669,
+   "remain_years": 1.52,
+   "conv_start_date": "2023-01-06"
   },
   {
    "code": "SZSE.123117",
    "name": "健帆转债",
+   "open": 108.921,
+   "high": 108.969,
+   "low": 108.85,
    "close": 108.945,
    "pre_close": 108.921,
    "change": 0.022,
@@ -5074,11 +6162,16 @@
    "conv_price": 38.15,
    "conv_value": 48.2569,
    "premium": 125.7606,
-   "double_low": 234.7056
+   "double_low": 234.7056,
+   "remain_years": 0.5,
+   "conv_start_date": "2021-12-29"
   },
   {
    "code": "SHSE.110098",
    "name": "南药转债",
+   "open": 124.582,
+   "high": 125.376,
+   "low": 124.091,
    "close": 124.788,
    "pre_close": 125.063,
    "change": -0.2199,
@@ -5091,11 +6184,16 @@
    "conv_price": 4.86,
    "conv_value": 100.4115,
    "premium": 24.2766,
-   "double_low": 149.0646
+   "double_low": 149.0646,
+   "remain_years": 4.01,
+   "conv_start_date": "2025-07-01"
   },
   {
    "code": "SHSE.113666",
    "name": "爱玛转债",
+   "open": 116.78,
+   "high": 117.149,
+   "low": 116.0,
    "close": 116.335,
    "pre_close": 116.78,
    "change": -0.3811,
@@ -5108,11 +6206,16 @@
    "conv_price": 36.7,
    "conv_value": 64.8501,
    "premium": 79.3905,
-   "double_low": 195.7255
+   "double_low": 195.7255,
+   "remain_years": 2.17,
+   "conv_start_date": "2023-09-01"
   },
   {
    "code": "SZSE.123149",
    "name": "通裕转债",
+   "open": 111.382,
+   "high": 112.048,
+   "low": 110.958,
    "close": 111.301,
    "pre_close": 111.55,
    "change": -0.2232,
@@ -5125,11 +6228,16 @@
    "conv_price": 2.71,
    "conv_value": 83.7638,
    "premium": 32.8748,
-   "double_low": 144.1758
+   "double_low": 144.1758,
+   "remain_years": 1.49,
+   "conv_start_date": "2022-12-26"
   },
   {
    "code": "SHSE.113636",
    "name": "甬金转债",
+   "open": 115.225,
+   "high": 115.627,
+   "low": 114.543,
    "close": 114.773,
    "pre_close": 115.127,
    "change": -0.3075,
@@ -5142,11 +6250,16 @@
    "conv_price": 25.92,
    "conv_value": 85.7639,
    "premium": 33.8244,
-   "double_low": 148.5974
+   "double_low": 148.5974,
+   "remain_years": 0.97,
+   "conv_start_date": "2022-06-17"
   },
   {
    "code": "SZSE.127085",
    "name": "韵达转债",
+   "open": 110.8,
+   "high": 110.8,
+   "low": 110.039,
    "close": 110.298,
    "pre_close": 110.849,
    "change": -0.4971,
@@ -5159,11 +6272,16 @@
    "conv_price": 11.53,
    "conv_value": 53.0789,
    "premium": 107.8,
-   "double_low": 218.098
+   "double_low": 218.098,
+   "remain_years": 2.3,
+   "conv_start_date": "2023-10-17"
   },
   {
    "code": "SZSE.123261",
    "name": "普联转债",
+   "open": 139.05,
+   "high": 139.298,
+   "low": 135.851,
    "close": 136.7,
    "pre_close": 139.51,
    "change": -2.0142,
@@ -5176,11 +6294,16 @@
    "conv_price": 12.97,
    "conv_value": 77.4094,
    "premium": 76.5935,
-   "double_low": 213.2935
+   "double_low": 213.2935,
+   "remain_years": 4.95,
+   "conv_start_date": "2026-06-11"
   },
   {
    "code": "SHSE.113627",
    "name": "太平转债",
+   "open": 108.244,
+   "high": 108.245,
+   "low": 108.1,
    "close": 108.11,
    "pre_close": 108.203,
    "change": -0.0859,
@@ -5193,11 +6316,16 @@
    "conv_price": 20.61,
    "conv_value": 53.081,
    "premium": 103.6698,
-   "double_low": 211.7798
+   "double_low": 211.7798,
+   "remain_years": 0.56,
+   "conv_start_date": "2022-01-21"
   },
   {
    "code": "SZSE.123237",
    "name": "佳禾转债",
+   "open": 129.094,
+   "high": 130.13,
+   "low": 128.177,
    "close": 129.0,
    "pre_close": 129.7,
    "change": -0.5397,
@@ -5210,11 +6338,16 @@
    "conv_price": 13.46,
    "conv_value": 92.6449,
    "premium": 39.2414,
-   "double_low": 168.2414
+   "double_low": 168.2414,
+   "remain_years": 3.04,
+   "conv_start_date": "2024-07-10"
   },
   {
    "code": "SHSE.113066",
    "name": "平煤转债",
+   "open": 125.9,
+   "high": 125.978,
+   "low": 125.06,
    "close": 125.311,
    "pre_close": 125.848,
    "change": -0.4267,
@@ -5227,11 +6360,16 @@
    "conv_price": 7.46,
    "conv_value": 100.8043,
    "premium": 24.3112,
-   "double_low": 149.6222
+   "double_low": 149.6222,
+   "remain_years": 2.23,
+   "conv_start_date": "2023-09-22"
   },
   {
    "code": "SHSE.111018",
    "name": "华康转债",
+   "open": 113.487,
+   "high": 113.959,
+   "low": 113.289,
    "close": 113.754,
    "pre_close": 113.523,
    "change": 0.2035,
@@ -5244,11 +6382,16 @@
    "conv_price": 15.97,
    "conv_value": 58.8604,
    "premium": 93.2608,
-   "double_low": 207.0148
+   "double_low": 207.0148,
+   "remain_years": 3.01,
+   "conv_start_date": "2024-07-01"
   },
   {
    "code": "SHSE.118073",
    "name": "赛斯转债",
+   "open": 122.3,
+   "high": 122.5,
+   "low": 120.275,
    "close": 120.868,
    "pre_close": 122.645,
    "change": -1.4489,
@@ -5261,11 +6404,16 @@
    "conv_price": 86.9,
    "conv_value": 52.5316,
    "premium": 130.0861,
-   "double_low": 250.9541
+   "double_low": 250.9541,
+   "remain_years": 5.57,
+   "conv_start_date": "2027-01-25"
   },
   {
    "code": "SHSE.118052",
    "name": "浩瀚转债",
+   "open": 129.88,
+   "high": 130.673,
+   "low": 127.4,
    "close": 127.674,
    "pre_close": 129.713,
    "change": -1.5719,
@@ -5278,11 +6426,16 @@
    "conv_price": 24.2,
    "conv_value": 73.5537,
    "premium": 73.5793,
-   "double_low": 201.2533
+   "double_low": 201.2533,
+   "remain_years": 4.22,
+   "conv_start_date": "2025-09-19"
   },
   {
    "code": "SZSE.123225",
    "name": "翔丰转债",
+   "open": 121.552,
+   "high": 123.121,
+   "low": 121.011,
    "close": 121.55,
    "pre_close": 121.918,
    "change": -0.3018,
@@ -5295,11 +6448,16 @@
    "conv_price": 27.34,
    "conv_value": 84.8574,
    "premium": 43.2404,
-   "double_low": 164.7904
+   "double_low": 164.7904,
+   "remain_years": 2.8,
+   "conv_start_date": "2024-04-16"
   },
   {
    "code": "SHSE.113670",
    "name": "金23转债",
+   "open": 110.272,
+   "high": 110.597,
+   "low": 109.836,
    "close": 110.065,
    "pre_close": 110.204,
    "change": -0.1261,
@@ -5312,11 +6470,16 @@
    "conv_price": 37.54,
    "conv_value": 34.5765,
    "premium": 218.3236,
-   "double_low": 328.3886
+   "double_low": 328.3886,
+   "remain_years": 2.32,
+   "conv_start_date": "2023-10-23"
   },
   {
    "code": "SHSE.111002",
    "name": "特纸转债",
+   "open": 115.87,
+   "high": 115.87,
+   "low": 114.432,
    "close": 114.78,
    "pre_close": 115.466,
    "change": -0.5941,
@@ -5329,11 +6492,16 @@
    "conv_price": 13.51,
    "conv_value": 83.8638,
    "premium": 36.8648,
-   "double_low": 151.6448
+   "double_low": 151.6448,
+   "remain_years": 0.96,
+   "conv_start_date": "2022-06-14"
   },
   {
    "code": "SZSE.123183",
    "name": "海顺转债",
+   "open": 124.456,
+   "high": 125.5,
+   "low": 123.35,
    "close": 123.527,
    "pre_close": 124.83,
    "change": -1.0438,
@@ -5346,11 +6514,16 @@
    "conv_price": 11.63,
    "conv_value": 95.8727,
    "premium": 28.8448,
-   "double_low": 152.3718
+   "double_low": 152.3718,
+   "remain_years": 2.25,
+   "conv_start_date": "2023-10-09"
   },
   {
    "code": "SHSE.118012",
    "name": "微芯转债",
+   "open": 121.95,
+   "high": 122.06,
+   "low": 119.986,
    "close": 120.446,
    "pre_close": 121.468,
    "change": -0.8414,
@@ -5363,11 +6536,16 @@
    "conv_price": 25.34,
    "conv_value": 68.9029,
    "premium": 74.8054,
-   "double_low": 195.2514
+   "double_low": 195.2514,
+   "remain_years": 1.54,
+   "conv_start_date": "2023-01-11"
   },
   {
    "code": "SHSE.118074",
    "name": "特宝转债",
+   "open": 126.74,
+   "high": 127.55,
+   "low": 125.6,
    "close": 126.233,
    "pre_close": 126.93,
    "change": -0.5491,
@@ -5380,11 +6558,16 @@
    "conv_price": 58.47,
    "conv_value": 69.7794,
    "premium": 80.903,
-   "double_low": 207.136
+   "double_low": 207.136,
+   "remain_years": 5.6,
+   "conv_start_date": "2027-02-03"
   },
   {
    "code": "SZSE.123119",
    "name": "康泰转2",
+   "open": 111.103,
+   "high": 111.276,
+   "low": 110.9,
    "close": 110.988,
    "pre_close": 111.182,
    "change": -0.1745,
@@ -5397,11 +6580,16 @@
    "conv_price": 15.66,
    "conv_value": 68.5185,
    "premium": 61.9825,
-   "double_low": 172.9705
+   "double_low": 172.9705,
+   "remain_years": 0.56,
+   "conv_start_date": "2022-01-21"
   },
   {
    "code": "SHSE.113679",
    "name": "芯能转债",
+   "open": 120.003,
+   "high": 122.163,
+   "low": 119.534,
    "close": 121.006,
    "pre_close": 120.364,
    "change": 0.5334,
@@ -5414,11 +6602,16 @@
    "conv_price": 12.55,
    "conv_value": 73.9442,
    "premium": 63.645,
-   "double_low": 184.651
+   "double_low": 184.651,
+   "remain_years": 2.84,
+   "conv_start_date": "2024-05-06"
   },
   {
    "code": "SHSE.113674",
    "name": "华设转债",
+   "open": 114.508,
+   "high": 115.062,
+   "low": 114.5,
    "close": 114.515,
    "pre_close": 114.738,
    "change": -0.1944,
@@ -5431,11 +6624,16 @@
    "conv_price": 6.91,
    "conv_value": 67.7279,
    "premium": 69.0809,
-   "double_low": 183.5959
+   "double_low": 183.5959,
+   "remain_years": 2.58,
+   "conv_start_date": "2024-01-29"
   },
   {
    "code": "SHSE.111009",
    "name": "盛泰转债",
+   "open": 107.527,
+   "high": 107.898,
+   "low": 107.327,
    "close": 107.497,
    "pre_close": 107.752,
    "change": -0.2367,
@@ -5448,11 +6646,16 @@
    "conv_price": 10.51,
    "conv_value": 47.764,
    "premium": 125.0585,
-   "double_low": 232.5555
+   "double_low": 232.5555,
+   "remain_years": 1.88,
+   "conv_start_date": "2023-05-11"
   },
   {
    "code": "SZSE.127064",
    "name": "杭氧转债",
+   "open": 126.948,
+   "high": 127.719,
+   "low": 126.608,
    "close": 126.9,
    "pre_close": 127.33,
    "change": -0.3377,
@@ -5465,11 +6668,16 @@
    "conv_price": 25.47,
    "conv_value": 100.9423,
    "premium": 25.7154,
-   "double_low": 152.6154
+   "double_low": 152.6154,
+   "remain_years": 1.41,
+   "conv_start_date": "2022-11-25"
   },
   {
    "code": "SHSE.113631",
    "name": "皖天转债",
+   "open": 123.75,
+   "high": 123.899,
+   "low": 122.602,
    "close": 122.774,
    "pre_close": 123.351,
    "change": -0.4678,
@@ -5482,11 +6690,16 @@
    "conv_price": 6.46,
    "conv_value": 120.1238,
    "premium": 2.2062,
-   "double_low": 124.9802
+   "double_low": 124.9802,
+   "remain_years": 0.88,
+   "conv_start_date": "2022-05-12"
   },
   {
    "code": "SHSE.113710",
    "name": "四方转债",
+   "open": 123.3,
+   "high": 123.75,
+   "low": 122.757,
    "close": 122.885,
    "pre_close": 123.308,
    "change": -0.343,
@@ -5499,11 +6712,16 @@
    "conv_price": 14.87,
    "conv_value": 69.3342,
    "premium": 77.2357,
-   "double_low": 200.1207
+   "double_low": 200.1207,
+   "remain_years": 5.7,
+   "conv_start_date": "2027-03-09"
   },
   {
    "code": "SZSE.127072",
    "name": "博实转债",
+   "open": 120.052,
+   "high": 121.9,
+   "low": 120.052,
    "close": 120.999,
    "pre_close": 120.413,
    "change": 0.4867,
@@ -5516,11 +6734,16 @@
    "conv_price": 14.81,
    "conv_value": 70.2228,
    "premium": 72.3072,
-   "double_low": 193.3062
+   "double_low": 193.3062,
+   "remain_years": 1.75,
+   "conv_start_date": "2023-03-28"
   },
   {
    "code": "SZSE.123259",
    "name": "锦浪转02",
+   "open": 131.313,
+   "high": 131.888,
+   "low": 130.023,
    "close": 130.07,
    "pre_close": 131.708,
    "change": -1.2437,
@@ -5533,11 +6756,16 @@
    "conv_price": 55.47,
    "conv_value": 72.075,
    "premium": 80.4648,
-   "double_low": 210.5348
+   "double_low": 210.5348,
+   "remain_years": 4.82,
+   "conv_start_date": "2026-04-23"
   },
   {
    "code": "SZSE.123138",
    "name": "丝路转债",
+   "open": 124.287,
+   "high": 125.363,
+   "low": 123.05,
    "close": 123.666,
    "pre_close": 124.4,
    "change": -0.59,
@@ -5550,11 +6778,16 @@
    "conv_price": 26.53,
    "conv_value": 69.8455,
    "premium": 77.0566,
-   "double_low": 200.7226
+   "double_low": 200.7226,
+   "remain_years": 1.19,
+   "conv_start_date": "2022-09-08"
   },
   {
    "code": "SZSE.123222",
    "name": "博俊转债",
+   "open": 130.208,
+   "high": 131.89,
+   "low": 129.929,
    "close": 130.218,
    "pre_close": 130.361,
    "change": -0.1097,
@@ -5567,11 +6800,16 @@
    "conv_price": 16.46,
    "conv_value": 93.1349,
    "premium": 39.8166,
-   "double_low": 170.0346
+   "double_low": 170.0346,
+   "remain_years": 2.71,
+   "conv_start_date": "2024-03-14"
   },
   {
    "code": "SZSE.123229",
    "name": "艾录转债",
+   "open": 128.498,
+   "high": 129.0,
+   "low": 126.9,
    "close": 127.05,
    "pre_close": 128.9,
    "change": -1.4352,
@@ -5584,11 +6822,16 @@
    "conv_price": 9.95,
    "conv_value": 80.5025,
    "premium": 57.8212,
-   "double_low": 184.8712
+   "double_low": 184.8712,
+   "remain_years": 2.84,
+   "conv_start_date": "2024-04-29"
   },
   {
    "code": "SHSE.113692",
    "name": "保隆转债",
+   "open": 118.659,
+   "high": 119.897,
+   "low": 118.5,
    "close": 118.796,
    "pre_close": 119.016,
    "change": -0.1848,
@@ -5601,11 +6844,16 @@
    "conv_price": 38.78,
    "conv_value": 66.0134,
    "premium": 79.9574,
-   "double_low": 198.7534
+   "double_low": 198.7534,
+   "remain_years": 3.86,
+   "conv_start_date": "2025-05-06"
   },
   {
    "code": "SZSE.123154",
    "name": "火星转债",
+   "open": 121.342,
+   "high": 121.8,
+   "low": 119.6,
    "close": 119.915,
    "pre_close": 121.6,
    "change": -1.3857,
@@ -5618,11 +6866,16 @@
    "conv_price": 9.35,
    "conv_value": 87.7005,
    "premium": 36.7323,
-   "double_low": 156.6473
+   "double_low": 156.6473,
+   "remain_years": 1.62,
+   "conv_start_date": "2023-02-13"
   },
   {
    "code": "SHSE.113634",
    "name": "珀莱转债",
+   "open": 115.4,
+   "high": 115.58,
+   "low": 114.906,
    "close": 114.995,
    "pre_close": 115.251,
    "change": -0.2221,
@@ -5635,11 +6888,16 @@
    "conv_price": 93.1,
    "conv_value": 52.5779,
    "premium": 118.7137,
-   "double_low": 233.7087
+   "double_low": 233.7087,
+   "remain_years": 0.96,
+   "conv_start_date": "2022-06-14"
   },
   {
    "code": "SZSE.123142",
    "name": "申昊转债",
+   "open": 116.0,
+   "high": 116.93,
+   "low": 114.63,
    "close": 114.915,
    "pre_close": 116.0,
    "change": -0.9353,
@@ -5652,11 +6910,16 @@
    "conv_price": 33.71,
    "conv_value": 85.5829,
    "premium": 34.2733,
-   "double_low": 149.1883
+   "double_low": 149.1883,
+   "remain_years": 1.24,
+   "conv_start_date": "2022-09-26"
   },
   {
    "code": "SHSE.111021",
    "name": "奥锐转债",
+   "open": 121.046,
+   "high": 121.72,
+   "low": 120.836,
    "close": 120.943,
    "pre_close": 121.41,
    "change": -0.3846,
@@ -5669,11 +6932,16 @@
    "conv_price": 24.6,
    "conv_value": 67.5203,
    "premium": 79.1209,
-   "double_low": 200.0639
+   "double_low": 200.0639,
+   "remain_years": 3.59,
+   "conv_start_date": "2025-02-05"
   },
   {
    "code": "SZSE.127082",
    "name": "亚科转债",
+   "open": 117.303,
+   "high": 117.481,
+   "low": 116.211,
    "close": 116.728,
    "pre_close": 117.303,
    "change": -0.4902,
@@ -5686,11 +6954,16 @@
    "conv_price": 5.18,
    "conv_value": 86.6795,
    "premium": 34.6662,
-   "double_low": 151.3942
+   "double_low": 151.3942,
+   "remain_years": 2.21,
+   "conv_start_date": "2023-09-15"
   },
   {
    "code": "SZSE.127034",
    "name": "绿茵转债",
+   "open": 112.998,
+   "high": 113.101,
+   "low": 112.511,
    "close": 112.52,
    "pre_close": 112.919,
    "change": -0.3534,
@@ -5703,11 +6976,16 @@
    "conv_price": 8.0,
    "conv_value": 98.625,
    "premium": 14.0887,
-   "double_low": 126.6087
+   "double_low": 126.6087,
+   "remain_years": 0.35,
+   "conv_start_date": "2021-11-11"
   },
   {
    "code": "SZSE.127078",
    "name": "优彩转债",
+   "open": 129.411,
+   "high": 130.462,
+   "low": 129.037,
    "close": 129.242,
    "pre_close": 129.8,
    "change": -0.4299,
@@ -5720,11 +6998,16 @@
    "conv_price": 6.11,
    "conv_value": 107.6923,
    "premium": 20.0104,
-   "double_low": 149.2524
+   "double_low": 149.2524,
+   "remain_years": 1.98,
+   "conv_start_date": "2023-06-20"
   },
   {
    "code": "SZSE.127102",
    "name": "浙建转债",
+   "open": 110.399,
+   "high": 110.9,
+   "low": 110.105,
    "close": 110.373,
    "pre_close": 110.399,
    "change": -0.0236,
@@ -5737,11 +7020,16 @@
    "conv_price": 10.17,
    "conv_value": 63.5202,
    "premium": 73.7606,
-   "double_low": 184.1336
+   "double_low": 184.1336,
+   "remain_years": 3.01,
+   "conv_start_date": "2024-07-01"
   },
   {
    "code": "SZSE.127068",
    "name": "顺博转债",
+   "open": 100.339,
+   "high": 100.499,
+   "low": 99.659,
    "close": 99.888,
    "pre_close": 100.323,
    "change": -0.4336,
@@ -5754,11 +7042,16 @@
    "conv_price": 10.0,
    "conv_value": 54.5,
    "premium": 83.2807,
-   "double_low": 183.1687
+   "double_low": 183.1687,
+   "remain_years": 1.64,
+   "conv_start_date": "2023-02-20"
   },
   {
    "code": "SZSE.123187",
    "name": "超达转债",
+   "open": 139.501,
+   "high": 140.78,
+   "low": 137.595,
    "close": 138.8,
    "pre_close": 139.715,
    "change": -0.6549,
@@ -5771,11 +7064,16 @@
    "conv_price": 21.73,
    "conv_value": 112.9775,
    "premium": 22.8564,
-   "double_low": 161.6564
+   "double_low": 161.6564,
+   "remain_years": 2.28,
+   "conv_start_date": "2023-10-11"
   },
   {
    "code": "SZSE.127059",
    "name": "永东转2",
+   "open": 114.994,
+   "high": 115.166,
+   "low": 114.368,
    "close": 114.684,
    "pre_close": 114.9,
    "change": -0.188,
@@ -5788,11 +7086,16 @@
    "conv_price": 8.11,
    "conv_value": 74.7226,
    "premium": 53.4797,
-   "double_low": 168.1637
+   "double_low": 168.1637,
+   "remain_years": 1.3,
+   "conv_start_date": "2022-10-14"
   },
   {
    "code": "SHSE.110102",
    "name": "江农转债",
+   "open": 122.93,
+   "high": 123.57,
+   "low": 122.4,
    "close": 122.648,
    "pre_close": 123.3,
    "change": -0.5288,
@@ -5805,11 +7108,16 @@
    "conv_price": 20.44,
    "conv_value": 72.9452,
    "premium": 68.1372,
-   "double_low": 190.7852
+   "double_low": 190.7852,
+   "remain_years": 5.56,
+   "conv_start_date": "2027-01-20"
   },
   {
    "code": "SZSE.123262",
    "name": "神宇转债",
+   "open": 119.303,
+   "high": 119.711,
+   "low": 117.88,
    "close": 118.0,
    "pre_close": 119.662,
    "change": -1.3889,
@@ -5822,11 +7130,16 @@
    "conv_price": 38.62,
    "conv_value": 52.0456,
    "premium": 126.7244,
-   "double_low": 244.7244
+   "double_low": 244.7244,
+   "remain_years": 4.97,
+   "conv_start_date": "2026-06-17"
   },
   {
    "code": "SZSE.123271",
    "name": "通合转债",
+   "open": 127.503,
+   "high": 128.168,
+   "low": 125.5,
    "close": 125.72,
    "pre_close": 127.887,
    "change": -1.6945,
@@ -5839,11 +7152,16 @@
    "conv_price": 33.18,
    "conv_value": 57.3538,
    "premium": 119.2007,
-   "double_low": 244.9207
+   "double_low": 244.9207,
+   "remain_years": 5.45,
+   "conv_start_date": "2026-12-08"
   },
   {
    "code": "SHSE.111015",
    "name": "东亚转债",
+   "open": 113.012,
+   "high": 113.18,
+   "low": 111.328,
    "close": 111.563,
    "pre_close": 112.774,
    "change": -1.0738,
@@ -5856,11 +7174,16 @@
    "conv_price": 20.28,
    "conv_value": 76.7751,
    "premium": 45.3113,
-   "double_low": 156.8743
+   "double_low": 156.8743,
+   "remain_years": 2.54,
+   "conv_start_date": "2024-01-12"
   },
   {
    "code": "SHSE.113625",
    "name": "江山转债",
+   "open": 112.307,
+   "high": 112.625,
+   "low": 111.902,
    "close": 112.6,
    "pre_close": 112.265,
    "change": 0.2984,
@@ -5873,11 +7196,16 @@
    "conv_price": 19.84,
    "conv_value": 42.2379,
    "premium": 166.5852,
-   "double_low": 279.1852
+   "double_low": 279.1852,
+   "remain_years": 0.47,
+   "conv_start_date": "2021-12-20"
   },
   {
    "code": "SZSE.127105",
    "name": "龙星转债",
+   "open": 114.791,
+   "high": 115.57,
+   "low": 114.535,
    "close": 114.988,
    "pre_close": 115.136,
    "change": -0.1285,
@@ -5890,11 +7218,16 @@
    "conv_price": 5.8,
    "conv_value": 71.2069,
    "premium": 61.4844,
-   "double_low": 176.4724
+   "double_low": 176.4724,
+   "remain_years": 3.11,
+   "conv_start_date": "2024-08-07"
   },
   {
    "code": "SHSE.118010",
    "name": "洁特转债",
+   "open": 115.99,
+   "high": 116.602,
+   "low": 115.075,
    "close": 116.286,
    "pre_close": 116.195,
    "change": 0.0783,
@@ -5907,11 +7240,16 @@
    "conv_price": 47.88,
    "conv_value": 44.0685,
    "premium": 163.8755,
-   "double_low": 280.1615
+   "double_low": 280.1615,
+   "remain_years": 1.52,
+   "conv_start_date": "2023-01-04"
   },
   {
    "code": "SHSE.113648",
    "name": "巨星转债",
+   "open": 105.838,
+   "high": 106.999,
+   "low": 104.802,
    "close": 105.342,
    "pre_close": 105.874,
    "change": -0.5025,
@@ -5924,11 +7262,16 @@
    "conv_price": 24.84,
    "conv_value": 66.8277,
    "premium": 57.6322,
-   "double_low": 162.9742
+   "double_low": 162.9742,
+   "remain_years": 1.34,
+   "conv_start_date": "2022-10-31"
   },
   {
    "code": "SZSE.123266",
    "name": "博士转债",
+   "open": 128.501,
+   "high": 129.5,
+   "low": 128.027,
    "close": 128.256,
    "pre_close": 128.888,
    "change": -0.4903,
@@ -5941,11 +7284,16 @@
    "conv_price": 21.3,
    "conv_value": 73.7089,
    "premium": 74.0034,
-   "double_low": 202.2594
+   "double_low": 202.2594,
+   "remain_years": 5.24,
+   "conv_start_date": "2026-09-24"
   },
   {
    "code": "SHSE.113711",
    "name": "常青转债",
+   "open": 126.518,
+   "high": 127.234,
+   "low": 125.018,
    "close": 125.543,
    "pre_close": 126.975,
    "change": -1.1278,
@@ -5958,11 +7306,16 @@
    "conv_price": 24.01,
    "conv_value": 66.9721,
    "premium": 87.4557,
-   "double_low": 212.9987
+   "double_low": 212.9987,
+   "remain_years": 5.77,
+   "conv_start_date": "2027-04-09"
   },
   {
    "code": "SHSE.118032",
    "name": "建龙转债",
+   "open": 116.899,
+   "high": 118.0,
+   "low": 116.301,
    "close": 116.629,
    "pre_close": 116.72,
    "change": -0.078,
@@ -5975,11 +7328,16 @@
    "conv_price": 71.41,
    "conv_value": 37.3477,
    "premium": 212.2788,
-   "double_low": 328.9078
+   "double_low": 328.9078,
+   "remain_years": 2.21,
+   "conv_start_date": "2023-09-14"
   },
   {
    "code": "SHSE.118020",
    "name": "芳源转债",
+   "open": 91.856,
+   "high": 92.101,
+   "low": 90.913,
    "close": 91.626,
    "pre_close": 91.422,
    "change": 0.2231,
@@ -5992,11 +7350,16 @@
    "conv_price": 5.6,
    "conv_value": 71.6071,
    "premium": 27.9565,
-   "double_low": 119.5825
+   "double_low": 119.5825,
+   "remain_years": 1.75,
+   "conv_start_date": "2023-03-29"
   },
   {
    "code": "SZSE.123272",
    "name": "中汽转债",
+   "open": 132.98,
+   "high": 133.594,
+   "low": 132.0,
    "close": 132.3,
    "pre_close": 132.75,
    "change": -0.339,
@@ -6009,11 +7372,16 @@
    "conv_price": 5.94,
    "conv_value": 93.4343,
    "premium": 41.5968,
-   "double_low": 173.8968
+   "double_low": 173.8968,
+   "remain_years": 5.47,
+   "conv_start_date": "2026-12-17"
   },
   {
    "code": "SZSE.127054",
    "name": "双箭转债",
+   "open": 113.73,
+   "high": 114.167,
+   "low": 113.113,
    "close": 113.671,
    "pre_close": 113.612,
    "change": 0.0519,
@@ -6026,11 +7394,16 @@
    "conv_price": 6.96,
    "conv_value": 73.7069,
    "premium": 54.2203,
-   "double_low": 167.8913
+   "double_low": 167.8913,
+   "remain_years": 1.14,
+   "conv_start_date": "2022-08-17"
   },
   {
    "code": "SZSE.127060",
    "name": "湘佳转债",
+   "open": 116.904,
+   "high": 117.918,
+   "low": 116.0,
    "close": 116.6,
    "pre_close": 117.255,
    "change": -0.5586,
@@ -6043,11 +7416,16 @@
    "conv_price": 13.8,
    "conv_value": 95.5072,
    "premium": 22.085,
-   "double_low": 138.685
+   "double_low": 138.685,
+   "remain_years": 1.33,
+   "conv_start_date": "2022-10-25"
   },
   {
    "code": "SZSE.123280",
    "name": "三鑫转债",
+   "open": 135.603,
+   "high": 136.404,
+   "low": 134.8,
    "close": 134.8,
    "pre_close": 135.8,
    "change": -0.7364,
@@ -6060,11 +7438,16 @@
    "conv_price": 9.62,
    "conv_value": 102.079,
    "premium": 32.0546,
-   "double_low": 166.8546
+   "double_low": 166.8546,
+   "remain_years": 5.62,
+   "conv_start_date": "2027-02-10"
   },
   {
    "code": "SZSE.127104",
    "name": "姚记转债",
+   "open": 125.5,
+   "high": 126.4,
+   "low": 125.0,
    "close": 125.613,
    "pre_close": 125.706,
    "change": -0.074,
@@ -6077,11 +7460,16 @@
    "conv_price": 19.38,
    "conv_value": 82.2497,
    "premium": 52.7215,
-   "double_low": 178.3345
+   "double_low": 178.3345,
+   "remain_years": 3.09,
+   "conv_start_date": "2024-07-31"
   },
   {
    "code": "SHSE.113649",
    "name": "丰山转债",
+   "open": 118.0,
+   "high": 118.678,
+   "low": 117.404,
    "close": 117.475,
    "pre_close": 117.872,
    "change": -0.3368,
@@ -6094,11 +7482,16 @@
    "conv_price": 13.5,
    "conv_value": 73.7037,
    "premium": 59.3882,
-   "double_low": 176.8632
+   "double_low": 176.8632,
+   "remain_years": 1.51,
+   "conv_start_date": "2023-01-03"
   },
   {
    "code": "SZSE.123179",
    "name": "立高转债",
+   "open": 114.6,
+   "high": 114.89,
+   "low": 114.302,
    "close": 114.6,
    "pre_close": 114.512,
    "change": 0.0768,
@@ -6111,11 +7504,16 @@
    "conv_price": 94.64,
    "conv_value": 27.5254,
    "premium": 316.3433,
-   "double_low": 430.9433
+   "double_low": 430.9433,
+   "remain_years": 2.21,
+   "conv_start_date": "2023-09-13"
   },
   {
    "code": "SZSE.123151",
    "name": "康医转债",
+   "open": 117.65,
+   "high": 118.08,
+   "low": 117.104,
    "close": 117.236,
    "pre_close": 117.886,
    "change": -0.5514,
@@ -6128,11 +7526,16 @@
    "conv_price": 9.41,
    "conv_value": 88.3103,
    "premium": 32.7546,
-   "double_low": 149.9906
+   "double_low": 149.9906,
+   "remain_years": 1.52,
+   "conv_start_date": "2023-01-09"
   },
   {
    "code": "SZSE.123165",
    "name": "回天转债",
+   "open": 121.0,
+   "high": 121.744,
+   "low": 120.436,
    "close": 120.8,
    "pre_close": 121.306,
    "change": -0.4171,
@@ -6145,11 +7548,16 @@
    "conv_price": 11.8,
    "conv_value": 83.4746,
    "premium": 44.7147,
-   "double_low": 165.5147
+   "double_low": 165.5147,
+   "remain_years": 1.85,
+   "conv_start_date": "2023-05-04"
   },
   {
    "code": "SZSE.123189",
    "name": "晓鸣转债",
+   "open": 122.819,
+   "high": 123.678,
+   "low": 122.035,
    "close": 122.66,
    "pre_close": 123.189,
    "change": -0.4294,
@@ -6162,11 +7570,16 @@
    "conv_price": 15.18,
    "conv_value": 95.3887,
    "premium": 28.5897,
-   "double_low": 151.2497
+   "double_low": 151.2497,
+   "remain_years": 2.29,
+   "conv_start_date": "2023-10-12"
   },
   {
    "code": "SZSE.127120",
    "name": "千红转债",
+   "open": 135.612,
+   "high": 136.3,
+   "low": 134.618,
    "close": 135.002,
    "pre_close": 136.02,
    "change": -0.7484,
@@ -6179,11 +7592,16 @@
    "conv_price": 6.42,
    "conv_value": 98.5981,
    "premium": 36.9215,
-   "double_low": 171.9235
+   "double_low": 171.9235,
+   "remain_years": 5.85,
+   "conv_start_date": "2027-05-06"
   },
   {
    "code": "SHSE.113633",
    "name": "科沃转债",
+   "open": 108.63,
+   "high": 108.752,
+   "low": 108.413,
    "close": 108.633,
    "pre_close": 108.619,
    "change": 0.0129,
@@ -6196,11 +7614,16 @@
    "conv_price": 172.39,
    "conv_value": 33.7665,
    "premium": 221.7187,
-   "double_low": 330.3517
+   "double_low": 330.3517,
+   "remain_years": 0.94,
+   "conv_start_date": "2022-06-06"
   },
   {
    "code": "SHSE.111014",
    "name": "李子转债",
+   "open": 112.01,
+   "high": 112.402,
+   "low": 111.901,
    "close": 112.11,
    "pre_close": 112.051,
    "change": 0.0527,
@@ -6213,11 +7636,16 @@
    "conv_price": 18.08,
    "conv_value": 46.073,
    "premium": 143.3312,
-   "double_low": 255.4412
+   "double_low": 255.4412,
+   "remain_years": 2.49,
+   "conv_start_date": "2023-12-28"
   },
   {
    "code": "SHSE.111017",
    "name": "蓝天转债",
+   "open": 113.811,
+   "high": 114.273,
+   "low": 113.1,
    "close": 113.443,
    "pre_close": 113.688,
    "change": -0.2155,
@@ -6230,11 +7658,16 @@
    "conv_price": 6.72,
    "conv_value": 87.5,
    "premium": 29.6491,
-   "double_low": 143.0921
+   "double_low": 143.0921,
+   "remain_years": 2.65,
+   "conv_start_date": "2024-02-21"
   },
   {
    "code": "SZSE.127099",
    "name": "盛航转债",
+   "open": 116.995,
+   "high": 117.364,
+   "low": 116.493,
    "close": 116.7,
    "pre_close": 117.0,
    "change": -0.2564,
@@ -6247,11 +7680,16 @@
    "conv_price": 15.33,
    "conv_value": 75.6686,
    "premium": 54.2251,
-   "double_low": 170.9251
+   "double_low": 170.9251,
+   "remain_years": 2.96,
+   "conv_start_date": "2024-06-12"
   },
   {
    "code": "SZSE.123278",
    "name": "合金转债",
+   "open": 129.809,
+   "high": 130.19,
+   "low": 129.012,
    "close": 129.3,
    "pre_close": 130.2,
    "change": -0.6912,
@@ -6264,11 +7702,16 @@
    "conv_price": 13.98,
    "conv_value": 84.5494,
    "premium": 52.9284,
-   "double_low": 182.2284
+   "double_low": 182.2284,
+   "remain_years": 5.6,
+   "conv_start_date": "2027-02-05"
   },
   {
    "code": "SHSE.111003",
    "name": "聚合转债",
+   "open": 124.1,
+   "high": 125.205,
+   "low": 123.6,
    "close": 124.142,
    "pre_close": 124.808,
    "change": -0.5336,
@@ -6281,11 +7724,16 @@
    "conv_price": 8.85,
    "conv_value": 82.8249,
    "premium": 49.885,
-   "double_low": 174.027
+   "double_low": 174.027,
+   "remain_years": 1.21,
+   "conv_start_date": "2022-09-13"
   },
   {
    "code": "SHSE.113693",
    "name": "志邦转债",
+   "open": 109.631,
+   "high": 110.116,
+   "low": 109.42,
    "close": 109.978,
    "pre_close": 109.961,
    "change": 0.0155,
@@ -6298,11 +7746,16 @@
    "conv_price": 11.13,
    "conv_value": 44.7439,
    "premium": 145.7942,
-   "double_low": 255.7722
+   "double_low": 255.7722,
+   "remain_years": 4.24,
+   "conv_start_date": "2025-09-24"
   },
   {
    "code": "SHSE.113688",
    "name": "国检转债",
+   "open": 117.592,
+   "high": 117.871,
+   "low": 116.53,
    "close": 116.725,
    "pre_close": 117.946,
    "change": -1.0352,
@@ -6315,11 +7768,16 @@
    "conv_price": 6.45,
    "conv_value": 67.4419,
    "premium": 73.075,
-   "double_low": 189.8
+   "double_low": 189.8,
+   "remain_years": 3.82,
+   "conv_start_date": "2025-04-23"
   },
   {
    "code": "SZSE.123289",
    "name": "中科转债",
+   "open": 132.633,
+   "high": 133.098,
+   "low": 131.91,
    "close": 131.977,
    "pre_close": 132.754,
    "change": -0.5853,
@@ -6332,11 +7790,16 @@
    "conv_price": 5.63,
    "conv_value": 100.8881,
    "premium": 30.8152,
-   "double_low": 162.7922
+   "double_low": 162.7922,
+   "remain_years": 5.82,
+   "conv_start_date": "2027-04-22"
   },
   {
    "code": "SHSE.118068",
    "name": "迪威转债",
+   "open": 114.952,
+   "high": 116.02,
+   "low": 114.204,
    "close": 115.028,
    "pre_close": 115.298,
    "change": -0.2342,
@@ -6349,11 +7812,16 @@
    "conv_price": 32.49,
    "conv_value": 41.9821,
    "premium": 173.9926,
-   "double_low": 289.0206
+   "double_low": 289.0206,
+   "remain_years": 5.45,
+   "conv_start_date": "2026-12-10"
   },
   {
    "code": "SHSE.113638",
    "name": "台21转债",
+   "open": 112.81,
+   "high": 112.996,
+   "low": 112.364,
    "close": 112.555,
    "pre_close": 112.652,
    "change": -0.0861,
@@ -6366,11 +7834,16 @@
    "conv_price": 16.01,
    "conv_value": 47.5328,
    "premium": 136.7944,
-   "double_low": 249.3494
+   "double_low": 249.3494,
+   "remain_years": 1.02,
+   "conv_start_date": "2022-07-05"
   },
   {
    "code": "SZSE.123113",
    "name": "仙乐转债",
+   "open": 111.577,
+   "high": 111.634,
+   "low": 111.45,
    "close": 111.52,
    "pre_close": 111.523,
    "change": -0.0027,
@@ -6383,11 +7856,16 @@
    "conv_price": 31.7,
    "conv_value": 49.5268,
    "premium": 125.171,
-   "double_low": 236.691
+   "double_low": 236.691,
+   "remain_years": 0.32,
+   "conv_start_date": "2021-10-25"
   },
   {
    "code": "SHSE.113646",
    "name": "永吉转债",
+   "open": 142.599,
+   "high": 142.599,
+   "low": 140.2,
    "close": 140.753,
    "pre_close": 142.465,
    "change": -1.2017,
@@ -6400,11 +7878,16 @@
    "conv_price": 8.05,
    "conv_value": 80.9938,
    "premium": 73.7825,
-   "double_low": 214.5355
+   "double_low": 214.5355,
+   "remain_years": 1.31,
+   "conv_start_date": "2022-10-20"
   },
   {
    "code": "SHSE.113656",
    "name": "嘉诚转债",
+   "open": 112.921,
+   "high": 113.031,
+   "low": 112.5,
    "close": 112.7,
    "pre_close": 112.805,
    "change": -0.0931,
@@ -6417,11 +7900,16 @@
    "conv_price": 10.33,
    "conv_value": 48.1123,
    "premium": 134.2437,
-   "double_low": 246.9437
+   "double_low": 246.9437,
+   "remain_years": 1.69,
+   "conv_start_date": "2023-03-07"
   },
   {
    "code": "SZSE.127062",
    "name": "垒知转债",
+   "open": 115.47,
+   "high": 115.47,
+   "low": 114.4,
    "close": 114.798,
    "pre_close": 115.209,
    "change": -0.3567,
@@ -6434,11 +7922,16 @@
    "conv_price": 7.56,
    "conv_value": 48.0159,
    "premium": 139.0834,
-   "double_low": 253.8814
+   "double_low": 253.8814,
+   "remain_years": 1.33,
+   "conv_start_date": "2022-10-27"
   },
   {
    "code": "SZSE.123288",
    "name": "隆新转债",
+   "open": 120.695,
+   "high": 121.252,
+   "low": 119.41,
    "close": 119.9,
    "pre_close": 120.876,
    "change": -0.8074,
@@ -6451,11 +7944,16 @@
    "conv_price": 9.09,
    "conv_value": 67.3267,
    "premium": 78.0868,
-   "double_low": 197.9868
+   "double_low": 197.9868,
+   "remain_years": 5.77,
+   "conv_start_date": "2027-04-12"
   },
   {
    "code": "SHSE.113700",
    "name": "海天转债",
+   "open": 111.19,
+   "high": 111.888,
+   "low": 110.471,
    "close": 110.754,
    "pre_close": 111.191,
    "change": -0.393,
@@ -6468,11 +7966,16 @@
    "conv_price": 12.41,
    "conv_value": 53.9887,
    "premium": 105.1429,
-   "double_low": 215.8969
+   "double_low": 215.8969,
+   "remain_years": 5.12,
+   "conv_start_date": "2026-08-11"
   },
   {
    "code": "SZSE.123281",
    "name": "中仑转债",
+   "open": 125.962,
+   "high": 126.854,
+   "low": 124.4,
    "close": 124.4,
    "pre_close": 126.341,
    "change": -1.5363,
@@ -6485,11 +7988,16 @@
    "conv_price": 20.28,
    "conv_value": 69.6746,
    "premium": 78.5444,
-   "double_low": 202.9444
+   "double_low": 202.9444,
+   "remain_years": 5.62,
+   "conv_start_date": "2027-02-15"
   },
   {
    "code": "SZSE.123144",
    "name": "裕兴转债",
+   "open": 108.526,
+   "high": 108.96,
+   "low": 108.101,
    "close": 108.256,
    "pre_close": 108.853,
    "change": -0.5484,
@@ -6502,11 +8010,16 @@
    "conv_price": 7.0,
    "conv_value": 66.7143,
    "premium": 62.2681,
-   "double_low": 170.5241
+   "double_low": 170.5241,
+   "remain_years": 1.3,
+   "conv_start_date": "2022-10-17"
   },
   {
    "code": "SZSE.123253",
    "name": "永贵转债",
+   "open": 122.429,
+   "high": 123.499,
+   "low": 121.106,
    "close": 121.35,
    "pre_close": 122.797,
    "change": -1.1784,
@@ -6519,11 +8032,16 @@
    "conv_price": 18.19,
    "conv_value": 65.5305,
    "premium": 85.1809,
-   "double_low": 206.5309
+   "double_low": 206.5309,
+   "remain_years": 4.22,
+   "conv_start_date": "2025-09-19"
   },
   {
    "code": "SHSE.118039",
    "name": "煜邦转债",
+   "open": 113.485,
+   "high": 114.337,
+   "low": 113.181,
    "close": 113.851,
    "pre_close": 113.826,
    "change": 0.022,
@@ -6536,11 +8054,16 @@
    "conv_price": 7.3,
    "conv_value": 66.7123,
    "premium": 70.6596,
-   "double_low": 184.5106
+   "double_low": 184.5106,
+   "remain_years": 2.58,
+   "conv_start_date": "2024-01-26"
   },
   {
    "code": "SHSE.113694",
    "name": "清源转债",
+   "open": 116.531,
+   "high": 116.8,
+   "low": 115.659,
    "close": 115.939,
    "pre_close": 116.436,
    "change": -0.4268,
@@ -6553,11 +8076,16 @@
    "conv_price": 12.85,
    "conv_value": 73.7743,
    "premium": 57.1536,
-   "double_low": 173.0926
+   "double_low": 173.0926,
+   "remain_years": 4.29,
+   "conv_start_date": "2025-10-14"
   },
   {
    "code": "SZSE.123220",
    "name": "易瑞转债",
+   "open": 118.5,
+   "high": 119.13,
+   "low": 117.903,
    "close": 118.09,
    "pre_close": 118.895,
    "change": -0.6771,
@@ -6570,11 +8098,16 @@
    "conv_price": 7.58,
    "conv_value": 70.8443,
    "premium": 66.6894,
-   "double_low": 184.7794
+   "double_low": 184.7794,
+   "remain_years": 2.66,
+   "conv_start_date": "2024-02-26"
   },
   {
    "code": "SHSE.111022",
    "name": "锡振转债",
+   "open": 130.258,
+   "high": 131.4,
+   "low": 129.112,
    "close": 129.22,
    "pre_close": 130.65,
    "change": -1.0945,
@@ -6587,11 +8120,16 @@
    "conv_price": 22.19,
    "conv_value": 81.4781,
    "premium": 58.5947,
-   "double_low": 187.8147
+   "double_low": 187.8147,
+   "remain_years": 4.49,
+   "conv_start_date": "2025-12-24"
   },
   {
    "code": "SZSE.123180",
    "name": "浙矿转债",
+   "open": 117.119,
+   "high": 117.203,
+   "low": 116.314,
    "close": 116.595,
    "pre_close": 117.119,
    "change": -0.4474,
@@ -6604,11 +8142,16 @@
    "conv_price": 47.59,
    "conv_value": 36.1,
    "premium": 222.9777,
-   "double_low": 339.5727
+   "double_low": 339.5727,
+   "remain_years": 2.21,
+   "conv_start_date": "2023-09-15"
   },
   {
    "code": "SZSE.123223",
    "name": "九典转02",
+   "open": 126.0,
+   "high": 126.915,
+   "low": 125.609,
    "close": 125.9,
    "pre_close": 126.2,
    "change": -0.2377,
@@ -6621,11 +8164,16 @@
    "conv_price": 14.55,
    "conv_value": 74.0893,
    "premium": 69.93,
-   "double_low": 195.83
+   "double_low": 195.83,
+   "remain_years": 2.73,
+   "conv_start_date": "2024-03-21"
   },
   {
    "code": "SZSE.123199",
    "name": "山河转债",
+   "open": 122.1,
+   "high": 122.599,
+   "low": 121.518,
    "close": 121.876,
    "pre_close": 122.18,
    "change": -0.2488,
@@ -6638,11 +8186,16 @@
    "conv_price": 13.0,
    "conv_value": 90.3077,
    "premium": 34.9564,
-   "double_low": 156.8324
+   "double_low": 156.8324,
+   "remain_years": 2.47,
+   "conv_start_date": "2023-12-18"
   },
   {
    "code": "SHSE.113665",
    "name": "汇通转债",
+   "open": 114.0,
+   "high": 114.114,
+   "low": 113.006,
    "close": 113.317,
    "pre_close": 113.951,
    "change": -0.5564,
@@ -6655,11 +8208,16 @@
    "conv_price": 6.31,
    "conv_value": 70.9984,
    "premium": 59.605,
-   "double_low": 172.922
+   "double_low": 172.922,
+   "remain_years": 1.98,
+   "conv_start_date": "2023-06-21"
   },
   {
    "code": "SZSE.127047",
    "name": "帝欧转债",
+   "open": 115.799,
+   "high": 116.151,
+   "low": 115.3,
    "close": 115.33,
    "pre_close": 115.597,
    "change": -0.231,
@@ -6672,11 +8230,16 @@
    "conv_price": 5.1,
    "conv_value": 96.8627,
    "premium": 19.0654,
-   "double_low": 134.3954
+   "double_low": 134.3954,
+   "remain_years": 0.84,
+   "conv_start_date": "2022-04-29"
   },
   {
    "code": "SZSE.123173",
    "name": "恒锋转债",
+   "open": 126.1,
+   "high": 126.4,
+   "low": 124.666,
    "close": 125.6,
    "pre_close": 126.372,
    "change": -0.6109,
@@ -6689,11 +8252,16 @@
    "conv_price": 10.0,
    "conv_value": 84.6,
    "premium": 48.4634,
-   "double_low": 174.0634
+   "double_low": 174.0634,
+   "remain_years": 2.02,
+   "conv_start_date": "2023-07-06"
   },
   {
    "code": "SHSE.113660",
    "name": "寿22转债",
+   "open": 111.75,
+   "high": 111.824,
+   "low": 111.199,
    "close": 111.305,
    "pre_close": 111.695,
    "change": -0.3492,
@@ -6706,11 +8274,16 @@
    "conv_price": 36.84,
    "conv_value": 33.8762,
    "premium": 228.5638,
-   "double_low": 339.8688
+   "double_low": 339.8688,
+   "remain_years": 1.91,
+   "conv_start_date": "2023-05-23"
   },
   {
    "code": "SZSE.123192",
    "name": "科思转债",
+   "open": 117.499,
+   "high": 117.632,
+   "low": 116.929,
    "close": 117.02,
    "pre_close": 117.207,
    "change": -0.1595,
@@ -6723,11 +8296,16 @@
    "conv_price": 17.32,
    "conv_value": 62.4134,
    "premium": 87.4918,
-   "double_low": 204.5118
+   "double_low": 204.5118,
+   "remain_years": 2.31,
+   "conv_start_date": "2023-10-19"
   },
   {
    "code": "SHSE.113680",
    "name": "丽岛转债",
+   "open": 121.1,
+   "high": 121.967,
+   "low": 121.061,
    "close": 121.244,
    "pre_close": 121.221,
    "change": 0.019,
@@ -6740,11 +8318,16 @@
    "conv_price": 12.91,
    "conv_value": 73.1216,
    "premium": 65.8114,
-   "double_low": 187.0554
+   "double_low": 187.0554,
+   "remain_years": 2.9,
+   "conv_start_date": "2024-05-21"
   },
   {
    "code": "SZSE.123252",
    "name": "银邦转债",
+   "open": 114.981,
+   "high": 115.339,
+   "low": 114.418,
    "close": 114.588,
    "pre_close": 115.2,
    "change": -0.5313,
@@ -6757,11 +8340,16 @@
    "conv_price": 12.5,
    "conv_value": 60.4,
    "premium": 89.7152,
-   "double_low": 204.3032
+   "double_low": 204.3032,
+   "remain_years": 4.04,
+   "conv_start_date": "2025-07-14"
   },
   {
    "code": "SZSE.123171",
    "name": "共同转债",
+   "open": 114.797,
+   "high": 115.204,
+   "low": 114.149,
    "close": 114.336,
    "pre_close": 114.797,
    "change": -0.4016,
@@ -6774,11 +8362,16 @@
    "conv_price": 27.08,
    "conv_value": 74.7046,
    "premium": 53.0509,
-   "double_low": 167.3869
+   "double_low": 167.3869,
+   "remain_years": 1.94,
+   "conv_start_date": "2023-06-02"
   },
   {
    "code": "SZSE.123264",
    "name": "双乐转债",
+   "open": 110.408,
+   "high": 110.746,
+   "low": 110.217,
    "close": 110.481,
    "pre_close": 110.546,
    "change": -0.0588,
@@ -6791,11 +8384,16 @@
    "conv_price": 36.4,
    "conv_value": 48.9286,
    "premium": 125.8006,
-   "double_low": 236.2816
+   "double_low": 236.2816,
+   "remain_years": 5.01,
+   "conv_start_date": "2026-07-06"
   },
   {
    "code": "SZSE.127031",
    "name": "洋丰转债",
+   "open": 111.946,
+   "high": 111.998,
+   "low": 111.84,
    "close": 111.883,
    "pre_close": 111.916,
    "change": -0.0295,
@@ -6808,11 +8406,16 @@
    "conv_price": 16.79,
    "conv_value": 90.5896,
    "premium": 23.5053,
-   "double_low": 135.3883
+   "double_low": 135.3883,
+   "remain_years": 0.25,
+   "conv_start_date": "2021-10-08"
   },
   {
    "code": "SHSE.111020",
    "name": "合顺转债",
+   "open": 120.742,
+   "high": 121.29,
+   "low": 119.774,
    "close": 120.0,
    "pre_close": 121.105,
    "change": -0.9124,
@@ -6825,11 +8428,16 @@
    "conv_price": 10.53,
    "conv_value": 69.6106,
    "premium": 72.3874,
-   "double_low": 192.3874
+   "double_low": 192.3874,
+   "remain_years": 3.58,
+   "conv_start_date": "2025-01-27"
   },
   {
    "code": "SZSE.123224",
    "name": "宇邦转债",
+   "open": 122.765,
+   "high": 123.15,
+   "low": 121.63,
    "close": 121.76,
    "pre_close": 123.134,
    "change": -1.1159,
@@ -6842,11 +8450,16 @@
    "conv_price": 28.09,
    "conv_value": 65.8241,
    "premium": 84.9777,
-   "double_low": 206.7377
+   "double_low": 206.7377,
+   "remain_years": 2.74,
+   "conv_start_date": "2024-03-25"
   },
   {
    "code": "SHSE.113650",
    "name": "博22转债",
+   "open": 114.22,
+   "high": 114.591,
+   "low": 113.9,
    "close": 114.01,
    "pre_close": 114.307,
    "change": -0.2598,
@@ -6859,11 +8472,16 @@
    "conv_price": 23.27,
    "conv_value": 36.4847,
    "premium": 212.4868,
-   "double_low": 326.4968
+   "double_low": 326.4968,
+   "remain_years": 1.52,
+   "conv_start_date": "2023-01-09"
   },
   {
    "code": "SZSE.127098",
    "name": "欧晶转债",
+   "open": 109.486,
+   "high": 110.066,
+   "low": 108.936,
    "close": 109.399,
    "pre_close": 108.938,
    "change": 0.4232,
@@ -6876,11 +8494,16 @@
    "conv_price": 42.0,
    "conv_value": 35.0,
    "premium": 212.5686,
-   "double_low": 321.9676
+   "double_low": 321.9676,
+   "remain_years": 2.92,
+   "conv_start_date": "2024-05-30"
   },
   {
    "code": "SHSE.113671",
    "name": "武进转债",
+   "open": 111.4,
+   "high": 111.87,
+   "low": 111.351,
    "close": 111.4,
    "pre_close": 111.402,
    "change": -0.0018,
@@ -6893,11 +8516,16 @@
    "conv_price": 7.88,
    "conv_value": 45.5584,
    "premium": 144.5214,
-   "double_low": 255.9214
+   "double_low": 255.9214,
+   "remain_years": 2.55,
+   "conv_start_date": "2024-01-15"
   },
   {
    "code": "SZSE.123155",
    "name": "中陆转债",
+   "open": 116.289,
+   "high": 116.389,
+   "low": 115.01,
    "close": 115.01,
    "pre_close": 116.794,
    "change": -1.5275,
@@ -6910,11 +8538,16 @@
    "conv_price": 31.76,
    "conv_value": 56.864,
    "premium": 102.2546,
-   "double_low": 217.2646
+   "double_low": 217.2646,
+   "remain_years": 1.64,
+   "conv_start_date": "2023-02-20"
   },
   {
    "code": "SHSE.118037",
    "name": "上声转债",
+   "open": 116.983,
+   "high": 117.734,
+   "low": 116.063,
    "close": 116.716,
    "pre_close": 117.335,
    "change": -0.5275,
@@ -6927,11 +8560,16 @@
    "conv_price": 28.64,
    "conv_value": 61.7668,
    "premium": 88.9625,
-   "double_low": 205.6785
+   "double_low": 205.6785,
+   "remain_years": 2.54,
+   "conv_start_date": "2024-01-12"
   },
   {
    "code": "SZSE.123175",
    "name": "百畅转债",
+   "open": 97.9,
+   "high": 98.299,
+   "low": 96.75,
    "close": 97.233,
    "pre_close": 97.861,
    "change": -0.6417,
@@ -6944,11 +8582,16 @@
    "conv_price": 13.0,
    "conv_value": 58.3846,
    "premium": 66.5387,
-   "double_low": 163.7717
+   "double_low": 163.7717,
+   "remain_years": 2.17,
+   "conv_start_date": "2023-08-28"
   },
   {
    "code": "SHSE.118015",
    "name": "芯海转债",
+   "open": 118.437,
+   "high": 118.478,
+   "low": 117.015,
    "close": 117.408,
    "pre_close": 117.749,
    "change": -0.2896,
@@ -6961,11 +8604,16 @@
    "conv_price": 54.83,
    "conv_value": 41.9114,
    "premium": 180.1341,
-   "double_low": 297.5421
+   "double_low": 297.5421,
+   "remain_years": 1.58,
+   "conv_start_date": "2023-01-30"
   },
   {
    "code": "SZSE.123168",
    "name": "惠云转债",
+   "open": 118.371,
+   "high": 118.852,
+   "low": 117.436,
    "close": 117.598,
    "pre_close": 118.609,
    "change": -0.8524,
@@ -6978,11 +8626,16 @@
    "conv_price": 10.74,
    "conv_value": 53.352,
    "premium": 120.4193,
-   "double_low": 238.0173
+   "double_low": 238.0173,
+   "remain_years": 1.92,
+   "conv_start_date": "2023-05-29"
   },
   {
    "code": "SZSE.123250",
    "name": "嘉益转债",
+   "open": 115.7,
+   "high": 116.094,
+   "low": 115.0,
    "close": 115.032,
    "pre_close": 115.895,
    "change": -0.7446,
@@ -6995,11 +8648,16 @@
    "conv_price": 78.88,
    "conv_value": 36.8661,
    "premium": 212.0263,
-   "double_low": 327.0583
+   "double_low": 327.0583,
+   "remain_years": 3.88,
+   "conv_start_date": "2025-05-13"
   },
   {
    "code": "SHSE.118067",
    "name": "上26转债",
+   "open": 121.446,
+   "high": 121.988,
+   "low": 120.641,
    "close": 121.138,
    "pre_close": 121.837,
    "change": -0.5737,
@@ -7012,11 +8670,16 @@
    "conv_price": 32.25,
    "conv_value": 54.8527,
    "premium": 120.8423,
-   "double_low": 241.9803
+   "double_low": 241.9803,
+   "remain_years": 5.24,
+   "conv_start_date": "2026-09-24"
   },
   {
    "code": "SZSE.123265",
    "name": "耐普转02",
+   "open": 120.666,
+   "high": 121.628,
+   "low": 120.601,
    "close": 121.137,
    "pre_close": 121.0,
    "change": 0.1132,
@@ -7029,11 +8692,16 @@
    "conv_price": 29.42,
    "conv_value": 51.5636,
    "premium": 134.9275,
-   "double_low": 256.0645
+   "double_low": 256.0645,
+   "remain_years": 5.07,
+   "conv_start_date": "2026-07-22"
   },
   {
    "code": "SZSE.127093",
    "name": "章鼓转债",
+   "open": 122.49,
+   "high": 122.979,
+   "low": 122.159,
    "close": 122.293,
    "pre_close": 122.49,
    "change": -0.1608,
@@ -7046,7 +8714,9 @@
    "conv_price": 8.3,
    "conv_value": 81.4458,
    "premium": 50.1526,
-   "double_low": 172.4456
+   "double_low": 172.4456,
+   "remain_years": 2.82,
+   "conv_start_date": "2024-04-23"
   }
  ]
 }
