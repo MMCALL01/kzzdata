@@ -3,7 +3,7 @@
  "metrics": {
   "tradable": 301,
   "suspended": 7,
-  "total_amount": 61528121326.37
+  "total_amount": 61528121326.43
  },
  "table_titles": {
   "amount_top10": "成交额前10",
@@ -777,7 +777,7 @@
  "notes": "口径：仅统计状态为可交易的可转债；一年涨跌幅为相对约一年前首个可用收盘价的涨跌。",
  "meta": {
   "schema_version": 1,
-  "updated_at": "2026-12-25T18:36:52+08:00",
+  "updated_at": "2026-12-25T18:44:04+08:00",
   "source": "csv"
  }
 }
