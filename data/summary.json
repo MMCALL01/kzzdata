@@ -6,96 +6,688 @@
    "tradable": 307,
    "suspended": 10,
    "total_amount": 74095211975.88,
-   "hash": "929f9ff481",
-   "updated_at": "2026-12-25T19:27:31+08:00"
+   "hash": "9699a0dc24",
+   "up_count": 230,
+   "flat_count": 0,
+   "down_count": 77,
+   "median_price": 126.031,
+   "avg_change": 0.3862,
+   "median_premium": 61.0988,
+   "median_double_low": 196.68,
+   "top_amount": {
+    "code": "SZSE.127080",
+    "name": "声迅转债",
+    "amount": 5228055311.5
+   },
+   "updated_at": "2026-12-25T19:40:43+08:00"
   },
   {
    "date": "2026-12-11",
    "tradable": 306,
    "suspended": 8,
    "total_amount": 59009255215.72,
-   "hash": "e25b8b90f0",
-   "updated_at": "2026-12-25T19:28:07+08:00"
+   "hash": "d49fdedce9",
+   "up_count": 83,
+   "flat_count": 1,
+   "down_count": 222,
+   "median_price": 125.803,
+   "avg_change": -0.6143,
+   "median_premium": 59.5869,
+   "median_double_low": 194.38,
+   "top_amount": {
+    "code": "SHSE.111012",
+    "name": "福新转债",
+    "amount": 4333754100.0
+   },
+   "streaks": {
+    "amount_top10": {
+     "SHSE.111012": 2,
+     "SZSE.127080": 2,
+     "SZSE.123270": 2,
+     "SHSE.118058": 2,
+     "SZSE.123176": 2,
+     "SZSE.123273": 2
+    },
+    "amplitude_top10": {
+     "SZSE.123273": 2,
+     "SZSE.127080": 2,
+     "SZSE.123270": 2,
+     "SHSE.118058": 2
+    },
+    "double_low_top10": {
+     "SZSE.127061": 2,
+     "SZSE.128142": 2,
+     "SZSE.123107": 2,
+     "SHSE.110081": 2,
+     "SZSE.127040": 2,
+     "SZSE.127045": 2,
+     "SHSE.118020": 2,
+     "SHSE.113042": 2,
+     "SHSE.113056": 2,
+     "SHSE.110092": 2
+    },
+    "low_premium_top10": {
+     "SHSE.113615": 2,
+     "SZSE.127110": 2,
+     "SHSE.113643": 2,
+     "SZSE.128142": 2,
+     "SHSE.113695": 2,
+     "SHSE.113062": 2,
+     "SZSE.123243": 2,
+     "SZSE.123107": 2,
+     "SHSE.113056": 2
+    }
+   },
+   "updated_at": "2026-12-25T19:40:44+08:00"
   },
   {
    "date": "2026-12-14",
    "tradable": 307,
    "suspended": 8,
    "total_amount": 50590626945.2,
-   "hash": "72d46afdd1",
-   "updated_at": "2026-12-25T19:28:38+08:00"
+   "hash": "3f5129267a",
+   "up_count": 114,
+   "flat_count": 0,
+   "down_count": 193,
+   "median_price": 126.031,
+   "avg_change": -0.0892,
+   "median_premium": 57.6431,
+   "median_double_low": 191.87,
+   "top_amount": {
+    "code": "SHSE.111012",
+    "name": "福新转债",
+    "amount": 4305838944.0
+   },
+   "streaks": {
+    "amount_top10": {
+     "SHSE.111012": 3,
+     "SZSE.123273": 3,
+     "SHSE.118058": 3,
+     "SZSE.123270": 3,
+     "SZSE.127080": 3,
+     "SZSE.123176": 3
+    },
+    "amplitude_top10": {
+     "SZSE.123273": 3,
+     "SZSE.127080": 3,
+     "SHSE.118058": 3
+    },
+    "gain_top10": {
+     "SZSE.123283": 2,
+     "SHSE.111012": 2
+    },
+    "double_low_top10": {
+     "SZSE.127061": 3,
+     "SZSE.128142": 3,
+     "SZSE.123107": 3,
+     "SHSE.110081": 3,
+     "SZSE.127040": 3,
+     "SHSE.118020": 3,
+     "SHSE.113042": 3,
+     "SZSE.127045": 3,
+     "SHSE.113056": 3
+    },
+    "low_premium_top10": {
+     "SHSE.113643": 3,
+     "SHSE.113615": 3,
+     "SZSE.127110": 3,
+     "SZSE.128142": 3,
+     "SHSE.113062": 3,
+     "SZSE.123243": 3,
+     "SZSE.123107": 3,
+     "SHSE.113631": 2,
+     "SHSE.113056": 3
+    }
+   },
+   "updated_at": "2026-12-25T19:40:45+08:00"
   },
   {
    "date": "2026-12-15",
    "tradable": 306,
    "suspended": 8,
    "total_amount": 63744027015.24,
-   "hash": "0a8307c53d",
-   "updated_at": "2026-12-25T19:28:50+08:00"
+   "hash": "ac2e14ab4f",
+   "up_count": 53,
+   "flat_count": 0,
+   "down_count": 253,
+   "median_price": 125.138,
+   "avg_change": -0.5968,
+   "median_premium": 57.3652,
+   "median_double_low": 190.49,
+   "top_amount": {
+    "code": "SHSE.111012",
+    "name": "福新转债",
+    "amount": 12525994031.0
+   },
+   "streaks": {
+    "amount_top10": {
+     "SHSE.111012": 4,
+     "SZSE.123176": 4,
+     "SZSE.123273": 4,
+     "SHSE.118058": 4,
+     "SZSE.123241": 2,
+     "SZSE.123270": 4
+    },
+    "amplitude_top10": {
+     "SHSE.118027": 2,
+     "SZSE.123273": 4,
+     "SHSE.118058": 4,
+     "SZSE.123241": 2,
+     "SZSE.123255": 2
+    },
+    "gain_top10": {
+     "SHSE.111012": 3,
+     "SZSE.127053": 2,
+     "SHSE.113712": 2,
+     "SZSE.123273": 2,
+     "SZSE.123241": 2
+    },
+    "double_low_top10": {
+     "SZSE.127061": 4,
+     "SZSE.123107": 4,
+     "SHSE.118034": 2,
+     "SZSE.127040": 4,
+     "SHSE.110081": 4,
+     "SHSE.118020": 4,
+     "SZSE.127045": 4,
+     "SHSE.113042": 4
+    },
+    "low_premium_top10": {
+     "SHSE.113615": 4,
+     "SZSE.127110": 4,
+     "SHSE.113062": 4,
+     "SZSE.123243": 4,
+     "SHSE.113643": 4,
+     "SZSE.123107": 4,
+     "SHSE.111000": 2,
+     "SHSE.113631": 3,
+     "SHSE.113056": 4
+    }
+   },
+   "updated_at": "2026-12-25T19:40:46+08:00"
   },
   {
    "date": "2026-12-16",
    "tradable": 305,
    "suspended": 8,
    "total_amount": 73845920495.17,
-   "hash": "f142cc842d",
-   "updated_at": "2026-12-25T19:28:54+08:00"
+   "hash": "acd61cbaaa",
+   "up_count": 33,
+   "flat_count": 0,
+   "down_count": 272,
+   "median_price": 123.828,
+   "avg_change": -1.199,
+   "median_premium": 54.7286,
+   "median_double_low": 186.57,
+   "top_amount": {
+    "code": "SHSE.111012",
+    "name": "福新转债",
+    "amount": 12115479258.0
+   },
+   "streaks": {
+    "amount_top10": {
+     "SHSE.111012": 5,
+     "SZSE.123273": 5,
+     "SZSE.123176": 5,
+     "SHSE.118058": 5,
+     "SHSE.113712": 2,
+     "SZSE.123241": 3
+    },
+    "amplitude_top10": {
+     "SHSE.111012": 2,
+     "SHSE.118027": 3,
+     "SZSE.123273": 5,
+     "SZSE.127103": 2
+    },
+    "gain_top10": {
+     "SZSE.127053": 3,
+     "SZSE.127037": 2
+    },
+    "double_low_top10": {
+     "SZSE.127061": 5,
+     "SZSE.123107": 5,
+     "SHSE.110081": 5,
+     "SHSE.118034": 3,
+     "SHSE.118020": 5,
+     "SZSE.127040": 5,
+     "SHSE.113691": 2,
+     "SHSE.110092": 2
+    },
+    "low_premium_top10": {
+     "SHSE.113615": 5,
+     "SHSE.113643": 5,
+     "SZSE.127110": 5,
+     "SZSE.123243": 5,
+     "SHSE.113062": 5,
+     "SHSE.111000": 3,
+     "SHSE.113056": 5,
+     "SZSE.123107": 5,
+     "SHSE.113631": 4
+    }
+   },
+   "updated_at": "2026-12-25T19:40:47+08:00"
   },
   {
    "date": "2026-12-17",
    "tradable": 305,
    "suspended": 8,
    "total_amount": 65478469913.53,
-   "hash": "08a8e8d792",
-   "updated_at": "2026-12-25T19:28:58+08:00"
+   "hash": "a83f9a4e2c",
+   "up_count": 178,
+   "flat_count": 0,
+   "down_count": 127,
+   "median_price": 123.395,
+   "avg_change": 0.2196,
+   "median_premium": 54.4865,
+   "median_double_low": 186.32,
+   "top_amount": {
+    "code": "SHSE.111012",
+    "name": "福新转债",
+    "amount": 13456528794.0
+   },
+   "streaks": {
+    "amount_top10": {
+     "SHSE.111012": 6,
+     "SZSE.123283": 2,
+     "SHSE.111024": 2,
+     "SZSE.123273": 6,
+     "SZSE.123176": 6,
+     "SHSE.113712": 3
+    },
+    "amplitude_top10": {
+     "SHSE.118027": 4,
+     "SHSE.113712": 2,
+     "SHSE.111012": 3,
+     "SZSE.123273": 6
+    },
+    "gain_top10": {
+     "SHSE.113673": 2
+    },
+    "double_low_top10": {
+     "SZSE.127061": 6,
+     "SHSE.118020": 6,
+     "SZSE.123107": 6,
+     "SHSE.110081": 6,
+     "SHSE.110092": 3,
+     "SHSE.118034": 4,
+     "SZSE.127040": 6,
+     "SHSE.113691": 3,
+     "SHSE.110095": 2
+    },
+    "low_premium_top10": {
+     "SHSE.113615": 6,
+     "SHSE.113643": 6,
+     "SZSE.123243": 6,
+     "SZSE.127110": 6,
+     "SHSE.113062": 6,
+     "SHSE.113695": 2,
+     "SHSE.111000": 4,
+     "SHSE.113056": 6,
+     "SHSE.113631": 5,
+     "SZSE.123107": 6
+    }
+   },
+   "updated_at": "2026-12-25T19:40:48+08:00"
   },
   {
    "date": "2026-12-18",
    "tradable": 303,
    "suspended": 10,
    "total_amount": 59257897293.1,
-   "hash": "80214263ba",
-   "updated_at": "2026-12-25T19:29:02+08:00"
+   "hash": "3fb7426edc",
+   "up_count": 74,
+   "flat_count": 0,
+   "down_count": 229,
+   "median_price": 122.558,
+   "avg_change": -0.5745,
+   "median_premium": 54.7525,
+   "median_double_low": 185.92,
+   "top_amount": {
+    "code": "SHSE.113712",
+    "name": "圣晖转债",
+    "amount": 8145954514.0
+   },
+   "streaks": {
+    "amount_top10": {
+     "SHSE.113712": 4,
+     "SHSE.111012": 7,
+     "SZSE.123273": 7,
+     "SZSE.123176": 7,
+     "SZSE.127118": 2
+    },
+    "amplitude_top10": {
+     "SHSE.113712": 3,
+     "SZSE.127118": 2,
+     "SHSE.111012": 4,
+     "SHSE.118027": 5,
+     "SZSE.123260": 2,
+     "SHSE.118066": 2,
+     "SZSE.123273": 7
+    },
+    "gain_top10": {
+     "SHSE.113712": 2,
+     "SZSE.127103": 2
+    },
+    "double_low_top10": {
+     "SZSE.127061": 7,
+     "SZSE.123107": 7,
+     "SZSE.127040": 7,
+     "SHSE.118020": 7,
+     "SHSE.118034": 5,
+     "SHSE.110095": 3,
+     "SHSE.113691": 4,
+     "SHSE.110081": 7
+    },
+    "low_premium_top10": {
+     "SZSE.123243": 7,
+     "SHSE.113643": 7,
+     "SZSE.127110": 7,
+     "SHSE.113062": 7,
+     "SHSE.113631": 6,
+     "SHSE.111000": 5,
+     "SZSE.123107": 7,
+     "SHSE.113695": 3,
+     "SHSE.113056": 7
+    }
+   },
+   "updated_at": "2026-12-25T19:40:49+08:00"
   },
   {
    "date": "2026-12-21",
    "tradable": 302,
    "suspended": 10,
    "total_amount": 65164806740.36,
-   "hash": "d784b49565",
-   "updated_at": "2026-12-21T17:46:34+08:00"
+   "hash": "f603f37ae9",
+   "up_count": 229,
+   "flat_count": 0,
+   "down_count": 73,
+   "median_price": 123.243,
+   "avg_change": 0.7148,
+   "median_premium": 52.5782,
+   "median_double_low": 184.78,
+   "top_amount": {
+    "code": "SHSE.111012",
+    "name": "福新转债",
+    "amount": 13852109613.0
+   },
+   "streaks": {
+    "amount_top10": {
+     "SHSE.111012": 8,
+     "SHSE.113712": 5,
+     "SZSE.123176": 8,
+     "SHSE.118058": 2,
+     "SZSE.123273": 8
+    },
+    "amplitude_top10": {
+     "SHSE.111012": 5,
+     "SHSE.113712": 4,
+     "SZSE.123260": 3,
+     "SHSE.118027": 6
+    },
+    "gain_top10": {
+     "SHSE.110092": 2,
+     "SZSE.127103": 3,
+     "SZSE.123260": 2
+    },
+    "double_low_top10": {
+     "SZSE.127061": 8,
+     "SZSE.123107": 8,
+     "SHSE.118034": 6,
+     "SZSE.127040": 8,
+     "SHSE.118020": 8,
+     "SHSE.113691": 5,
+     "SHSE.110081": 8,
+     "SHSE.110095": 4,
+     "SHSE.113042": 2
+    },
+    "low_premium_top10": {
+     "SHSE.113643": 8,
+     "SZSE.123243": 8,
+     "SZSE.127110": 8,
+     "SHSE.113062": 8,
+     "SHSE.113695": 4,
+     "SHSE.111000": 6,
+     "SHSE.113631": 7,
+     "SZSE.123107": 8,
+     "SHSE.113056": 8
+    }
+   },
+   "updated_at": "2026-12-25T19:40:51+08:00"
   },
   {
    "date": "2026-12-22",
    "tradable": 302,
    "suspended": 9,
    "total_amount": 58464108739.05,
-   "hash": "4e907a7b0e",
-   "updated_at": "2026-12-22T18:30:13+08:00"
+   "hash": "bbae095339",
+   "up_count": 57,
+   "flat_count": 0,
+   "down_count": 245,
+   "median_price": 122.2,
+   "avg_change": -0.8549,
+   "median_premium": 52.8249,
+   "median_double_low": 183.67,
+   "top_amount": {
+    "code": "SHSE.111012",
+    "name": "福新转债",
+    "amount": 10509920128.0
+   },
+   "streaks": {
+    "amount_top10": {
+     "SHSE.111012": 9,
+     "SZSE.123273": 9,
+     "SZSE.123176": 9,
+     "SHSE.118051": 2,
+     "SHSE.118007": 2
+    },
+    "amplitude_top10": {
+     "SHSE.118027": 7,
+     "SHSE.118058": 2,
+     "SZSE.123260": 4,
+     "SHSE.111012": 6
+    },
+    "double_low_top10": {
+     "SZSE.127061": 9,
+     "SZSE.123107": 9,
+     "SHSE.118034": 7,
+     "SHSE.110081": 9,
+     "SZSE.127040": 9,
+     "SHSE.113691": 6,
+     "SHSE.113042": 3,
+     "SZSE.127045": 2
+    },
+    "low_premium_top10": {
+     "SZSE.127110": 9,
+     "SHSE.113062": 9,
+     "SHSE.113643": 9,
+     "SZSE.123243": 9,
+     "SHSE.118051": 2,
+     "SHSE.113631": 8,
+     "SZSE.123107": 9,
+     "SHSE.113695": 5,
+     "SHSE.111000": 7,
+     "SHSE.113056": 9
+    }
+   },
+   "updated_at": "2026-12-25T19:40:52+08:00"
   },
   {
    "date": "2026-12-23",
    "tradable": 301,
    "suspended": 10,
    "total_amount": 52152015398.34,
-   "hash": "39237997e6",
-   "updated_at": "2026-12-23T17:46:47+08:00"
+   "hash": "a68d2567ef",
+   "up_count": 31,
+   "flat_count": 0,
+   "down_count": 270,
+   "median_price": 121.145,
+   "avg_change": -1.0466,
+   "median_premium": 53.9087,
+   "median_double_low": 183.94,
+   "top_amount": {
+    "code": "SHSE.111012",
+    "name": "福新转债",
+    "amount": 6034962279.0
+   },
+   "streaks": {
+    "amount_top10": {
+     "SHSE.111012": 10,
+     "SZSE.123273": 10,
+     "SZSE.123176": 10,
+     "SZSE.123215": 2,
+     "SHSE.118007": 3
+    },
+    "amplitude_top10": {
+     "SHSE.118027": 8,
+     "SHSE.118064": 2,
+     "SZSE.123176": 2
+    },
+    "gain_top10": {
+     "SZSE.127110": 2
+    },
+    "double_low_top10": {
+     "SZSE.127061": 10,
+     "SZSE.123107": 10,
+     "SHSE.110081": 10,
+     "SHSE.118034": 8,
+     "SZSE.127040": 10,
+     "SHSE.113643": 2,
+     "SHSE.113691": 7,
+     "SHSE.113042": 4,
+     "SZSE.127045": 3
+    },
+    "low_premium_top10": {
+     "SZSE.127110": 10,
+     "SHSE.113062": 10,
+     "SZSE.123243": 10,
+     "SHSE.113643": 10,
+     "SZSE.123107": 10,
+     "SHSE.113631": 9,
+     "SHSE.113056": 10,
+     "SHSE.118051": 3,
+     "SHSE.113695": 6
+    }
+   },
+   "updated_at": "2026-12-25T19:40:53+08:00"
   },
   {
    "date": "2026-12-24",
    "tradable": 300,
    "suspended": 9,
    "total_amount": 67937843398.24,
-   "hash": "a960b28924",
-   "updated_at": "2026-12-24T18:34:50+08:00"
+   "hash": "7178ef4ede",
+   "up_count": 121,
+   "flat_count": 0,
+   "down_count": 179,
+   "median_price": 120.977,
+   "avg_change": -0.106,
+   "median_premium": 52.9782,
+   "median_double_low": 182.84,
+   "top_amount": {
+    "code": "SHSE.111012",
+    "name": "福新转债",
+    "amount": 14637582534.0
+   },
+   "streaks": {
+    "amount_top10": {
+     "SHSE.111012": 11,
+     "SHSE.118007": 4,
+     "SZSE.123273": 11,
+     "SZSE.123176": 11,
+     "SHSE.118058": 2,
+     "SZSE.123118": 2
+    },
+    "amplitude_top10": {
+     "SHSE.118027": 9,
+     "SZSE.123273": 2,
+     "SZSE.123118": 2
+    },
+    "gain_top10": {
+     "SHSE.110092": 2
+    },
+    "double_low_top10": {
+     "SZSE.127061": 11,
+     "SHSE.110081": 11,
+     "SHSE.118034": 9,
+     "SZSE.123107": 11,
+     "SHSE.113691": 8,
+     "SHSE.113643": 3,
+     "SZSE.127040": 11,
+     "SHSE.113042": 5,
+     "SHSE.113056": 2
+    },
+    "low_premium_top10": {
+     "SZSE.123243": 11,
+     "SHSE.113643": 11,
+     "SHSE.113062": 11,
+     "SHSE.113056": 11,
+     "SZSE.123107": 11,
+     "SHSE.113631": 10,
+     "SHSE.118051": 4
+    }
+   },
+   "updated_at": "2026-12-25T19:40:55+08:00"
   },
   {
    "date": "2026-12-25",
    "tradable": 301,
    "suspended": 7,
    "total_amount": 61528121326.43,
-   "hash": "2516c5fc5c",
-   "updated_at": "2026-12-25T18:44:04+08:00"
+   "hash": "ee1c2d4bdd",
+   "up_count": 17,
+   "flat_count": 0,
+   "down_count": 284,
+   "median_price": 118.933,
+   "avg_change": -1.96,
+   "median_premium": 54.1512,
+   "median_double_low": 182.53,
+   "top_amount": {
+    "code": "SHSE.111012",
+    "name": "福新转债",
+    "amount": 6636719228.0
+   },
+   "streaks": {
+    "amount_top10": {
+     "SHSE.111012": 12,
+     "SZSE.123273": 12,
+     "SHSE.118007": 5,
+     "SZSE.123118": 3,
+     "SZSE.123176": 12,
+     "SHSE.118058": 3
+    },
+    "amplitude_top10": {
+     "SHSE.118027": 10,
+     "SZSE.123273": 3,
+     "SZSE.123118": 3
+    },
+    "gain_top10": {
+     "SHSE.110092": 3
+    },
+    "double_low_top10": {
+     "SZSE.127061": 12,
+     "SHSE.113643": 4,
+     "SHSE.118034": 10,
+     "SZSE.123107": 12,
+     "SHSE.113691": 9,
+     "SHSE.110095": 2,
+     "SHSE.110081": 12,
+     "SZSE.127040": 12,
+     "SHSE.113042": 6,
+     "SHSE.113056": 3
+    },
+    "low_premium_top10": {
+     "SZSE.123243": 12,
+     "SHSE.113062": 12,
+     "SHSE.113643": 12,
+     "SHSE.113056": 12,
+     "SZSE.123107": 12,
+     "SHSE.113631": 11,
+     "SZSE.123131": 2,
+     "SHSE.118051": 5,
+     "SHSE.113042": 2
+    }
+   },
+   "updated_at": "2026-12-25T19:41:18+08:00"
   }
  ]
 }

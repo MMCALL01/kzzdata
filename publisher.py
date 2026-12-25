@@ -41,6 +41,14 @@ COLMAP = {
     "振幅%": "amplitude",
     "涨跌幅%": "change",
     "一年涨跌幅%": "year_change",
+    "正股代码": "stock_code",
+    "正股名称": "stock_name",
+    "正股收盘": "stock_close",
+    "正股涨跌幅%": "stock_change",
+    "转股价": "conv_price",
+    "转股价值": "conv_value",
+    "转股溢价率%": "premium",
+    "双低值": "double_low",
 }
 
 ROW_FIELD_ORDER = [
@@ -57,6 +65,33 @@ ROW_FIELD_ORDER = [
     "amplitude",
     "change",
     "year_change",
+    "stock_code",
+    "stock_name",
+    "stock_close",
+    "stock_change",
+    "conv_price",
+    "conv_value",
+    "premium",
+    "double_low",
+]
+
+ALL_BOND_FIELD_ORDER = [
+    "code",
+    "name",
+    "close",
+    "pre_close",
+    "change",
+    "amplitude",
+    "amount",
+    "year_change",
+    "stock_code",
+    "stock_name",
+    "stock_close",
+    "stock_change",
+    "conv_price",
+    "conv_value",
+    "premium",
+    "double_low",
 ]
 
 NUMERIC = {
@@ -70,6 +105,12 @@ NUMERIC = {
     "amplitude",
     "change",
     "year_change",
+    "stock_close",
+    "stock_change",
+    "conv_price",
+    "conv_value",
+    "premium",
+    "double_low",
 }
 
 ROUND_DIGITS = {
@@ -83,6 +124,12 @@ ROUND_DIGITS = {
     "amplitude": 4,
     "change": 4,
     "year_change": 4,
+    "stock_close": 3,
+    "stock_change": 4,
+    "conv_price": 4,
+    "conv_value": 4,
+    "premium": 4,
+    "double_low": 4,
 }
 
 TABLE_KEYS = [
@@ -93,12 +140,31 @@ TABLE_KEYS = [
     "year_loss_top10",
 ]
 
+EXTRA_TABLE_KEYS = [
+    "double_low_top10",
+    "low_premium_top10",
+    "low_price_top10",
+]
+
+ALL_TABLE_KEYS = TABLE_KEYS + EXTRA_TABLE_KEYS
+
+STREAK_TABLE_KEYS = [
+    "amount_top10",
+    "amplitude_top10",
+    "gain_top10",
+    "double_low_top10",
+    "low_premium_top10",
+]
+
 TABLE_TITLES = {
     "amount_top10": "成交额前10",
     "amplitude_top10": "日内振幅前10",
     "gain_top10": "当日涨幅前10",
     "loss_top10": "当日跌幅前10",
     "year_loss_top10": "一年跌幅前10",
+    "double_low_top10": "双低前10",
+    "low_premium_top10": "低溢价前10",
+    "low_price_top10": "低价前10",
 }
 
 REQUIRED_NONEMPTY_TABLES = {
@@ -109,7 +175,9 @@ REQUIRED_NONEMPTY_TABLES = {
 }
 
 DEFAULT_NOTES = (
-    "口径：仅统计状态为可交易的可转债；一年涨跌幅为相对约一年前首个可用收盘价的涨跌。"
+    "口径：仅统计状态为可交易的可转债；振幅按标准公式(最高-最低)/昨收计算，除息日采用交易所除息昨收；"
+    "转股价值=正股收盘/转股价×100，转股溢价率=(转债收盘/转股价值-1)×100%，双低值=转债收盘+转股溢价率(%)；"
+    "一年涨跌幅为相对约一年前首个可用收盘价的涨跌。"
 )
 
 
@@ -185,6 +253,25 @@ def normalize_row(raw: dict[str, Any]) -> dict[str, Any]:
     return row
 
 
+def normalize_compact_bond(raw: dict[str, Any]) -> dict[str, Any]:
+    row: dict[str, Any] = {}
+    for key in ALL_BOND_FIELD_ORDER:
+        if key not in raw:
+            continue
+        val = raw[key]
+        if val is None or val == "":
+            continue
+        if key in NUMERIC:
+            parsed = parse_num(val)
+            if parsed is not None:
+                row[key] = round_value(key, parsed)
+        else:
+            text = str(val).strip()
+            if text:
+                row[key] = text
+    return row
+
+
 def content_hash(day: dict[str, Any]) -> str:
     """对业务数据（不含 meta.updated_at）计算确定性短哈希，用于缓存失效与幂等判定。"""
     payload = {
@@ -194,6 +281,8 @@ def content_hash(day: dict[str, Any]) -> str:
         "tables": day.get("tables"),
         "notes": day.get("notes"),
     }
+    if "all_bonds" in day:
+        payload["all_bonds"] = day.get("all_bonds")
     raw = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:10]
 
@@ -216,16 +305,52 @@ def normalize_day(
         if total_amount == 0:
             total_amount = 0.0
 
-    raw_titles = day.get("table_titles") or {}
-    table_titles = {k: str(raw_titles.get(k) or TABLE_TITLES[k]) for k in TABLE_KEYS}
+    metrics: dict[str, Any] = {
+        "tradable": tradable,
+        "suspended": suspended,
+        "total_amount": total_amount,
+    }
+    for int_key in ("up_count", "flat_count", "down_count"):
+        if int_key in raw_metrics and raw_metrics[int_key] is not None:
+            iv = parse_int(raw_metrics[int_key])
+            if iv is not None:
+                metrics[int_key] = iv
+    for num_key, digits in (
+        ("median_price", 3),
+        ("avg_price", 3),
+        ("avg_change", 4),
+        ("median_premium", 4),
+        ("median_double_low", 2),
+    ):
+        if num_key in raw_metrics and raw_metrics[num_key] is not None:
+            nv = parse_num(raw_metrics[num_key])
+            if nv is not None:
+                rv = round(nv, digits)
+                metrics[num_key] = 0.0 if rv == 0 else rv
+    if isinstance(raw_metrics.get("price_buckets"), list):
+        buckets = []
+        for item in raw_metrics["price_buckets"]:
+            if isinstance(item, dict) and item.get("label") is not None:
+                cnt = parse_int(item.get("count"))
+                if cnt is not None:
+                    buckets.append({"label": str(item["label"]), "count": cnt})
+        if buckets:
+            metrics["price_buckets"] = buckets
 
+    raw_titles = day.get("table_titles") or {}
     raw_tables = day.get("tables") or {}
     tables: dict[str, list[dict[str, Any]]] = {}
+    table_titles: dict[str, str] = {}
     for key in TABLE_KEYS:
+        table_titles[key] = str(raw_titles.get(key) or TABLE_TITLES[key])
         if key in raw_tables and isinstance(raw_tables[key], list):
             tables[key] = [normalize_row(r) for r in raw_tables[key] if isinstance(r, dict)]
         else:
             tables[key] = []
+    for key in EXTRA_TABLE_KEYS:
+        if key in raw_tables and isinstance(raw_tables[key], list) and raw_tables[key]:
+            table_titles[key] = str(raw_titles.get(key) or TABLE_TITLES[key])
+            tables[key] = [normalize_row(r) for r in raw_tables[key] if isinstance(r, dict)]
 
     notes = str(day.get("notes") or DEFAULT_NOTES).strip()
 
@@ -236,18 +361,19 @@ def normalize_day(
         "source": source or existing_meta.get("source") or "unknown",
     }
 
-    return {
+    result: dict[str, Any] = {
         "date": date,
-        "metrics": {
-            "tradable": tradable,
-            "suspended": suspended,
-            "total_amount": total_amount,
-        },
+        "metrics": metrics,
         "table_titles": table_titles,
         "tables": tables,
         "notes": notes,
         "meta": meta,
     }
+    if isinstance(day.get("all_bonds"), list) and day["all_bonds"]:
+        result["all_bonds"] = [
+            normalize_compact_bond(r) for r in day["all_bonds"] if isinstance(r, dict)
+        ]
+    return result
 
 
 def validate_day(day: dict[str, Any], *, expected_date: str | None = None) -> list[str]:
@@ -291,7 +417,8 @@ def validate_day(day: dict[str, Any], *, expected_date: str | None = None) -> li
         missing_tables = [k for k in TABLE_KEYS if k not in tables]
         if missing_tables:
             errors.append(f"缺少榜单：{', '.join(missing_tables)}")
-        for key in TABLE_KEYS:
+        keys_to_check = list(TABLE_KEYS) + [k for k in EXTRA_TABLE_KEYS if k in tables]
+        for key in keys_to_check:
             rows = tables.get(key)
             if not isinstance(rows, list):
                 errors.append(f"榜单 {key} 必须为数组")
@@ -322,6 +449,39 @@ def validate_day(day: dict[str, Any], *, expected_date: str | None = None) -> li
                             or not math.isfinite(val)
                         ):
                             errors.append(f"榜单 {key}[{idx}].{num_key} 数值非法：{val!r}")
+
+    all_bonds = day.get("all_bonds")
+    if all_bonds is not None:
+        if not isinstance(all_bonds, list):
+            errors.append("all_bonds 必须为数组")
+        else:
+            seen_all = set()
+            for idx, row in enumerate(all_bonds):
+                if not isinstance(row, dict):
+                    errors.append(f"all_bonds[{idx}] 必须为对象")
+                    continue
+                code = str(row.get("code") or "").strip()
+                name = str(row.get("name") or "").strip()
+                if not code or not name:
+                    errors.append(f"all_bonds[{idx}] 缺少代码或名称")
+                elif code in seen_all:
+                    errors.append(f"all_bonds 存在重复代码 {code}")
+                else:
+                    seen_all.add(code)
+                for num_key in NUMERIC:
+                    if num_key in row and row[num_key] is not None:
+                        val = row[num_key]
+                        if (
+                            not isinstance(val, (int, float))
+                            or isinstance(val, bool)
+                            or not math.isfinite(val)
+                        ):
+                            errors.append(f"all_bonds[{idx}].{num_key} 数值非法：{val!r}")
+            if isinstance(metrics, dict) and isinstance(metrics.get("tradable"), int):
+                if len(all_bonds) != metrics["tradable"]:
+                    errors.append(
+                        f"all_bonds 数量 ({len(all_bonds)}) 与 metrics.tradable ({metrics['tradable']}) 不一致"
+                    )
 
     table_titles = day.get("table_titles")
     if not isinstance(table_titles, dict):
@@ -366,7 +526,11 @@ def iter_day_files(data_dir: Path = DATA) -> list[tuple[str, Path]]:
     return files
 
 
-def build_summary_entry(day: dict[str, Any]) -> dict[str, Any]:
+def build_summary_entry(
+    day: dict[str, Any],
+    *,
+    streaks: dict[str, dict[str, int]] | None = None,
+) -> dict[str, Any]:
     metrics = day["metrics"]
     meta = day.get("meta") or {}
     entry: dict[str, Any] = {
@@ -376,16 +540,59 @@ def build_summary_entry(day: dict[str, Any]) -> dict[str, Any]:
         "total_amount": metrics["total_amount"],
         "hash": content_hash(day),
     }
+    for key in (
+        "up_count",
+        "flat_count",
+        "down_count",
+        "median_price",
+        "avg_change",
+        "median_premium",
+        "median_double_low",
+    ):
+        if key in metrics and metrics[key] is not None:
+            entry[key] = metrics[key]
+    top_amt_rows = (day.get("tables") or {}).get("amount_top10") or []
+    if top_amt_rows:
+        leader = top_amt_rows[0]
+        if leader.get("code") and leader.get("name") and leader.get("amount") is not None:
+            entry["top_amount"] = {
+                "code": leader["code"],
+                "name": leader["name"],
+                "amount": leader["amount"],
+            }
+    if streaks:
+        entry["streaks"] = streaks
     if meta.get("updated_at"):
         entry["updated_at"] = meta["updated_at"]
     return entry
+
+
+def compute_summary_days(days: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """按日期升序构建 summary.days，并自动计算多日连榜徽标（>=2 连续交易日）。"""
+    prev_streaks: dict[str, dict[str, int]] = {k: {} for k in STREAK_TABLE_KEYS}
+    summary_days: list[dict[str, Any]] = []
+    for day in days:
+        tables = day.get("tables") or {}
+        curr_streaks: dict[str, dict[str, int]] = {}
+        emit_streaks: dict[str, dict[str, int]] = {}
+        for tkey in STREAK_TABLE_KEYS:
+            rows = tables.get(tkey) or []
+            codes = [str(r.get("code") or "").strip() for r in rows if r.get("code")]
+            t_curr = {c: prev_streaks[tkey].get(c, 0) + 1 for c in codes}
+            curr_streaks[tkey] = t_curr
+            multi = {c: n for c, n in t_curr.items() if n >= 2}
+            if multi:
+                emit_streaks[tkey] = multi
+        prev_streaks = curr_streaks
+        summary_days.append(build_summary_entry(day, streaks=emit_streaks or None))
+    return summary_days
 
 
 def rebuild_indexes(data_dir: Path = DATA, *, normalize: bool = False) -> tuple[list[str], dict[str, Any]]:
     """从 data/YYYY-MM-DD.json 扫描重建 index.json 与 summary.json。"""
     day_files = iter_day_files(data_dir)
     dates: list[str] = []
-    summary_days: list[dict[str, Any]] = []
+    loaded_days: list[dict[str, Any]] = []
 
     for expected_date, path in day_files:
         raw = json.loads(path.read_text(encoding="utf-8"))
@@ -405,11 +612,11 @@ def rebuild_indexes(data_dir: Path = DATA, *, normalize: bool = False) -> tuple[
             day = raw
 
         dates.append(expected_date)
-        summary_days.append(build_summary_entry(day))
+        loaded_days.append(day)
 
     summary = {
         "schema_version": SCHEMA_VERSION,
-        "days": summary_days,
+        "days": compute_summary_days(loaded_days),
     }
 
     atomic_write_text(data_dir / "index.json", json.dumps(dates, ensure_ascii=False) + "\n")
@@ -487,7 +694,7 @@ def validate_repository(data_dir: Path = DATA) -> list[str]:
 
     day_files = iter_day_files(data_dir)
     expected_dates: list[str] = []
-    expected_summary_days: list[dict[str, Any]] = []
+    loaded_days: list[dict[str, Any]] = []
 
     for expected_date, path in day_files:
         try:
@@ -502,7 +709,9 @@ def validate_repository(data_dir: Path = DATA) -> list[str]:
             continue
 
         expected_dates.append(expected_date)
-        expected_summary_days.append(build_summary_entry(day))
+        loaded_days.append(day)
+
+    expected_summary_days = compute_summary_days(loaded_days)
 
     # 校验 index.json
     index_path = data_dir / "index.json"

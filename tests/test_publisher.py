@@ -155,6 +155,35 @@ class PublisherTestCase(unittest.TestCase):
         publisher.rebuild_indexes(self.data_dir)
         self.assertEqual(publisher.validate_repository(self.data_dir), [])
 
+    def test_enriched_metrics_extra_tables_all_bonds_and_streaks(self) -> None:
+        enriched_csv = """\
+代码,名称,状态,开盘,最高,最低,收盘,昨收,成交量,成交额,振幅%,涨跌幅%,一年涨跌幅%,正股代码,正股名称,正股收盘,正股涨跌幅%,转股价,转股价值,转股溢价率%,双低值
+SHSE.111012,福新转债,可交易,785.0,875.0,767.0,822.177,775.272,17716270,14637582534.006,13.9306,6.0501,118.7607,SHSE.605488,福莱新材,52.6,10.0,11.11,473.4473,73.6576,895.8346
+SZSE.123273,三江转债,可交易,105.0,108.0,104.0,106.5,105.0,10061228,3026716763.257,3.8095,1.4286,-12.5432,SZSE.301059,金三江,14.5,2.5,14.43,100.4851,5.9859,112.4859
+SHSE.118027,宏图转债,可交易,96.0,98.0,94.0,95.5,97.0,25727010,1011760741.0,4.1237,-1.5464,-63.7336,SHSE.688066,航天宏图,20.0,-3.0,22.0,90.9091,5.05,100.55
+SZSE.127001,停牌转债,停牌,,,,,,,,,,,,,,,,,,
+"""
+        csv_path = Path(self.tmp.name) / "enriched.csv"
+        csv_path.write_text(enriched_csv, encoding="utf-8")
+        d1 = build_day.build_day("2026-12-24", csv_path, data_dir=self.data_dir)
+        d2 = build_day.build_day("2026-12-25", csv_path, data_dir=self.data_dir)
+
+        self.assertEqual(d1["metrics"]["up_count"], 2)
+        self.assertEqual(d1["metrics"]["down_count"], 1)
+        self.assertEqual(d1["metrics"]["median_price"], 106.5)
+        self.assertEqual(d1["metrics"]["median_double_low"], 112.49)
+        self.assertEqual(len(d1["all_bonds"]), 3)
+        self.assertIn("double_low_top10", d1["tables"])
+        self.assertIn("low_premium_top10", d1["tables"])
+        self.assertIn("low_price_top10", d1["tables"])
+        self.assertEqual(d1["tables"]["double_low_top10"][0]["code"], "SHSE.118027")
+        self.assertEqual(d1["tables"]["low_price_top10"][0]["code"], "SHSE.118027")
+
+        summary = json.loads((self.data_dir / "summary.json").read_text(encoding="utf-8"))
+        self.assertEqual(summary["days"][1]["streaks"]["amount_top10"]["SHSE.111012"], 2)
+        self.assertEqual(summary["days"][1]["streaks"]["double_low_top10"]["SHSE.118027"], 2)
+        self.assertEqual(publisher.validate_repository(self.data_dir), [])
+
 
 if __name__ == "__main__":
     unittest.main()
