@@ -307,9 +307,48 @@ details.method-box[open] summary::after{content:"收起 ▴"}
 }
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
+/* Message Board */
+.board-grid{display:grid;grid-template-columns:360px 1fr;gap:16px;align-items:start}
+.form-group{margin-bottom:12px}
+.form-group label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:5px}
+.form-input,.form-textarea{width:100%;padding:9px 11px;border:1px solid var(--line);background:var(--card-alt);border-radius:9px;font-size:13px;outline:none;color:var(--ink)}
+.form-input:focus,.form-textarea:focus{border-color:var(--accent)}
+.form-textarea{min-height:110px;resize:vertical;line-height:1.6}
+.check-row{display:flex;align-items:center;gap:7px;font-size:13px;cursor:pointer;user-select:none;margin-bottom:12px}
+.check-row input{accent-color:var(--accent);width:15px;height:15px}
+.msg-list{display:flex;flex-direction:column;gap:12px}
+.msg-card{background:var(--card-alt);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.msg-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.msg-author{font-size:14px;font-weight:700;display:flex;align-items:center;gap:6px}
+.msg-time{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.msg-body{font-size:13px;line-height:1.7;white-space:pre-wrap;word-break:break-word}
+.msg-reply{margin-top:10px;padding:9px 12px;border-radius:9px;background:var(--accent-soft);border-left:3px solid var(--accent);font-size:13px;line-height:1.65;white-space:pre-wrap;word-break:break-word}
+.msg-reply-head{font-size:11px;font-weight:700;color:var(--accent);margin-bottom:3px;display:flex;justify-content:space-between}
+
+/* Admin Modal */
+.modal-mask{position:fixed;inset:0;background:rgba(15,23,42,.56);z-index:150;display:none;align-items:center;justify-content:center;padding:16px}
+.modal-mask.open{display:flex}
+.modal-box{width:min(1120px,96vw);max-height:90vh;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--drawer-shadow);display:flex;flex-direction:column;overflow:hidden}
+.modal-box.login-sm{width:min(400px,94vw)}
+.modal-head{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.modal-head h3{margin:0;font-size:16px}
+.modal-body{padding:16px 18px;overflow:auto;flex:1}
+.admin-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.admin-kpi{background:var(--card-alt);border:1px solid var(--line);border-radius:11px;padding:11px 13px}
+.admin-kpi .k{font-size:11px;color:var(--muted)}
+.admin-kpi .v{font-size:20px;font-weight:700;margin-top:4px;font-variant-numeric:tabular-nums}
+.admin-kpi .s{font-size:11px;color:var(--muted);margin-top:3px}
+.admin-sub-sec{margin-bottom:16px}
+.admin-sub-sec h4{margin:0 0 8px;font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.reply-editor{margin-top:8px;display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap}
+.reply-editor textarea{flex:1;min-width:220px;min-height:58px;padding:7px 10px;border:1px solid var(--line);background:var(--card);border-radius:8px;font-size:12px;color:var(--ink)}
+.footer-admin-btn{border:0;background:none;color:var(--muted);font-size:12px;cursor:pointer;padding:0;text-decoration:none;opacity:.75}
+.footer-admin-btn:hover{color:var(--accent);opacity:1;text-decoration:underline}
+
 footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 16px 26px}
 
 @media(max-width:860px){
+ .board-grid{grid-template-columns:1fr}
  header{padding:14px 14px 0}
  header h1{font-size:19px}
  .top-nav{padding:0 10px}
@@ -349,6 +388,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 16px 26p
    <div class="top-nav-tabs" role="tablist">
     <button class="view-tab active" id="vtab-review" data-view="review" type="button" role="tab">每日复盘</button>
     <button class="view-tab" id="vtab-market" data-view="market" type="button" role="tab">全市场全景 · 板块与概念 <span class="tab-pill" id="market-count-pill">—</span></button>
+    <button class="view-tab" id="vtab-board" data-view="board" type="button" role="tab">留言咨询</button>
    </div>
    <div class="top-nav-date" id="top-nav-date">
     <button class="mini-nav" id="t-prev" type="button" title="上一交易日">‹</button>
@@ -406,6 +446,41 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 16px 26p
    <div id="market-content"><div class="panel">加载全市场数据…</div></div>
   </div>
 
+  <!-- VIEW 3: 留言咨询 -->
+  <div id="board-view" style="display:none">
+   <div class="board-grid">
+    <div class="panel">
+     <div class="sec-head"><h2 class="sec">提交留言或咨询</h2></div>
+     <form id="msg-form">
+      <div class="form-group">
+       <label for="msg-nick">您的称呼 / 昵称 *</label>
+       <input class="form-input" id="msg-nick" type="text" maxlength="30" required placeholder="例如：转债小散 / 张先生">
+      </div>
+      <div class="form-group">
+       <label for="msg-contact">联系方式（选填，仅站长可见，绝不公开）</label>
+       <input class="form-input" id="msg-contact" type="text" maxlength="80" placeholder="微信 / 邮箱 / 手机号（可留空）">
+      </div>
+      <div class="form-group">
+       <label for="msg-body">留言或咨询内容 *</label>
+       <textarea class="form-textarea" id="msg-body" maxlength="1000" required placeholder="欢迎反馈数据问题、建议新增功能或咨询交流可转债观点…"></textarea>
+      </div>
+      <label class="check-row">
+       <input type="checkbox" id="msg-private">
+       <span>仅站长可见（私密咨询，不会在公开区显示）</span>
+      </label>
+      <button class="nav-btn primary" id="msg-submit" type="submit" style="width:100%;padding:9px 14px;font-size:13px">提交留言</button>
+     </form>
+    </div>
+    <div class="panel">
+     <div class="sec-head">
+      <h2 class="sec">公开问答留言板 <span class="updated-tag" id="msg-count-tag">加载中…</span></h2>
+      <button class="nav-btn" id="msg-refresh" type="button">刷新</button>
+     </div>
+     <div class="msg-list" id="msg-list"><p class="note">正在加载公开留言…</p></div>
+    </div>
+   </div>
+  </div>
+
   <div class="panel">
    <details class="method-box">
     <summary>数据口径与自动更新说明</summary>
@@ -448,8 +523,21 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 16px 26p
  </div>
 </div>
 
+<div class="modal-mask" id="admin-mask" aria-hidden="true">
+ <div class="modal-box login-sm" id="admin-box" role="dialog" aria-modal="true" aria-labelledby="admin-title">
+  <div class="modal-head">
+   <h3 id="admin-title">站长管理后台</h3>
+   <div style="display:flex;gap:6px;align-items:center">
+    <button class="nav-btn" id="admin-logout" type="button" style="display:none">退出登录</button>
+    <button class="nav-btn" id="admin-close" type="button" aria-label="关闭">✕</button>
+   </div>
+  </div>
+  <div class="modal-body" id="admin-body"></div>
+ </div>
+</div>
+
 <div class="toast" id="toast"></div>
-<footer>数据仅供参考，不构成投资建议 · 每日收盘自动校验发布</footer>
+<footer>数据仅供参考，不构成投资建议 · 每日收盘自动校验发布 · <button class="footer-admin-btn" id="open-admin-btn" type="button">站长后台</button></footer>
 
 <script>
 const ESC_MAP={"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"};
@@ -654,35 +742,44 @@ function enrichBond(r,dateStr){
 function pushUrlState(mode="replace"){
  const p=new URLSearchParams();
  if(currentDate)p.set("date",currentDate);
- if(currentView==="market")p.set("view","market");
+ if(currentView==="market"||currentView==="board")p.set("view",currentView);
  const url="?"+p.toString();
  if(mode==="push")history.pushState({date:currentDate,view:currentView},"",url);
  else if(mode==="replace")history.replaceState({date:currentDate,view:currentView},"",url);
 }
 
 function switchView(view,{historyMode="push",scrollTop=false}={}){
- currentView=(view==="market")?"market":"review";
+ currentView=(view==="market"||view==="board")?view:"review";
  const layout=document.getElementById("app-layout");
  const sidebar=document.getElementById("sidebar");
  const mobileBar=document.getElementById("mobile-bar");
  const reviewEl=document.getElementById("review-view");
  const marketEl=document.getElementById("market-view");
+ const boardEl=document.getElementById("board-view");
  const topDate=document.getElementById("top-nav-date");
 
+ const isReview=currentView==="review";
  const isMarket=currentView==="market";
- layout.classList.toggle("wide",isMarket);
- sidebar.style.display=isMarket?"none":"";
- mobileBar.style.display=isMarket?"none":"";
- reviewEl.style.display=isMarket?"none":"";
+ const isBoard=currentView==="board";
+ layout.classList.toggle("wide",!isReview);
+ sidebar.style.display=isReview?"":"none";
+ mobileBar.style.display=isReview?"":"none";
+ reviewEl.style.display=isReview?"":"none";
  marketEl.style.display=isMarket?"":"none";
+ boardEl.style.display=isBoard?"":"none";
  topDate.classList.toggle("show",isMarket);
 
- document.getElementById("vtab-review").classList.toggle("active",!isMarket);
+ document.getElementById("vtab-review").classList.toggle("active",isReview);
  document.getElementById("vtab-market").classList.toggle("active",isMarket);
+ document.getElementById("vtab-board").classList.toggle("active",isBoard);
 
- if(historyMode!=="none")pushUrlState(historyMode);
+ if(historyMode!=="none"){
+  pushUrlState(historyMode);
+  if(typeof trackPageSwitch==="function")trackPageSwitch();
+ }
  if(isMarket&&currentDayData)renderMarketView();
- if(!isMarket&&currentDayData){renderTurnoverTrend();}
+ if(isReview&&currentDayData){renderTurnoverTrend();}
+ if(isBoard&&typeof loadPublicMessages==="function")loadPublicMessages();
  if(scrollTop)window.scrollTo({top:0,behavior:"smooth"});
 }
 
@@ -737,7 +834,8 @@ async function loadInitial(){
  renderDateSelects();
  const params=new URLSearchParams(location.search);
  const wantDate=params.get("date");
- const wantView=params.get("view")==="market"?"market":"review";
+ const vParam=params.get("view");
+ const wantView=(vParam==="market"||vParam==="board")?vParam:"review";
  const initialDate=summaryMap.has(wantDate)?wantDate:datesDesc[0];
  switchView(wantView,{historyMode:"none"});
  await selectDay(initialDate,{historyMode:"replace"});
@@ -1822,20 +1920,432 @@ document.querySelectorAll("#range-tabs .pill-btn").forEach(btn=>{
 });
 window.addEventListener("popstate",()=>{
  const params=new URLSearchParams(location.search);
- const wantView=params.get("view")==="market"?"market":"review";
+ const vParam=params.get("view");
+ const wantView=(vParam==="market"||vParam==="board")?vParam:"review";
  const wantDate=params.get("date");
  if(wantView!==currentView)switchView(wantView,{historyMode:"none"});
  const target=summaryMap.has(wantDate)?wantDate:datesDesc[0];
  if(target&&target!==currentDate)selectDay(target,{historyMode:"none"});
 });
 document.addEventListener("keydown",e=>{
- if(e.key==="Escape"&&drawerCode){closeDrawer();return;}
+ if(e.key==="Escape"){
+  if(document.getElementById("admin-mask").classList.contains("open")){closeAdminModal();return;}
+  if(drawerCode){closeDrawer();return;}
+ }
  if(e.target&&["INPUT","TEXTAREA","SELECT"].includes(e.target.tagName))return;
  if(e.key==="ArrowLeft")stepDay(-1);
  else if(e.key==="ArrowRight")stepDay(1);
 });
 
-loadInitial().catch(err=>{
+// =========================================================================
+// SILENT VISITOR ANALYTICS + MESSAGE BOARD + ADMIN DASHBOARD (Cloudflare D1)
+// =========================================================================
+const API_BASE="https://kzz-site-api.fostmedia.workers.dev";
+const VISITOR_KEY="kzz_vid_v1";
+const ADMIN_SESSION_KEY="kzz_admin_pw_session";
+
+function genId(){
+ if(window.crypto&&typeof crypto.randomUUID==="function")return crypto.randomUUID().replace(/-/g,"");
+ return "v"+Date.now().toString(36)+Math.random().toString(36).slice(2,12);
+}
+function getVisitorId(){
+ try{
+  let id=localStorage.getItem(VISITOR_KEY);
+  if(!id){id=genId();localStorage.setItem(VISITOR_KEY,id);}
+  return id;
+ }catch(e){return genId();}
+}
+
+const sessionId=genId();
+const visitorId=getVisitorId();
+let activeAccumMs=0;
+let activeSinceMs=document.visibilityState==="hidden"?null:Date.now();
+let sessionPageViews=1;
+
+function getActiveSeconds(){
+ let total=activeAccumMs;
+ if(activeSinceMs!=null)total+=Math.max(0,Date.now()-activeSinceMs);
+ return Math.round(total/1000);
+}
+function sendTrack(eventName,useBeacon=false){
+ const payload=JSON.stringify({
+  session_id:sessionId,
+  visitor_id:visitorId,
+  event:eventName,
+  view:currentView,
+  target_date:currentDate||"",
+  duration_sec:getActiveSeconds(),
+  page_views:sessionPageViews,
+  referrer:(document.referrer||"").slice(0,220),
+ });
+ const url=`${API_BASE}/api/track`;
+ if(useBeacon&&navigator.sendBeacon){
+  try{
+   const blob=new Blob([payload],{type:"text/plain;charset=utf-8"});
+   if(navigator.sendBeacon(url,blob))return;
+  }catch(e){}
+ }
+ fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:payload,keepalive:useBeacon}).catch(()=>{});
+}
+function trackPageSwitch(){
+ sessionPageViews+=1;
+ sendTrack("heartbeat",false);
+}
+document.addEventListener("visibilitychange",()=>{
+ if(document.visibilityState==="hidden"){
+  if(activeSinceMs!=null){activeAccumMs+=Math.max(0,Date.now()-activeSinceMs);activeSinceMs=null;}
+  sendTrack("heartbeat",true);
+ }else{
+  activeSinceMs=Date.now();
+ }
+});
+window.addEventListener("pagehide",()=>{
+ if(activeSinceMs!=null){activeAccumMs+=Math.max(0,Date.now()-activeSinceMs);activeSinceMs=null;}
+ sendTrack("leave",true);
+});
+setInterval(()=>{
+ if(document.visibilityState==="visible")sendTrack("heartbeat",false);
+},30000);
+
+// Public Message Board
+async function loadPublicMessages(){
+ const listEl=document.getElementById("msg-list");
+ const tagEl=document.getElementById("msg-count-tag");
+ if(!listEl)return;
+ listEl.innerHTML='<p class="note">正在加载公开留言…</p>';
+ try{
+  const res=await fetch(`${API_BASE}/api/messages`,{cache:"no-store"});
+  if(!res.ok)throw new Error(`HTTP ${res.status}`);
+  const data=await res.json();
+  const rows=Array.isArray(data.messages)?data.messages:[];
+  if(tagEl)tagEl.textContent=`共 ${rows.length} 条`;
+  if(!rows.length){
+   listEl.innerHTML='<p class="note">还没有公开留言，欢迎在左侧发表第一条咨询或建议！</p>';
+   return;
+  }
+  listEl.innerHTML=rows.map(m=>`
+   <div class="msg-card">
+    <div class="msg-head">
+     <span class="msg-author">${esc(m.nickname)}</span>
+     <span class="msg-time">${esc(fmtUpdatedAt(m.created_at))}</span>
+    </div>
+    <div class="msg-body">${esc(m.content)}</div>
+    ${m.admin_reply?`<div class="msg-reply"><div class="msg-reply-head"><span>站长回复</span><span>${esc(fmtUpdatedAt(m.replied_at))}</span></div>${esc(m.admin_reply)}</div>`:""}
+   </div>`).join("");
+ }catch(err){
+  if(tagEl)tagEl.textContent="加载失败";
+  listEl.innerHTML=`<div class="panel error-box"><span>留言加载失败（${esc(err?.message||"网络错误")}）</span></div>`;
+ }
+}
+
+document.getElementById("msg-refresh")?.addEventListener("click",loadPublicMessages);
+document.getElementById("msg-form")?.addEventListener("submit",async e=>{
+ e.preventDefault();
+ const nickEl=document.getElementById("msg-nick");
+ const contactEl=document.getElementById("msg-contact");
+ const bodyEl=document.getElementById("msg-body");
+ const privEl=document.getElementById("msg-private");
+ const btn=document.getElementById("msg-submit");
+ const nickname=nickEl.value.trim();
+ const content=bodyEl.value.trim();
+ if(!nickname||content.length<2){showToast("请填写称呼和至少 2 个字的留言内容");return;}
+ btn.disabled=true;btn.textContent="提交中…";
+ try{
+  const res=await fetch(`${API_BASE}/api/messages`,{
+   method:"POST",
+   headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({nickname,contact:contactEl.value.trim(),content,is_private:privEl.checked}),
+  });
+  const data=await res.json().catch(()=>({}));
+  if(!res.ok)throw new Error(data.error||`HTTP ${res.status}`);
+  bodyEl.value="";
+  showToast(privEl.checked?"已提交私密咨询，仅站长可见！":"留言发布成功！");
+  if(!privEl.checked)loadPublicMessages();
+ }catch(err){
+  showToast(`提交失败：${err?.message||"网络错误"}`);
+ }finally{
+  btn.disabled=false;btn.textContent="提交留言";
+ }
+});
+
+// Admin Dashboard Modal
+let adminTab="stats";
+let adminFilterDate="";
+let adminFilterIp="";
+
+function fmtDur(sec){
+ const s=Math.max(0,Math.round(Number(sec)||0));
+ if(s<60)return `${s}秒`;
+ const m=Math.floor(s/60),r=s%60;
+ if(m<60)return `${m}分${r}秒`;
+ return `${Math.floor(m/60)}时${m%60}分`;
+}
+function getAdminPw(){
+ try{return sessionStorage.getItem(ADMIN_SESSION_KEY)||"";}catch(e){return "";}
+}
+function setAdminPw(pw){
+ try{if(pw)sessionStorage.setItem(ADMIN_SESSION_KEY,pw);else sessionStorage.removeItem(ADMIN_SESSION_KEY);}catch(e){}
+}
+async function adminFetch(path,options={}){
+ const pw=getAdminPw();
+ const res=await fetch(`${API_BASE}${path}`,{
+  ...options,
+  headers:{"X-Admin-Password":pw,...(options.headers||{})},
+ });
+ const data=await res.json().catch(()=>({}));
+ if(res.status===401){setAdminPw("");throw new Error("站长密码错误或会话已过期");}
+ if(!res.ok)throw new Error(data.error||`HTTP ${res.status}`);
+ return data;
+}
+
+function openAdminModal(){
+ const mask=document.getElementById("admin-mask");
+ mask.classList.add("open");
+ mask.setAttribute("aria-hidden","false");
+ if(getAdminPw())renderAdminDashboard();
+ else renderAdminLogin();
+}
+function closeAdminModal(){
+ const mask=document.getElementById("admin-mask");
+ mask.classList.remove("open");
+ mask.setAttribute("aria-hidden","true");
+}
+document.getElementById("open-admin-btn")?.addEventListener("click",openAdminModal);
+document.getElementById("admin-close")?.addEventListener("click",closeAdminModal);
+document.getElementById("admin-mask")?.addEventListener("click",e=>{if(e.target.id==="admin-mask")closeAdminModal();});
+document.getElementById("admin-logout")?.addEventListener("click",()=>{
+ setAdminPw("");showToast("已退出站长后台");renderAdminLogin();
+});
+
+function renderAdminLogin(errMsg=""){
+ const box=document.getElementById("admin-box");
+ box.classList.add("login-sm");
+ document.getElementById("admin-logout").style.display="none";
+ document.getElementById("admin-title").textContent="站长身份验证";
+ document.getElementById("admin-body").innerHTML=`
+  <form id="admin-login-form">
+   <div class="form-group">
+    <label for="admin-pw-input">请输入站长密码</label>
+    <input class="form-input" id="admin-pw-input" type="password" required placeholder="输入站长密码以查看访客统计与留言管理" autocomplete="current-password">
+   </div>
+   ${errMsg?`<p style="color:var(--up);font-size:12px;margin:0 0 10px">${esc(errMsg)}</p>`:""}
+   <button class="nav-btn primary" type="submit" style="width:100%;padding:9px">登录站长后台</button>
+  </form>`;
+ document.getElementById("admin-pw-input")?.focus();
+ document.getElementById("admin-login-form")?.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const pw=document.getElementById("admin-pw-input").value.trim();
+  if(!pw)return;
+  setAdminPw(pw);
+  try{
+   await adminFetch("/api/admin/overview");
+   renderAdminDashboard();
+  }catch(err){
+   renderAdminLogin(err.message||"密码错误");
+  }
+ });
+}
+
+async function renderAdminDashboard(){
+ const box=document.getElementById("admin-box");
+ box.classList.remove("login-sm");
+ document.getElementById("admin-logout").style.display="";
+ document.getElementById("admin-title").textContent="站长管理后台";
+ const body=document.getElementById("admin-body");
+ body.innerHTML=`
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px">
+   <div class="pill-group" id="admin-nav-tabs">
+    <button class="pill-btn${adminTab==="stats"?" active":""}" data-at="stats" type="button">📊 访客浏览统计</button>
+    <button class="pill-btn${adminTab==="messages"?" active":""}" data-at="messages" type="button">💬 留言与私密咨询</button>
+    <button class="pill-btn${adminTab==="security"?" active":""}" data-at="security" type="button">🔐 修改站长密码</button>
+   </div>
+   <button class="nav-btn" id="admin-refresh-btn" type="button">刷新数据</button>
+  </div>
+  <div id="admin-tab-body"><p class="note">加载中…</p></div>`;
+ body.querySelectorAll("#admin-nav-tabs .pill-btn").forEach(btn=>{
+  btn.addEventListener("click",()=>{adminTab=btn.dataset.at;renderAdminDashboard();});
+ });
+ document.getElementById("admin-refresh-btn")?.addEventListener("click",renderAdminDashboard);
+
+ const tabBody=document.getElementById("admin-tab-body");
+ if(adminTab==="security"){
+  tabBody.innerHTML=`
+   <form id="admin-pw-change" style="max-width:420px">
+    <div class="form-group">
+     <label for="new-admin-pw">设置新站长密码（至少 6 位）</label>
+     <input class="form-input" id="new-admin-pw" type="password" minlength="6" maxlength="128" required placeholder="输入新密码">
+    </div>
+    <div class="form-group">
+     <label for="new-admin-pw2">再次确认新密码</label>
+     <input class="form-input" id="new-admin-pw2" type="password" minlength="6" maxlength="128" required placeholder="再次输入新密码">
+    </div>
+    <button class="nav-btn primary" type="submit">保存新密码</button>
+   </form>`;
+  document.getElementById("admin-pw-change")?.addEventListener("submit",async e=>{
+   e.preventDefault();
+   const p1=document.getElementById("new-admin-pw").value.trim();
+   const p2=document.getElementById("new-admin-pw2").value.trim();
+   if(p1!==p2){showToast("两次输入的密码不一致");return;}
+   try{
+    await adminFetch("/api/admin/password",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({new_password:p1})});
+    setAdminPw(p1);
+    showToast("站长密码已更新！");
+    document.getElementById("new-admin-pw").value="";
+    document.getElementById("new-admin-pw2").value="";
+   }catch(err){showToast(`修改失败：${err.message}`);}
+  });
+  return;
+ }
+
+ if(adminTab==="messages"){
+  try{
+   const data=await adminFetch("/api/admin/messages");
+   const msgs=data.messages||[];
+   if(!msgs.length){tabBody.innerHTML='<p class="note">暂无任何访客留言。</p>';return;}
+   tabBody.innerHTML=`<div class="msg-list">`+msgs.map(m=>`
+    <div class="msg-card" data-mid="${m.id}">
+     <div class="msg-head">
+      <span class="msg-author">
+       ${esc(m.nickname)}
+       ${m.is_private?'<span class="tag noconv">仅站长可见</span>':'<span class="tag streak">公开</span>'}
+       ${m.contact?`<span class="updated-tag">联系：${esc(m.contact)}</span>`:""}
+      </span>
+      <span class="msg-time">${esc(fmtUpdatedAt(m.created_at))} · IP ${esc(m.ip||"—")} (${esc(m.location||"—")})</span>
+     </div>
+     <div class="msg-body">${esc(m.content)}</div>
+     <div class="reply-editor">
+      <textarea placeholder="输入站长回复内容（留空保存可清除回复）…">${esc(m.admin_reply||"")}</textarea>
+      <div style="display:flex;flex-direction:column;gap:5px">
+       <button class="nav-btn primary" data-act="reply" type="button">保存回复</button>
+       <button class="nav-btn" data-act="toggle" data-priv="${m.is_private?1:0}" type="button">${m.is_private?"设为公开":"设为私密"}</button>
+       <button class="nav-btn" data-act="del" type="button" style="color:var(--up)">删除</button>
+      </div>
+     </div>
+    </div>`).join("")+`</div>`;
+
+   tabBody.querySelectorAll(".msg-card").forEach(card=>{
+    const mid=card.dataset.mid;
+    const ta=card.querySelector("textarea");
+    card.querySelector('[data-act="reply"]')?.addEventListener("click",async ()=>{
+     try{
+      await adminFetch(`/api/admin/messages/${mid}/reply`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({admin_reply:ta.value})});
+      showToast("回复已保存");
+      renderAdminDashboard();
+     }catch(err){showToast(err.message);}
+    });
+    card.querySelector('[data-act="toggle"]')?.addEventListener("click",async e=>{
+     const nextPriv=e.currentTarget.dataset.priv!=="1";
+     try{
+      await adminFetch(`/api/admin/messages/${mid}/reply`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({admin_reply:ta.value,is_private:nextPriv})});
+      showToast(nextPriv?"已改为仅站长可见":"已改为公开展示");
+      renderAdminDashboard();
+     }catch(err){showToast(err.message);}
+    });
+    card.querySelector('[data-act="del"]')?.addEventListener("click",async ()=>{
+     if(!confirm("确定删除这条留言吗？"))return;
+     try{
+      await adminFetch(`/api/admin/messages/${mid}`,{method:"DELETE"});
+      showToast("已删除留言");
+      renderAdminDashboard();
+     }catch(err){showToast(err.message);}
+    });
+   });
+  }catch(err){
+   if(!getAdminPw())renderAdminLogin(err.message);
+   else tabBody.innerHTML=`<div class="panel error-box">${esc(err.message)}</div>`;
+  }
+  return;
+ }
+
+ // Default: Stats tab
+ try{
+  const qs=new URLSearchParams();
+  if(adminFilterDate)qs.set("date",adminFilterDate);
+  if(adminFilterIp)qs.set("ip",adminFilterIp);
+  const data=await adminFetch(`/api/admin/overview${qs.toString()?"?"+qs.toString():""}`);
+  const td=data.today||{},tot=data.totals||{},ms=data.messages_summary||{};
+  const daily=data.daily||[],topIps=data.top_ips||[],recent=data.recent_visits||[];
+
+  tabBody.innerHTML=`
+   <div class="admin-kpis">
+    <div class="admin-kpi"><div class="k">今日浏览次数 (${esc(td.date||"")})</div><div class="v">${td.sessions||0} 次</div><div class="s">页面切换 ${td.page_views||0} 次</div></div>
+    <div class="admin-kpi"><div class="k">今日独立 IP</div><div class="v">${td.unique_ips||0} 个</div><div class="s">独立设备 ${td.unique_visitors||0} 台</div></div>
+    <div class="admin-kpi"><div class="k">今日人均浏览时长</div><div class="v">${esc(fmtDur(td.avg_duration_sec))}</div><div class="s">今日总时长 ${esc(fmtDur(td.total_duration_sec))}</div></div>
+    <div class="admin-kpi"><div class="k">历史累计访问</div><div class="v">${tot.sessions||0} 次</div><div class="s">累计独立 IP ${tot.unique_ips||0} 个</div></div>
+    <div class="admin-kpi"><div class="k">访客留言 / 待回复</div><div class="v">${ms.total||0} / <span class="${(ms.pending||0)>0?"up":""}">${ms.pending||0}</span></div><div class="s">含私密咨询</div></div>
+   </div>
+
+   <div class="admin-sub-sec">
+    <h4>每日浏览统计（近 60 天，点击日期可筛选下方明细）</h4>
+    <div class="table-wrap"><table>
+     <thead><tr><th class="left-cell">日期</th><th>访问次数</th><th>页面切换</th><th>独立 IP</th><th>独立设备</th><th>平均停留时长</th><th>总停留时长</th></tr></thead>
+     <tbody>${daily.length?daily.map(r=>`<tr>
+      <td class="left-cell"><button class="bond-link" data-adate="${esc(r.visit_date)}" type="button">${esc(r.visit_date)}</button></td>
+      <td>${r.sessions}</td><td>${r.page_views}</td><td>${r.unique_ips}</td><td>${r.unique_visitors}</td>
+      <td>${esc(fmtDur(r.avg_duration_sec))}</td><td>${esc(fmtDur(r.total_duration_sec))}</td>
+     </tr>`).join(""):'<tr><td colspan="7" class="left-cell note">暂无访问记录</td></tr>'}</tbody>
+    </table></div>
+   </div>
+
+   <div class="admin-sub-sec">
+    <h4>
+     <span>访客明细（最近 ${recent.length} 条）</span>
+     <span style="display:flex;gap:6px;flex-wrap:wrap">
+      <input class="form-input" id="af-date" type="date" value="${esc(adminFilterDate)}" style="width:145px;padding:4px 8px;font-size:12px">
+      <input class="form-input" id="af-ip" type="search" value="${esc(adminFilterIp)}" placeholder="按 IP 筛选…" style="width:150px;padding:4px 8px;font-size:12px">
+      <button class="nav-btn primary" id="af-go" type="button">查询</button>
+      <button class="nav-btn" id="af-clear" type="button">重置</button>
+     </span>
+    </h4>
+    <div class="table-wrap"><table>
+     <thead><tr><th class="left-cell">最近活跃时间</th><th class="left-cell">IP 地址</th><th class="left-cell">归属地</th><th>设备</th><th>停留时长</th><th>页数</th><th>入口视图</th></tr></thead>
+     <tbody>${recent.length?recent.map(v=>{
+      const loc=[v.country,v.region,v.city].filter(Boolean).join(" ")||v.colo||"—";
+      return `<tr>
+       <td class="left-cell">${esc(fmtUpdatedAt(v.last_seen_at))}</td>
+       <td class="left-cell"><button class="bond-link" data-aip="${esc(v.ip)}" type="button">${esc(v.ip)}</button></td>
+       <td class="left-cell">${esc(loc)}</td>
+       <td>${esc(v.device_type||"—")}</td>
+       <td>${esc(fmtDur(v.duration_sec))}</td>
+       <td>${v.page_views||1}</td>
+       <td>${esc(v.entry_view||"review")}${v.target_date?` (${esc(v.target_date.slice(5))})`:""}</td>
+      </tr>`;
+     }).join(""):'<tr><td colspan="7" class="left-cell note">当前筛选条件下暂无访客记录</td></tr>'}</tbody>
+    </table></div>
+   </div>
+
+   <div class="admin-sub-sec">
+    <h4>IP 访问汇总（按最近活跃排序，前 50 个）</h4>
+    <div class="table-wrap"><table>
+     <thead><tr><th class="left-cell">IP 地址</th><th class="left-cell">归属地</th><th>累计访问次数</th><th>累计页面切换</th><th>累计停留时长</th><th class="left-cell">最近访问</th></tr></thead>
+     <tbody>${topIps.length?topIps.map(r=>`<tr>
+      <td class="left-cell"><button class="bond-link" data-aip="${esc(r.ip)}" type="button">${esc(r.ip)}</button></td>
+      <td class="left-cell">${esc(r.location||"—")}</td>
+      <td>${r.sessions}</td><td>${r.page_views}</td><td>${esc(fmtDur(r.total_duration_sec))}</td>
+      <td class="left-cell">${esc(fmtUpdatedAt(r.last_seen_at))}</td>
+     </tr>`).join(""):'<tr><td colspan="6" class="left-cell note">暂无数据</td></tr>'}</tbody>
+    </table></div>
+   </div>`;
+
+  tabBody.querySelectorAll("[data-adate]").forEach(b=>b.addEventListener("click",()=>{adminFilterDate=b.dataset.adate;renderAdminDashboard();}));
+  tabBody.querySelectorAll("[data-aip]").forEach(b=>b.addEventListener("click",()=>{adminFilterIp=b.dataset.aip;renderAdminDashboard();}));
+  document.getElementById("af-go")?.addEventListener("click",()=>{
+   adminFilterDate=document.getElementById("af-date").value.trim();
+   adminFilterIp=document.getElementById("af-ip").value.trim();
+   renderAdminDashboard();
+  });
+  document.getElementById("af-clear")?.addEventListener("click",()=>{
+   adminFilterDate="";adminFilterIp="";renderAdminDashboard();
+  });
+ }catch(err){
+  if(!getAdminPw())renderAdminLogin(err.message);
+  else tabBody.innerHTML=`<div class="panel error-box">${esc(err.message)}</div>`;
+ }
+}
+
+loadInitial().then(()=>{
+ sendTrack("start",false);
+}).catch(err=>{
  document.getElementById("days").innerHTML='<p class="note">加载失败</p>';
  document.getElementById("turnover-trend").innerHTML='<p class="note">趋势数据加载失败</p>';
  document.getElementById("day-content").innerHTML=
